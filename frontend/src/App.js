@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Toaster } from './components/ui/sonner';
 import Navigation from './components/Navigation';
+import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import IndoorLEDPage from './pages/IndoorLEDPage';
 import OutdoorLEDPage from './pages/OutdoorLEDPage';
@@ -32,6 +33,7 @@ export default function App() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/about" element={<AboutPage />} />
         </Routes>
+        <Footer />
       </div>
     </Router>
   );
