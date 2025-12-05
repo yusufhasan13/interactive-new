@@ -107,8 +107,13 @@ export default function HomePage() {
         }}
         data-testid="hero-section"
       >
+        {/* Animated Globe on the right */}
+        <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] hidden lg:block opacity-80">
+          <AnimatedGlobe />
+        </div>
+
         {/* Hero Content */}
-        <div className="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left lg:max-w-[800px] lg:ml-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
