@@ -38,7 +38,7 @@ export default function VRPage() {
             <Eye className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
-            Step Inside the <span className="text-[#1e3a8a]">Pixel</span>
+            Step Inside the <span className="text-[#1e3a8a]">Pixel.</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             Virtual Reality is the ultimate empathy engine. MIM's VR division creates immersive walkthroughs for real estate developers and tourism boards, allowing clients to "visit" the future before a single brick is laid.
@@ -54,9 +54,9 @@ export default function VRPage() {
         >
           <div className="relative h-[500px]">
             <img
-              src="https://images.pexels.com/photos/2919579/pexels-photo-2919579.jpeg?auto=compress&cs=tinysrgb&w=1200"
-              alt="VR Environment"
-              className="w-full h-full object-cover"
+              src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop"
+              alt="Step Inside the Pixel - VR Experience"
+              className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
             />
             <div className="absolute inset-0 flex items-center justify-center bg-black/30">
               <div className="text-center glass-panel p-6 rounded-xl">
