@@ -1,14 +1,14 @@
 [
   {
     "content": "Investigate mobile service card click issue",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Fix service card Link routing on mobile",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test mobile navigation after fix",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
