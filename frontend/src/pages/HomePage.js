@@ -265,14 +265,14 @@ export default function HomePage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Link to={service.path}>
+              <Link to={service.path} className="block h-full">
                 <Card
                   className={`relative border-0 h-full group cursor-pointer hover:shadow-2xl transition-all duration-500 overflow-hidden bg-gradient-to-br ${service.bgColor} backdrop-blur-xl hover:-translate-y-2 hover:scale-105`}
                   data-testid={`service-card-${service.title.toLowerCase().replace(/[\s&]/g, '-')}`}
                 >
                   {/* Glassmorphism Background */}
-                  <div className="absolute inset-0 bg-white/40 backdrop-blur-md" />
-                  <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent" />
+                  <div className="absolute inset-0 bg-white/40 backdrop-blur-md pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none" />
                   
                   <CardHeader className="relative z-10">
                     <div
@@ -287,7 +287,7 @@ export default function HomePage() {
                   </CardHeader>
                   
                   {/* Border Glow Effect */}
-                  <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500" />
+                  <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500 pointer-events-none" />
                 </Card>
               </Link>
             </motion.div>
