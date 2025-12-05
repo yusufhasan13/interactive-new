@@ -1,22 +1,22 @@
 [
   {
     "content": "View HomePage.js to locate ISO and USGBC badges",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Remove ISO and USGBC badges from hero section",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Increase country flags and box size by 40%",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Reposition country box below buttons",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify HomePage changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
