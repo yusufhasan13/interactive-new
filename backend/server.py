@@ -112,7 +112,7 @@ async def test_ai_endpoint(request: AITestRequest):
         return AITestResponse(
             prompt=request.prompt,
             response=response_text,
-            model="gemini-2.5-flash-preview-04-17",
+            model="gemini-2.0-flash",
             timestamp=datetime.now(timezone.utc)
         )
         
@@ -121,7 +121,7 @@ async def test_ai_endpoint(request: AITestRequest):
         return AITestResponse(
             prompt=request.prompt,
             response="",
-            model="gemini-2.5-flash-preview-04-17",
+            model="gemini-2.0-flash",
             timestamp=datetime.now(timezone.utc),
             error=str(e)
         )
