@@ -85,7 +85,7 @@ export default function Navigation() {
               );
             })}
 
-            {/* Services Dropdown */}
+            {/* Products Dropdown */}
             <div
               className="relative"
               onMouseEnter={() => setIsServicesOpen(true)}
@@ -97,9 +97,9 @@ export default function Navigation() {
                     ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20'
                     : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 border border-gray-200/50 hover:border-blue-300/50'
                 } hover:animate-float backdrop-blur-sm`}
-                data-testid="main-nav-services-dropdown"
+                data-testid="main-nav-products-dropdown"
               >
-                <span className="relative z-10">Services</span>
+                <span className="relative z-10">Products</span>
                 <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isServicesOpen ? 'rotate-180' : ''}`} />
                 {isServiceActive && (
                   <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-transparent rounded-2xl blur-sm"></div>
@@ -108,24 +108,30 @@ export default function Navigation() {
 
               {/* Dropdown Menu */}
               {isServicesOpen && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-200/50 overflow-hidden z-50">
-                  {serviceLinks.map((link) => {
-                    const isActive = location.pathname === link.path;
-                    return (
-                      <Link
-                        key={link.path}
-                        to={link.path}
-                        className={`block px-5 py-3 text-sm font-medium transition-all duration-300 ${
-                          isActive
-                            ? 'text-white bg-gradient-to-r from-[#1e3a8a] to-[#2563eb]'
-                            : 'text-gray-800 hover:text-black hover:bg-blue-50'
-                        }`}
-                        data-testid={`services-dropdown-${link.name.toLowerCase().replace(/\s/g, '-')}`}
-                      >
-                        {link.name}
-                      </Link>
-                    );
-                  })}
+                <div 
+                  className="absolute top-full left-0 pt-2 z-50"
+                  onMouseEnter={() => setIsServicesOpen(true)}
+                  onMouseLeave={() => setIsServicesOpen(false)}
+                >
+                  <div className="w-56 bg-white/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-200/50 overflow-hidden">
+                    {serviceLinks.map((link) => {
+                      const isActive = location.pathname === link.path;
+                      return (
+                        <Link
+                          key={link.path}
+                          to={link.path}
+                          className={`block px-5 py-3 text-sm font-medium transition-all duration-300 ${
+                            isActive
+                              ? 'text-white bg-gradient-to-r from-[#1e3a8a] to-[#2563eb]'
+                              : 'text-gray-800 hover:text-black hover:bg-blue-50'
+                          }`}
+                          data-testid={`products-dropdown-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                        >
+                          {link.name}
+                        </Link>
+                      );
+                    })}
+                  </div>
                 </div>
               )}
             </div>
@@ -190,7 +196,7 @@ export default function Navigation() {
               );
             })}
 
-            {/* Services with nested items */}
+            {/* Products with nested items */}
             <div>
               <button
                 onClick={() => setIsServicesOpen(!isServicesOpen)}
@@ -199,9 +205,9 @@ export default function Navigation() {
                     ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-l-4 border-[#1e3a8a]'
                     : 'text-gray-800 hover:text-black hover:bg-gray-50'
                 }`}
-                data-testid="mobile-nav-services-toggle"
+                data-testid="mobile-nav-products-toggle"
               >
-                <span>Services</span>
+                <span>Products</span>
                 <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isServicesOpen ? 'rotate-180' : ''}`} />
               </button>
               
@@ -219,7 +225,7 @@ export default function Navigation() {
                             ? 'text-[#1e3a8a] bg-blue-50 font-semibold'
                             : 'text-gray-700 hover:text-black hover:bg-gray-50'
                         }`}
-                        data-testid={`mobile-services-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                        data-testid={`mobile-products-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
                       >
                         {link.name}
                       </Link>
