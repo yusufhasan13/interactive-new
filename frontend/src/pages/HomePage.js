@@ -7,6 +7,7 @@ import { Cpu, Building2, Sparkles, Eye, Factory, Signpost, ShieldCheck, Leaf, Gl
 import { Button } from '../components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
+import AnimatedGlobe from '../components/AnimatedGlobe';
 
 // 3D Pylon Components
 function WirePylon() {
