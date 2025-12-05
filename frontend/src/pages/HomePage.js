@@ -181,7 +181,8 @@ export default function HomePage() {
                 <img 
                   src="https://customer-assets.emergentagent.com/job_leddesigns/artifacts/davez100_IMG_2944.jpg" 
                   alt="MIM LED Display Showroom - High Resolution Screens" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+                  className="w-full h-full object-cover object-right group-hover:scale-110 transition-transform duration-1000"
+                  style={{ objectPosition: 'right center' }}
                 />
                 
                 {/* Screen Mesh/Pixel Effect Overlay */}
