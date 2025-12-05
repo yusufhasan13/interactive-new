@@ -112,18 +112,18 @@ export default function HomePage() {
             {/* Hero Content - Left Side */}
             <div className="order-2 lg:order-1 text-center lg:text-left">
               <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: 'easeOut' }}
-          >
-            {/* 16 Years Badge */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="inline-flex items-center gap-2 px-6 py-3 mb-6 outline-box"
-              style={{ borderRadius: '9999px' }}
-            >
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, ease: 'easeOut' }}
+              >
+                {/* 16 Years Badge */}
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.6, delay: 0.2 }}
+                  className="inline-flex items-center gap-2 px-6 py-3 mb-6 outline-box"
+                  style={{ borderRadius: '9999px' }}
+                >
               <Globe className="w-5 h-5 text-[#2563eb]" />
               <span className="text-sm font-semibold text-black">16 Years of Global Excellence</span>
             </motion.div>
