@@ -60,12 +60,9 @@ export default function Navigation() {
                   to={link.path}
                   className={`relative px-5 py-2.5 rounded-2xl text-sm font-semibold transition-all duration-500 ease-out ${
                     isActive
-                      ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20 animate-float'
-                      : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 hover:-translate-y-1 border border-gray-200/50 hover:border-blue-300/50'
-                  } backdrop-blur-sm`}
-                  style={{
-                    animationDelay: `${index * 0.1}s`
-                  }}
+                      ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20'
+                      : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 border border-gray-200/50 hover:border-blue-300/50'
+                  } hover:animate-float backdrop-blur-sm`}
                   data-testid={`main-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
                   <span className="relative z-10">{link.name}</span>
