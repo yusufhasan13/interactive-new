@@ -1,22 +1,30 @@
 [
   {
-    "content": "View HomePage.js to locate ISO and USGBC badges",
-    "status": "completed"
+    "content": "View HomePage service cards and fabrication card",
+    "status": "in_progress"
   },
   {
-    "content": "Remove ISO and USGBC badges from hero section",
-    "status": "completed"
+    "content": "Update fabrication card to Advanced Hardware with new content",
+    "status": "pending"
   },
   {
-    "content": "Increase country flags and box size by 40%",
-    "status": "completed"
+    "content": "Apply glassmorphism styling and colorful backgrounds to service cards",
+    "status": "pending"
   },
   {
-    "content": "Reposition country box below buttons",
-    "status": "completed"
+    "content": "Create AdvancedHardwarePage.js with detailed content",
+    "status": "pending"
   },
   {
-    "content": "Test and verify HomePage changes",
-    "status": "completed"
+    "content": "Add Advanced Hardware route to App.js",
+    "status": "pending"
+  },
+  {
+    "content": "Add Advanced Hardware to Navigation and Footer",
+    "status": "pending"
+  },
+  {
+    "content": "Test all changes and verify glassmorphism styling",
+    "status": "pending"
   }
 ]
