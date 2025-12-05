@@ -1,18 +1,18 @@
 [
   {
     "content": "Remove Fabrication page route from App.js",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Remove Fabrication link from Navigation component",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Remove Fabrication link from Footer component",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify all changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
