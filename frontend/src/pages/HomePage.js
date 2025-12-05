@@ -188,14 +188,14 @@ export default function HomePage() {
                 {/* Screen Mesh/Pixel Effect Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-black/60 via-transparent to-white/10 pointer-events-none" />
                 
-                {/* Floating Tech Specs Badge */}
-                <div className="absolute bottom-8 left-8 glass-panel p-5 rounded-xl border border-white/10 bg-black/60 backdrop-blur-xl">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="w-2 h-2 rounded-full bg-[#E63E11] animate-pulse" />
-                    <div className="text-[#00C2D1] text-xs font-bold uppercase tracking-widest">Live Display</div>
+                {/* Floating Tech Specs Badge - 50% Size */}
+                <div className="absolute bottom-8 left-8 glass-panel p-2.5 rounded-lg border border-white/10 bg-black/60 backdrop-blur-xl scale-50 origin-bottom-left">
+                  <div className="flex items-center gap-1.5 mb-1">
+                    <div className="w-1 h-1 rounded-full bg-[#E63E11] animate-pulse" />
+                    <div className="text-[#00C2D1] text-[6px] font-bold uppercase tracking-widest">Live Display</div>
                   </div>
-                  <div className="text-white text-lg font-bold font-display mb-1">P0.9 MicroLED</div>
-                  <div className="text-slate-300 text-xs">8K Resolution • 120Hz • HDR10+</div>
+                  <div className="text-white text-[9px] font-bold font-display mb-0.5">P0.9 MicroLED</div>
+                  <div className="text-slate-300 text-[6px]">8K Resolution • 120Hz • HDR10+</div>
                 </div>
               </div>
               
