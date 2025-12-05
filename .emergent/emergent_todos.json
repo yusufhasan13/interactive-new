@@ -1,14 +1,18 @@
 [
   {
-    "content": "Investigate mobile service card click issue",
-    "status": "completed"
+    "content": "Restructure Navigation to add Services dropdown menu",
+    "status": "in_progress"
   },
   {
-    "content": "Fix service card Link routing on mobile",
-    "status": "completed"
+    "content": "Add About Us tab next to Home",
+    "status": "pending"
   },
   {
-    "content": "Test mobile navigation after fix",
-    "status": "completed"
+    "content": "Implement hover dropdown for services menu",
+    "status": "pending"
+  },
+  {
+    "content": "Test desktop and mobile navigation",
+    "status": "pending"
   }
 ]
