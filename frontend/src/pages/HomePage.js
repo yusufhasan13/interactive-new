@@ -140,9 +140,11 @@ export default function HomePage() {
               <span className="gradient-text">Illuminating the Now.</span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-800 max-w-3xl mx-auto mb-8 leading-relaxed">
-              <strong className="text-black">MiM Global Trading</strong>, a subsidiary of My Inbox Media, 
-              is the Middle East's only ISO-certified partner bridging heavy steel fabrication with 
-              next-generation LED and AI experiences. Operating across 8 countries for 16 years.
+              <strong className="text-black">M!M Global Trading: Where Vision Meets Technology.</strong>
+              <br />
+              Backed by the legacy of My Inbox Media®, we bridge the physical and digital worlds. 
+              We combine ultra-fine pitch LED technology with adaptive AI to create environments 
+              that react, engage, and inspire.
             </p>
 
             {/* CTAs */}
