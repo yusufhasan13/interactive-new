@@ -1,18 +1,18 @@
 [
   {
-    "content": "Update Outdoor LED weather simulator text to white and bold",
-    "status": "completed"
+    "content": "View IndoorLEDPage.js to locate pixel pitch and image",
+    "status": "in_progress"
   },
   {
-    "content": "Change Services to Products in navigation",
-    "status": "completed"
+    "content": "Update pixel pitch specifications",
+    "status": "pending"
   },
   {
-    "content": "Fix dropdown closing when hovering over dropdown items",
-    "status": "completed"
+    "content": "Replace image with new LED display image",
+    "status": "pending"
   },
   {
-    "content": "Test all changes",
-    "status": "completed"
+    "content": "Test zoom functionality with new image",
+    "status": "pending"
   }
 ]
