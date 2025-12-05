@@ -1,30 +1,30 @@
 [
   {
     "content": "View HomePage service cards and fabrication card",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Update fabrication card to Advanced Hardware with new content",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Apply glassmorphism styling and colorful backgrounds to service cards",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Create AdvancedHardwarePage.js with detailed content",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Add Advanced Hardware route to App.js",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Add Advanced Hardware to Navigation and Footer",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test all changes and verify glassmorphism styling",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
