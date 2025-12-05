@@ -1,14 +1,18 @@
 [
   {
-    "content": "Revert Indoor LED page image to previous colorful LED boxes",
-    "status": "completed"
+    "content": "Remove Fabrication page route from App.js",
+    "status": "in_progress"
   },
   {
-    "content": "Update VR page with VR headset image and 'Step Inside the Pixel.' concept",
-    "status": "completed"
+    "content": "Remove Fabrication link from Navigation component",
+    "status": "pending"
   },
   {
-    "content": "Test both pages to verify changes",
-    "status": "completed"
+    "content": "Remove Fabrication link from Footer component",
+    "status": "pending"
+  },
+  {
+    "content": "Test and verify all changes",
+    "status": "pending"
   }
 ]
