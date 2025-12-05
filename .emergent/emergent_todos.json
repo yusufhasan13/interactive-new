@@ -1,18 +1,18 @@
 [
   {
     "content": "View Navigation component to understand current button design",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Apply floating animation effect to navigation buttons",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Add crisp styling with enhanced shadows and borders",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify navigation button animations",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
