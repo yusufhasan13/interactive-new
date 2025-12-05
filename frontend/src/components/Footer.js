@@ -39,7 +39,6 @@ export default function Footer() {
     { name: 'Outdoor LED', path: '/outdoor-led' },
     { name: 'Interactive AI', path: '/interactive' },
     { name: 'VR & Immersive', path: '/vr' },
-    { name: 'Fabrication', path: '/fabrication' },
     { name: 'Wayfinding', path: '/wayfinding' },
   ];
 
