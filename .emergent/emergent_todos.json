@@ -1,18 +1,26 @@
 [
   {
-    "content": "Transform website to white gradient with blue/red color scheme",
-    "status": "completed"
+    "content": "Update CSS design system to use dark/black text colors",
+    "status": "in_progress"
   },
   {
-    "content": "Update all cards and boxes with blue/red outline borders",
-    "status": "completed"
+    "content": "Change colors to dark blue and dark red",
+    "status": "pending"
   },
   {
-    "content": "Apply gradient borders to floating cards",
-    "status": "completed"
+    "content": "Create comprehensive Footer component with contact form",
+    "status": "pending"
   },
   {
-    "content": "Update buttons and badges with blue/red colors",
-    "status": "completed"
+    "content": "Add product list and page index to footer",
+    "status": "pending"
+  },
+  {
+    "content": "Update all pages with dark text",
+    "status": "pending"
+  },
+  {
+    "content": "Test and take screenshots",
+    "status": "pending"
   }
 ]
