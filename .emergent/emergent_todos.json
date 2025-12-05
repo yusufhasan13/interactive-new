@@ -1,18 +1,14 @@
 [
   {
-    "content": "View WayfindingPage.js to locate current image",
-    "status": "completed"
+    "content": "Update Navigation to remove continuous floating animation",
+    "status": "in_progress"
   },
   {
-    "content": "Replace old image with new LED signage image",
-    "status": "completed"
+    "content": "Apply floating animation only on hover",
+    "status": "pending"
   },
   {
-    "content": "Update alt text for the new image",
-    "status": "completed"
-  },
-  {
-    "content": "Test and verify Wayfinding page changes",
-    "status": "completed"
+    "content": "Test and verify hover-only animation",
+    "status": "pending"
   }
 ]
