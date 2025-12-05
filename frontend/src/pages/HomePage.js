@@ -1,7 +1,7 @@
 import React, { Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import { Canvas } from '@react-three/fiber';
-import { OrbitControls, Sphere, Cylinder } from '@react-three/drei';
+import { OrbitControls, Cylinder } from '@react-three/drei';
 import { motion } from 'framer-motion';
 import { Cpu, Building2, Sparkles, Eye, Factory, Signpost, ShieldCheck, Leaf, Globe } from 'lucide-react';
 import { Button } from '../components/ui/button';
@@ -12,7 +12,7 @@ import { Badge } from '../components/ui/badge';
 function WirePylon() {
   return (
     <Cylinder args={[0.6, 0.9, 3.2, 14, 1, true]} position={[0, 0, 0]}>
-      <meshBasicMaterial color="#00F0FF" wireframe transparent opacity={0.7} />
+      <meshBasicMaterial color="#2563eb" wireframe transparent opacity={0.7} />
     </Cylinder>
   );
 }
@@ -22,7 +22,7 @@ function EmissivePylon() {
     <Cylinder args={[0.7, 1, 3.2, 64]} position={[0, 0, 0]}>
       <meshStandardMaterial
         color="#ffffff"
-        emissive="#00F0FF"
+        emissive="#dc2626"
         emissiveIntensity={1.2}
         metalness={0.9}
         roughness={0.1}
@@ -38,42 +38,48 @@ export default function HomePage() {
       title: 'Indoor LED',
       description: 'Zero-bezel immersion with P1.5-P2.5 pixel pitch',
       path: '/indoor-led',
-      color: '#00F0FF',
+      color: '#2563eb',
+      variant: 'blue',
     },
     {
       icon: <Building2 className="w-8 h-8" />,
       title: 'Outdoor LED',
       description: 'Built for desert sun, IP65-rated durability',
       path: '/outdoor-led',
-      color: '#FF6B00',
+      color: '#dc2626',
+      variant: 'red',
     },
     {
       icon: <Sparkles className="w-8 h-8" />,
       title: 'Interactive AI',
       description: 'Generative AI experiences that engage',
       path: '/interactive',
-      color: '#00FF94',
+      color: '#2563eb',
+      variant: 'blue',
     },
     {
       icon: <Eye className="w-8 h-8" />,
       title: 'VR & Immersive',
       description: 'Step inside the pixel with VR environments',
       path: '/vr',
-      color: '#00F0FF',
+      color: '#dc2626',
+      variant: 'red',
     },
     {
       icon: <Factory className="w-8 h-8" />,
       title: 'Fabrication',
       description: 'ISO-certified manufacturing in Sharjah',
       path: '/fabrication',
-      color: '#FF6B00',
+      color: '#2563eb',
+      variant: 'blue',
     },
     {
       icon: <Signpost className="w-8 h-8" />,
       title: 'Wayfinding',
       description: 'Strategic navigation for built environments',
       path: '/wayfinding',
-      color: '#00FF94',
+      color: '#dc2626',
+      variant: 'red',
     },
   ];
 
@@ -131,9 +137,10 @@ export default function HomePage() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="inline-flex items-center gap-2 px-6 py-3 mb-6 floating-card rounded-full"
+              className="inline-flex items-center gap-2 px-6 py-3 mb-6 outline-box"
+              style={{ borderRadius: '9999px' }}
             >
-              <Globe className="w-5 h-5 text-[#00F0FF]" />
+              <Globe className="w-5 h-5 text-[#2563eb]" />
               <span className="text-sm font-semibold text-gray-700">16 Years of Global Excellence</span>
             </motion.div>
 
@@ -156,7 +163,7 @@ export default function HomePage() {
               <Link to="/contact">
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-[#00F0FF] to-[#00D8E6] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105"
+                  className="bg-gradient-to-r from-[#2563eb] to-[#3b82f6] hover:from-[#1d4ed8] hover:to-[#2563eb] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-blue"
                   data-testid="hero-primary-cta-button"
                 >
                   Book a Demo
@@ -165,8 +172,7 @@ export default function HomePage() {
               <Link to="/portfolio">
                 <Button
                   size="lg"
-                  variant="outline"
-                  className="border-2 border-[#FF6B00] text-[#FF6B00] hover:bg-[#FF6B00] hover:text-white shadow-lg transition-all duration-300 hover:scale-105"
+                  className="bg-gradient-to-r from-[#dc2626] to-[#ef4444] hover:from-[#b91c1c] hover:to-[#dc2626] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-red"
                   data-testid="hero-secondary-cta-button"
                 >
                   View Portfolio
@@ -176,11 +182,11 @@ export default function HomePage() {
 
             {/* Badges */}
             <div className="flex flex-wrap gap-3 justify-center items-center mb-8">
-              <Badge className="bg-gradient-to-r from-cyan-50 to-blue-50 text-[#00F0FF] border border-[#00F0FF] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
+              <Badge className="bg-blue-50 text-[#2563eb] border-2 border-[#2563eb] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
                 <ShieldCheck className="w-4 h-4 mr-2" />
                 ISO 9001:2015 Certified
               </Badge>
-              <Badge className="bg-gradient-to-r from-green-50 to-emerald-50 text-[#00FF94] border border-[#00FF94] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
+              <Badge className="bg-red-50 text-[#dc2626] border-2 border-[#dc2626] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
                 <Leaf className="w-4 h-4 mr-2" />
                 USGBC Member
               </Badge>
@@ -191,7 +197,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="floating-card py-4 px-8 max-w-fit mx-auto rounded-2xl"
+              className="outline-box max-w-fit mx-auto"
             >
               <div className="flex flex-wrap gap-4 justify-center items-center">
                 {countries.map((country, index) => (
@@ -223,23 +229,23 @@ export default function HomePage() {
           transition={{ duration: 0.6 }}
           className="grid grid-cols-1 md:grid-cols-3 gap-8"
         >
-          <div className="floating-card float-delay-1 rounded-2xl p-8 hover:shadow-2xl transition-all duration-400">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-100 to-blue-100 flex items-center justify-center mb-4">
-              <ShieldCheck className="w-8 h-8 text-[#00F0FF]" />
+          <div className="outline-box float-delay-1 hover:shadow-2xl transition-all duration-400">
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center mb-4">
+              <ShieldCheck className="w-8 h-8 text-[#2563eb]" />
             </div>
             <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Precision Engineering</h3>
             <p className="text-gray-600 leading-relaxed">ISO 9001:2015 certified fabrication with quality assurance at every step.</p>
           </div>
-          <div className="floating-card float-delay-2 rounded-2xl p-8 hover:shadow-2xl transition-all duration-400">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-100 to-blue-100 flex items-center justify-center mb-4">
-              <Sparkles className="w-8 h-8 text-[#00F0FF]" />
+          <div className="outline-box float-delay-2 hover:shadow-2xl transition-all duration-400">
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-100 to-red-200 flex items-center justify-center mb-4">
+              <Sparkles className="w-8 h-8 text-[#dc2626]" />
             </div>
             <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Immersive Tech</h3>
             <p className="text-gray-600 leading-relaxed">Micro-LEDs, VR environments, and Generative AI experiences.</p>
           </div>
-          <div className="floating-card float-delay-3 rounded-2xl p-8 hover:shadow-2xl transition-all duration-400">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-green-100 to-emerald-100 flex items-center justify-center mb-4">
-              <Leaf className="w-8 h-8 text-[#00FF94]" />
+          <div className="outline-box float-delay-3 hover:shadow-2xl transition-all duration-400">
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-100 to-red-100 flex items-center justify-center mb-4">
+              <Leaf className="w-8 h-8 text-[#2563eb]" />
             </div>
             <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Green Commitment</h3>
             <p className="text-gray-600 leading-relaxed">US Green Building Council Member with eco-friendly solutions.</p>
@@ -275,14 +281,16 @@ export default function HomePage() {
             >
               <Link to={service.path}>
                 <Card
-                  className={`floating-card float-delay-${index + 1} border-0 h-full group cursor-pointer hover:shadow-2xl transition-all duration-400`}
+                  className={`card-${service.variant} border-0 h-full group cursor-pointer hover:shadow-2xl transition-all duration-400 bg-white`}
                   data-testid={`service-card-${service.title.toLowerCase().replace(' ', '-')}`}
                 >
                   <CardHeader>
                     <div
                       className="w-20 h-20 rounded-2xl flex items-center justify-center mb-4 transition-all duration-300 group-hover:scale-110"
                       style={{ 
-                        background: `linear-gradient(135deg, ${service.color}15, ${service.color}30)`,
+                        background: service.variant === 'blue' 
+                          ? 'linear-gradient(135deg, #dbeafe, #bfdbfe)' 
+                          : 'linear-gradient(135deg, #fee2e2, #fecaca)',
                         color: service.color 
                       }}
                     >
@@ -299,7 +307,7 @@ export default function HomePage() {
       </section>
 
       {/* Clients */}
-      <section className="py-16 md:py-24 bg-gradient-to-r from-gray-50 to-blue-50">
+      <section className="py-16 md:py-24 bg-gradient-to-r from-blue-50 to-red-50">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0 }}
@@ -319,7 +327,7 @@ export default function HomePage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className={`floating-card float-delay-${index + 1} px-8 py-4 rounded-2xl hover:shadow-xl transition-all duration-300 cursor-pointer`}
+                className={`outline-box float-delay-${index + 1} hover:shadow-xl transition-all duration-300 cursor-pointer`}
                 data-testid={`client-${client.toLowerCase().replace(' ', '-')}`}
               >
                 <span className="text-gray-700 font-semibold">{client}</span>
