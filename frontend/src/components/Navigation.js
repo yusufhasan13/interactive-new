@@ -46,7 +46,7 @@ export default function Navigation() {
               className="h-12 w-auto transition-transform duration-300 group-hover:scale-110"
             />
             <div className="hidden md:block">
-              <div className="text-lg font-display font-bold text-gray-900">MiM Global Trading</div>
+              <div className="text-lg font-display font-bold text-black">MiM Global Trading</div>
               <div className="text-xs gradient-text font-semibold">A My Inbox Media Company</div>
             </div>
           </Link>
@@ -61,8 +61,8 @@ export default function Navigation() {
                   to={link.path}
                   className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
                     isActive
-                      ? 'text-gray-900 bg-gradient-to-r from-cyan-50 to-blue-50 shadow-md border-b-2 border-[#00F0FF]'
-                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
+                      ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-b-2 border-[#1e3a8a]'
+                      : 'text-gray-800 hover:text-black hover:bg-gray-50'
                   }`}
                   data-testid={`main-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
@@ -79,9 +79,9 @@ export default function Navigation() {
             data-testid="mobile-menu-toggle"
           >
             {isMobileMenuOpen ? (
-              <X className="w-6 h-6 text-gray-900" />
+              <X className="w-6 h-6 text-black" />
             ) : (
-              <Menu className="w-6 h-6 text-gray-900" />
+              <Menu className="w-6 h-6 text-black" />
             )}
           </button>
         </div>
@@ -98,8 +98,8 @@ export default function Navigation() {
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${
                     isActive
-                      ? 'text-gray-900 bg-gradient-to-r from-cyan-50 to-blue-50 shadow-md border-l-4 border-[#00F0FF]'
-                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
+                      ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-l-4 border-[#1e3a8a]'
+                      : 'text-gray-800 hover:text-black hover:bg-gray-50'
                   }`}
                   data-testid={`mobile-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
