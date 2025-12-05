@@ -1,10 +1,54 @@
 [
   {
-    "content": "Restart backend and test AI endpoint with curl",
-    "status": "completed"
+    "content": "Install frontend dependencies: three, @react-three/fiber, @react-three/drei, framer-motion, @studio-freight/lenis",
+    "status": "pending"
   },
   {
-    "content": "Add error handling and retry logic for AI service",
-    "status": "completed"
+    "content": "Apply design tokens to index.css with glassmorphism variables",
+    "status": "pending"
+  },
+  {
+    "content": "Add Google Fonts (Unbounded + Inter) to index.html",
+    "status": "pending"
+  },
+  {
+    "content": "Set up React Router for multipage navigation",
+    "status": "pending"
+  },
+  {
+    "content": "Create glass navigation component with MIM logo",
+    "status": "pending"
+  },
+  {
+    "content": "Call Vision Agent for placeholder images",
+    "status": "pending"
+  },
+  {
+    "content": "Build Hero section with 3D split-screen pylon",
+    "status": "pending"
+  },
+  {
+    "content": "Create backend models (ContentPage, Service, PortfolioItem, etc.)",
+    "status": "pending"
+  },
+  {
+    "content": "Implement backend CRUD endpoints",
+    "status": "pending"
+  },
+  {
+    "content": "Build all 7+ service pages with unique features",
+    "status": "pending"
+  },
+  {
+    "content": "Create Portfolio page with masonry grid",
+    "status": "pending"
+  },
+  {
+    "content": "Build Contact form with Sonner toast",
+    "status": "pending"
+  },
+  {
+    "content": "Test with Testing Agent",
+    "status": "pending"
   }
 ]
