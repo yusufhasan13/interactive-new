@@ -203,6 +203,37 @@ export default function HomePage() {
               </div>
             </motion.div>
           </motion.div>
+
+          {/* High Res LED Screen Display - Right Side */}
+          <div className="order-1 lg:order-2 relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:pl-10">
+            <div className="relative w-full h-full rounded-3xl overflow-hidden border-8 border-slate-900 shadow-2xl shadow-blue-900/20 bg-black group transform hover:rotate-1 transition-transform duration-700">
+              {/* Main Screen Image */}
+              <img 
+                src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop" 
+                alt="High Resolution LED Screen Content" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+              />
+              
+              {/* Screen Mesh/Pixel Effect Overlay */}
+              <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-black/60 via-transparent to-white/10 pointer-events-none" />
+              
+              {/* Floating Tech Specs Badge */}
+              <div className="absolute bottom-8 left-8 glass-panel p-5 rounded-xl border border-white/10 bg-black/60 backdrop-blur-xl">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-2 h-2 rounded-full bg-[#E63E11] animate-pulse" />
+                  <div className="text-[#00C2D1] text-xs font-bold uppercase tracking-widest">Live Display</div>
+                </div>
+                <div className="text-white text-lg font-bold font-display mb-1">P0.9 MicroLED</div>
+                <div className="text-slate-300 text-xs">8K Resolution • 120Hz • HDR10+</div>
+              </div>
+            </div>
+            
+            {/* Ambient Glow behind the screen */}
+            <div className="absolute -inset-4 bg-blue-600/20 blur-3xl -z-10 rounded-full opacity-70" />
+          </div>
+
+        </div>
         </div>
       </section>
 
