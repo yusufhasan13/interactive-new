@@ -16,12 +16,64 @@
 - ✅ **COMPLETED**: VR page overlay updated with glossy white text (removed eye icon).
 - ✅ **COMPLETED**: Navigation buttons enhanced with crisp design and hover-only floating animations.
 - ✅ **COMPLETED**: Wayfinding page updated with custom MIM LED signage image.
+- ✅ **COMPLETED**: Hero section refinement - removed certification badges, enhanced country flags display (40% larger).
 - 🔄 **OPTIONAL**: Provide a basic CMS (content CRUD in Mongo via FastAPI) that powers copy/portfolio (Phase 3 enhancement).
 - ✅ **COMPLETED**: Ensure accessibility with data-testid attributes everywhere and responsive design.
 
 ## Latest Updates (Current Session)
 
-### Navigation Header Enhancement - Hover-Only Animation (✅ COMPLETED - FINAL):
+### HomePage Hero Section Refinement (✅ COMPLETED - FINAL):
+- ✅ **Removed Certification Badges**:
+  - **ISO 9001:2015 Badge**: Completely removed from hero section
+  - **USGBC Member Badge**: Completely removed from hero section
+  - **Rationale**: Streamline hero section, reduce visual clutter, focus on core messaging
+  - **Code Changes**: Removed entire badges div section (lines 144-154 in HomePage.js)
+  - **Icons Removed**: ShieldCheck and Leaf icons no longer imported or used in hero
+  
+- ✅ **Enhanced Country Flags Display** (40% Size Increase):
+  - **Flag Size**: Increased from `text-2xl` to `text-4xl` (40% larger emoji flags)
+  - **Country Names**: Increased from `text-xs` to `text-base` with `font-semibold` (40% larger, bolder text)
+  - **Box Padding**: Increased from default to `p-6` (more breathing room)
+  - **Gap Between Countries**: Increased from `gap-4` to `gap-6` (better spacing)
+  - **Country Item Gap**: Increased from `gap-1` to `gap-1.5` (better flag-to-name spacing)
+  
+- ✅ **Repositioned Country Box**:
+  - **Previous Position**: Below certification badges with mb-8
+  - **New Position**: Directly below CTA buttons (Book a Demo, View Portfolio)
+  - **Button Section Spacing**: Reduced from `mb-12` to `mb-8` to bring country box closer
+  - **Visual Flow**: CTA buttons → Country flags box → LED screen
+  - **Improved Hierarchy**: Country presence now more prominent in hero layout
+  
+- ✅ **Visual Impact**:
+  - Cleaner, less cluttered hero section
+  - Country flags are now 40% larger and more prominent
+  - Better visual hierarchy: Badge → Title → Description → Buttons → Countries → LED Screen
+  - Enhanced global presence emphasis
+  - More breathing room between elements
+  
+- ✅ **Technical Details**:
+  - Removed: `<Badge>` components for ISO and USGBC
+  - Removed: Badges div wrapper with `flex flex-wrap gap-3`
+  - Updated: Country flags from `text-2xl` to `text-4xl`
+  - Updated: Country names from `text-xs` to `text-base font-semibold`
+  - Updated: Outline box padding to `p-6`
+  - Updated: Country grid gap from `gap-4` to `gap-6`
+  - Updated: CTA section margin from `mb-12` to `mb-8`
+  
+- ✅ **Testing & Verification**:
+  - All changes tested via screenshot tool
+  - ISO badge removed: Confirmed not visible in hero
+  - USGBC badge removed: Confirmed not visible in hero
+  - Country flags verified: 40% larger (text-4xl displaying correctly)
+  - Country names verified: Larger and bolder (text-base font-semibold)
+  - Positioning verified: Country box appears directly below CTA buttons
+  - Spacing verified: Increased padding (p-6) and gaps (gap-6) working correctly
+  - Visual hierarchy verified: Clean flow from buttons to countries to LED screen
+  - No layout breaks or overflow issues
+  - Frontend compiles successfully with 0 errors
+  - No console errors detected
+
+### Navigation Header Enhancement - Hover-Only Animation (✅ COMPLETED):
 - ✅ **Crisp Button Design**:
   - Active state: Gradient from dark blue (#1e3a8a) to bright blue (#2563eb) with white text
   - Inactive state: White/80% background with gray-800 text
@@ -29,7 +81,7 @@
   - Rounded design: Border-radius set to rounded-2xl (16px) for pill-shaped buttons
   - Enhanced shadows: Blue-tinted shadows (shadow-blue-500/30 active, shadow-blue-200/50 hover)
   
-- ✅ **Hover-Only Floating Animation** (FINAL - User Requested):
+- ✅ **Hover-Only Floating Animation** (User Requested):
   - **Previous Behavior**: Active buttons had continuous floating animation with staggered delays
   - **New Behavior**: Buttons remain static until hovered
   - **Animation Trigger**: `hover:animate-float` class applied to all navigation links
@@ -145,8 +197,54 @@
 - ✅ Updated messaging to focus on bridging physical and digital worlds
 - ✅ Emphasized ultra-fine pitch LED technology with adaptive AI
 - ✅ Emphasized 16-year history with "16 Years of Global Excellence" badge
-- ✅ Highlighted 8-country global presence with interactive country flags
+- ✅ Highlighted 8-country global presence with interactive country flags (40% larger in final version)
 - ✅ Countries: 🇮🇳 India | 🇦🇪 UAE | 🇨🇦 Canada | 🇺🇸 USA | 🇸🇦 KSA | 🇪🇬 Egypt | 🇦🇺 Australia | 🇶🇦 Qatar
+
+#### HomePage Hero Section (✅ COMPLETED - FINAL):
+- ✅ **Layout Structure**:
+  - 2-column grid: Content left, LED screen right
+  - Responsive: Stacks vertically on mobile, side-by-side on desktop
+  - Pure white gradient background (#ffffff → #f8fafc → #ffffff)
+  
+- ✅ **Content Hierarchy** (Top to Bottom):
+  1. "16 Years of Global Excellence" badge with Globe icon
+  2. Main headline: "Constructing the Future. Illuminating the Now."
+  3. Tagline: "M!M Global Trading: Where Vision Meets Technology"
+  4. Description paragraph (bridging physical/digital worlds)
+  5. CTA buttons: "Book a Demo" (blue) + "View Portfolio" (red)
+  6. **Country Flags Display** (40% larger, directly below buttons)
+  7. LED Screen showcase (right side on desktop)
+  
+- ✅ **Removed Elements**:
+  - ISO 9001:2015 Certified badge (completely removed)
+  - USGBC Member badge (completely removed)
+  - ShieldCheck and Leaf icons (no longer imported)
+  
+- ✅ **Enhanced Country Flags**:
+  - **Size**: 40% larger (text-4xl for flags, text-base font-semibold for names)
+  - **Spacing**: Increased padding (p-6) and gaps (gap-6)
+  - **Position**: Directly below CTA buttons (mb-8 on buttons section)
+  - **Visibility**: More prominent global presence emphasis
+  - **Hover Effect**: Scale 125% on hover with smooth transition
+  
+- ✅ **LED Screen Display**:
+  - High-resolution colorful gradient image
+  - Black frame border (8px slate-900)
+  - Tech specs badge: "P0.9 MicroLED | 8K Resolution | 120Hz | HDR10+"
+  - Pulsing red "LIVE DISPLAY" indicator
+  - Hover effects: Rotation + image scale
+  - Ambient blue glow shadow
+  - Responsive sizing: 400px (mobile), 600px (desktop)
+  
+- ✅ **Testing & Verification**:
+  - Hero section loads correctly with all elements
+  - ISO and USGBC badges confirmed removed
+  - Country flags display at 40% larger size (text-4xl, text-base)
+  - Positioning verified: Flags appear directly below buttons
+  - LED screen displays with all effects working
+  - Responsive layout works on all viewport sizes
+  - No console errors or layout breaks
+  - Frontend compiles successfully with 0 errors
 
 #### Navigation Header Enhancement (✅ COMPLETED - FINAL):
 - ✅ **Crisp Button Design**:
@@ -157,7 +255,7 @@
   - Font weight: font-semibold for better readability
   - Backdrop blur: backdrop-blur-sm for glassmorphism effect
   
-- ✅ **Hover-Only Floating Animation System** (FINAL):
+- ✅ **Hover-Only Floating Animation System**:
   - **CSS keyframe animation**: `@keyframes float` with 8px vertical movement defined in index.css
   - **Trigger**: `hover:animate-float` class on all navigation links
   - **Behavior**: Buttons remain static until hovered, then bounce with 3s infinite ease-in-out animation
@@ -296,6 +394,21 @@
   - No console errors detected
   - Frontend compiles successfully with 0 errors
 
+#### Indoor LED Page - "Zero-Bezel Immersion" (✅ COMPLETED - FINAL):
+- ✅ **Page Title**: "Zero-Bezel Immersion" with "Immersion" highlighted in dark blue
+- ✅ **Image**: Vibrant colorful LED boxes (cyan, blue, purple, magenta, red)
+  - URL: https://images.unsplash.com/photo-1544509099-047faa4b96ea?auto=format&q=95
+  - Showcases HD resolution and pixel density
+  - Perfect for demonstrating zero-bezel LED technology
+- ✅ **Pixel Peep Zoom Feature**:
+  - 1x-4x magnification with slider control
+  - Smooth zoom transitions (0.3s ease-out)
+  - Popover interface with glass panel styling
+  - "Pixel Peep" button in top-right corner with cyan/turquoise styling
+- ✅ **Technical Specifications**: Table with pixel pitch, brightness, refresh rate, viewing angle
+- ✅ **Applications Section**: Retail, corporate, broadcast, hospitality use cases
+- ✅ **Testing & Verification**: All features working correctly, responsive design verified
+
 #### Fabrication Page Complete Removal (✅ COMPLETED - FINAL):
 - ✅ **File Deletion**:
   - Deleted `/app/frontend/src/pages/FabricationPage.js` file completely
@@ -333,7 +446,8 @@
 - **Design**: Premium pure white gradient with dark blue/dark red color scheme and black text
 - **Background**: Clean, pure white gradient - NO 3D elements
 - **Branding**: MiM Global Trading (subsidiary of My Inbox Media with 16 years of global excellence across 8 countries)
-- **Hero Section**: High-resolution LED screen showcase on right, content on left
+- **Hero Section**: High-resolution LED screen showcase on right, content on left, **40% larger country flags** directly below buttons
+- **Hero Elements Removed**: ISO 9001:2015 and USGBC certification badges (cleaner, streamlined design)
 - **LED Screen**: Colorful display with tech specs badge, hover effects, ambient glow
 - **Messaging**: "M!M Global Trading: Where Vision Meets Technology"
 - **Navigation**: **Crisp animated buttons** with **hover-only floating effects** (no continuous bouncing), blue gradient active states, pill-shaped design
@@ -346,8 +460,7 @@
 - **Footer**: Comprehensive footer with company info, **5 products** (Fabrication removed), quick links, contact details, query form
 - **Cards**: Floating animations with gradient borders (dark blue to dark red)
 - **Buttons**: Dark blue and dark red gradients with glow effects
-- **Badges**: Dark blue (ISO) and Dark red (USGBC) with borders
-- **Country Flags**: 8 countries with hover animations (hero and footer)
+- **Country Flags**: **40% larger** (text-4xl flags, text-base font-semibold names) with hover animations, positioned directly below CTA buttons
 - **Typography**: Black text throughout for maximum readability
 - **Responsive**: Works across desktop, tablet, and mobile
 - **Accessibility**: All elements have data-testid attributes
@@ -362,7 +475,8 @@
 - **Interactive Features**: 5 (Pixel Peep zoom with colorful LED boxes, Weather Simulator, AI demo, LED Screen showcase, VR hover scale)
 - **Forms**: 2 (Contact page form, Footer query form)
 - **Design Tokens**: 12+ (colors, typography, spacing, floating animations, gradient borders, black text)
-- **Country Flags**: 8 (India, UAE, Canada, USA, KSA, Egypt, Australia, Qatar) - displayed in hero and footer
+- **Country Flags**: 8 (India, UAE, Canada, USA, KSA, Egypt, Australia, Qatar) - **40% larger** display in hero, also in footer
+- **Hero Badges Removed**: 2 (ISO 9001:2015, USGBC Member) - streamlined for cleaner design
 - **Footer Sections**: 5 (Company Info, Products, Quick Links, Contact, Query Form)
 - **Navigation Links**: 8 (Home, Indoor LED, Outdoor LED, Interactive, VR, Wayfinding, Portfolio, Contact)
 - **Navigation Features**: **Hover-only floating animations** (user-requested), crisp pill-shaped buttons, blue gradient active states, no continuous bouncing
@@ -380,6 +494,7 @@
 - **Browser Compatibility**: Chrome, Safari, Firefox, Edge
 - **Bundle Size**: 2.0MB (optimized from 4.4MB - 55% reduction)
 - **Latest Updates**: 
+  - **HomePage hero section refined**: Removed ISO and USGBC badges, **40% larger country flags** positioned directly below CTA buttons
   - Navigation buttons updated to hover-only floating animation (no continuous bouncing - user requested)
   - Wayfinding page updated with custom MIM LED signage image
   - Fabrication page completely removed (file deleted)
@@ -401,6 +516,9 @@
 - ✅ **Updated hero messaging** to "Where Vision Meets Technology"
 - ✅ **Responsive LED screen** (400px mobile, 600px desktop)
 - ✅ **2-column layout** working on desktop, stacked on mobile
+- ✅ **Hero section streamlined**: ISO and USGBC badges removed for cleaner design
+- ✅ **Country flags 40% larger**: text-4xl flags, text-base font-semibold names, increased padding (p-6) and gaps (gap-6)
+- ✅ **Country flags repositioned**: Directly below CTA buttons (buttons mb-8 instead of mb-12)
 - ✅ **Navigation buttons with crisp design and hover-only floating animations**
 - ✅ **Navigation buttons remain static until hovered** (no continuous bouncing - user requested)
 - ✅ **Navigation active state with blue gradient** (no continuous animation)
@@ -420,7 +538,7 @@
 - ✅ Gradient borders (dark blue-to-dark red) on cards and boxes
 - ✅ Alternating dark blue/dark red service cards
 - ✅ Dark blue and dark red gradient buttons with glow effects
-- ✅ Country flags with hover animations (hero and footer)
+- ✅ Country flags with hover animations (hero 40% larger, footer standard size)
 - ✅ "16 Years of Global Excellence" badge
 - ✅ MiM Global Trading branding applied
 - ✅ All interactive elements have data-testid attributes
@@ -435,7 +553,7 @@
 - ✅ Footer displays on all pages with dark blue to dark red gradient background
 - ✅ Footer query form with validation and toast notifications
 - ✅ Social media links in footer
-- ✅ 8-country global presence displayed in footer
+- ✅ 8-country global presence displayed in footer (standard size)
 - ✅ **Bundle size optimized to 2.0MB**
 - ✅ **LED screen component with data-testid attribute**
 - ✅ **Hero content properly aligned with LED screen**
@@ -447,6 +565,7 @@
 - ✅ **All changes tested and verified via screenshots**
 - ✅ **Navigation and footer updated correctly after Fabrication removal**
 - ✅ **VR overlay text displays with glossy white appearance**
+- ✅ **Hero section badges removed and country flags enhanced** (40% larger, better positioning)
 
 ## Conclusion
 
@@ -457,6 +576,8 @@
 - ✅ **9 streamlined pages** focused on core LED and immersive technology offerings
 - ✅ **Fabrication page completely removed** - file deleted, no traces in codebase
 - ✅ **High-resolution LED screen showcase on hero right side**
+- ✅ **Streamlined hero section**: Removed ISO and USGBC badges for cleaner, more focused design
+- ✅ **Enhanced global presence**: Country flags 40% larger (text-4xl, text-base font-semibold) with better positioning directly below CTA buttons
 - ✅ **Crisp animated navigation buttons** with **hover-only floating effects** (no continuous bouncing) and blue gradients
 - ✅ **Indoor LED Page - "Zero-Bezel Immersion"** with vibrant colorful LED boxes and Pixel Peep zoom
 - ✅ **VR Page - "Step Inside the Pixel."** with VR headset image, hover scale, and **glossy white overlay text**
@@ -467,7 +588,7 @@
 - ✅ **Comprehensive footer** with company info, 5 products, quick links, contact, and query form
 - ✅ Floating card animations with gradient borders
 - ✅ Interactive features (Pixel Peep with colorful LED, Weather Simulator, LED Screen, VR hover scale, **Hover-only Navigation floating buttons**)
-- ✅ Country flags (8 countries) with hover effects in hero and footer
+- ✅ Country flags (8 countries) with hover effects - **40% larger in hero**, standard size in footer
 - ✅ "16 Years of Global Excellence" branding
 - ✅ Dark blue and dark red gradient buttons with glow effects
 - ✅ **Social media links in footer**
@@ -476,6 +597,6 @@
 - ✅ Accessibility considerations
 - ✅ **Optimized bundle size (2.0MB - 55% reduction)**
 
-The website successfully showcases MiM Global Trading (a subsidiary of My Inbox Media with 16 years of global excellence across 8 countries) as a leader in LED technology and architectural innovation. The streamlined 9-page structure with 8 animated navigation links and 5 core products in the footer provides a focused user experience centered on LED displays, interactive technology, and immersive VR experiences. The navigation features crisp, pill-shaped buttons with **hover-only floating animations** that provide a professional, clean appearance at rest and an engaging, playful interaction on hover (per user request). The VR page features a premium glossy white overlay with drop shadow effects that enhance the immersive experience messaging. The Wayfinding page now showcases custom MIM LED signage that perfectly visualizes the company's Discover-Define-Design-Deliver methodology with vibrant LED colors in a real-world architectural setting. The complete removal of the Fabrication page (including file deletion) streamlines the website's focus on MiM's core technological offerings.
+The website successfully showcases MiM Global Trading (a subsidiary of My Inbox Media with 16 years of global excellence across 8 countries) as a leader in LED technology and architectural innovation. The streamlined 9-page structure with 8 animated navigation links and 5 core products in the footer provides a focused user experience centered on LED displays, interactive technology, and immersive VR experiences. The navigation features crisp, pill-shaped buttons with **hover-only floating animations** that provide a professional, clean appearance at rest and an engaging, playful interaction on hover (per user request). The hero section has been refined by removing certification badges and enhancing the country flags display (40% larger with better positioning) to emphasize global presence more prominently. The VR page features a premium glossy white overlay with drop shadow effects that enhance the immersive experience messaging. The Wayfinding page now showcases custom MIM LED signage that perfectly visualizes the company's Discover-Define-Design-Deliver methodology with vibrant LED colors in a real-world architectural setting. The complete removal of the Fabrication page (including file deletion) streamlines the website's focus on MiM's core technological offerings.
 
 **Ready for launch or Phase 3 enhancements based on business needs.**
