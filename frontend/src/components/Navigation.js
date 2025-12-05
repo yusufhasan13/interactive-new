@@ -63,7 +63,8 @@ export default function Navigation() {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-2">
-            {navLinks.map((link, index) => {
+            {/* Main Nav Links (Home, About Us) */}
+            {mainNavLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
                 <Link
@@ -74,7 +75,74 @@ export default function Navigation() {
                       ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20'
                       : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 border border-gray-200/50 hover:border-blue-300/50'
                   } hover:animate-float backdrop-blur-sm`}
-                  data-testid={`main-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
+                  data-testid={`main-nav-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                >
+                  <span className="relative z-10">{link.name}</span>
+                  {isActive && (
+                    <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-transparent rounded-2xl blur-sm"></div>
+                  )}
+                </Link>
+              );
+            })}
+
+            {/* Services Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setIsServicesOpen(true)}
+              onMouseLeave={() => setIsServicesOpen(false)}
+            >
+              <button
+                className={`relative px-5 py-2.5 rounded-2xl text-sm font-semibold transition-all duration-500 ease-out flex items-center gap-2 ${
+                  isServiceActive
+                    ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20'
+                    : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 border border-gray-200/50 hover:border-blue-300/50'
+                } hover:animate-float backdrop-blur-sm`}
+                data-testid="main-nav-services-dropdown"
+              >
+                <span className="relative z-10">Services</span>
+                <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isServicesOpen ? 'rotate-180' : ''}`} />
+                {isServiceActive && (
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-transparent rounded-2xl blur-sm"></div>
+                )}
+              </button>
+
+              {/* Dropdown Menu */}
+              {isServicesOpen && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-200/50 overflow-hidden z-50">
+                  {serviceLinks.map((link) => {
+                    const isActive = location.pathname === link.path;
+                    return (
+                      <Link
+                        key={link.path}
+                        to={link.path}
+                        className={`block px-5 py-3 text-sm font-medium transition-all duration-300 ${
+                          isActive
+                            ? 'text-white bg-gradient-to-r from-[#1e3a8a] to-[#2563eb]'
+                            : 'text-gray-800 hover:text-black hover:bg-blue-50'
+                        }`}
+                        data-testid={`services-dropdown-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                      >
+                        {link.name}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            {/* Other Nav Links (Portfolio, Contact) */}
+            {otherNavLinks.map((link) => {
+              const isActive = location.pathname === link.path;
+              return (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  className={`relative px-5 py-2.5 rounded-2xl text-sm font-semibold transition-all duration-500 ease-out ${
+                    isActive
+                      ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20'
+                      : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 border border-gray-200/50 hover:border-blue-300/50'
+                  } hover:animate-float backdrop-blur-sm`}
+                  data-testid={`main-nav-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
                 >
                   <span className="relative z-10">{link.name}</span>
                   {isActive && (
