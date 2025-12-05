@@ -1,14 +1,14 @@
 [
   {
     "content": "Create proper HomePage with white background and LED screen",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Add updated brand message 'Where Vision Meets Technology'",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify final layout",
-    "status": "pending"
+    "status": "completed"
   }
 ]
