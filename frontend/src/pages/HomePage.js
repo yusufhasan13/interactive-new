@@ -188,8 +188,8 @@ export default function HomePage() {
                 {/* Screen Mesh/Pixel Effect Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-black/60 via-transparent to-white/10 pointer-events-none" />
                 
-                {/* Floating Tech Specs Badge - 60% Size (20% bigger than 50%) */}
-                <div className="absolute bottom-8 left-8 glass-panel p-2.5 rounded-lg border border-white/10 bg-black/60 backdrop-blur-xl origin-bottom-left" style={{ transform: 'scale(0.6)' }}>
+                {/* Floating Tech Specs Badge - 72% Size (20% bigger than 60%) */}
+                <div className="absolute bottom-8 left-8 glass-panel p-2.5 rounded-lg border border-white/10 bg-black/60 backdrop-blur-xl origin-bottom-left" style={{ transform: 'scale(0.72)' }}>
                   <div className="flex items-center gap-1.5 mb-1">
                     <div className="w-1 h-1 rounded-full bg-[#E63E11] animate-pulse" />
                     <div className="text-[#00C2D1] text-[6px] font-bold uppercase tracking-widest">Live Display</div>
