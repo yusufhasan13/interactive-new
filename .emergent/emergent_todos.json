@@ -1,26 +1,18 @@
 [
   {
-    "content": "Update CSS design system to use dark/black text colors",
-    "status": "completed"
+    "content": "Create custom animated globe component with Three.js",
+    "status": "in_progress"
   },
   {
-    "content": "Change colors to dark blue and dark red",
-    "status": "completed"
+    "content": "Add globe to landing page right side",
+    "status": "pending"
   },
   {
-    "content": "Create comprehensive Footer component with contact form",
-    "status": "completed"
+    "content": "Style with dark blue globe and light blue connection lines",
+    "status": "pending"
   },
   {
-    "content": "Add product list and page index to footer",
-    "status": "completed"
-  },
-  {
-    "content": "Update all pages with dark text",
-    "status": "completed"
-  },
-  {
-    "content": "Test and take screenshots",
-    "status": "completed"
+    "content": "Test and verify globe animation",
+    "status": "pending"
   }
 ]
