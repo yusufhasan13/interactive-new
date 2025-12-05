@@ -1,54 +1,38 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Toaster } from './components/ui/sonner';
+import Navigation from './components/Navigation';
+import HomePage from './pages/HomePage';
+import IndoorLEDPage from './pages/IndoorLEDPage';
+import OutdoorLEDPage from './pages/OutdoorLEDPage';
+import InteractivePage from './pages/InteractivePage';
+import VRPage from './pages/VRPage';
+import FabricationPage from './pages/FabricationPage';
+import WayfindingPage from './pages/WayfindingPage';
+import PortfolioPage from './pages/PortfolioPage';
+import ContactPage from './pages/ContactPage';
+import AboutPage from './pages/AboutPage';
+import './App.css';
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
+export default function App() {
   return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
-
-function App() {
-  return (
-    <div className="App">
-      <BrowserRouter>
+    <Router>
+      <div className="min-h-screen bg-[linear-gradient(160deg,#050A14_0%,#0A1220_45%,#121212_100%)]">
+        <Navigation />
+        <Toaster richColors position="top-right" />
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/indoor-led" element={<IndoorLEDPage />} />
+          <Route path="/outdoor-led" element={<OutdoorLEDPage />} />
+          <Route path="/interactive" element={<InteractivePage />} />
+          <Route path="/vr" element={<VRPage />} />
+          <Route path="/fabrication" element={<FabricationPage />} />
+          <Route path="/wayfinding" element={<WayfindingPage />} />
+          <Route path="/portfolio" element={<PortfolioPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/about" element={<AboutPage />} />
         </Routes>
-      </BrowserRouter>
-    </div>
+      </div>
+    </Router>
   );
 }
-
-export default App;
