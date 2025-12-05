@@ -58,11 +58,11 @@ export default function OutdoorLEDPage() {
               <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMiIgeTI9IjIwIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjAuNSIgb3BhY2l0eT0iMC4zIi8+PC9zdmc+')] opacity-70" />
             )}
             <div className="absolute top-4 right-4 glass-panel p-4 rounded-xl space-y-4">
-              <h4 className="font-semibold text-black mb-3" data-testid="weather-simulator-title">Weather Simulator</h4>
+              <h4 className="font-bold text-white mb-3" data-testid="weather-simulator-title">Weather Simulator</h4>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <Wind className="w-4 h-4 text-[#991b1b]" />
-                  <span className="text-sm text-black">Sandstorm</span>
+                  <Wind className="w-4 h-4 text-white" />
+                  <span className="text-sm font-bold text-white">Sandstorm</span>
                 </div>
                 <Switch
                   checked={weather.sandstorm}
@@ -72,8 +72,8 @@ export default function OutdoorLEDPage() {
               </div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <CloudRain className="w-4 h-4 text-[#1e3a8a]" />
-                  <span className="text-sm text-black">Rain</span>
+                  <CloudRain className="w-4 h-4 text-white" />
+                  <span className="text-sm font-bold text-white">Rain</span>
                 </div>
                 <Switch
                   checked={weather.rain}
@@ -83,8 +83,8 @@ export default function OutdoorLEDPage() {
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
-                  <Sun className="w-4 h-4 text-[#FFB020]" />
-                  <span className="text-sm text-black">Sun Intensity</span>
+                  <Sun className="w-4 h-4 text-white" />
+                  <span className="text-sm font-bold text-white">Sun Intensity</span>
                 </div>
                 <Slider
                   value={[weather.sun]}
@@ -95,7 +95,7 @@ export default function OutdoorLEDPage() {
                   className="w-full"
                   data-testid="weather-simulator-slider-sun"
                 />
-                <p className="text-xs text-gray-900">{weather.sun}% brightness</p>
+                <p className="text-xs font-bold text-white">{weather.sun}% brightness</p>
               </div>
             </div>
           </div>
