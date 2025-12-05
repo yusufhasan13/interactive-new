@@ -1,18 +1,18 @@
 [
   {
     "content": "Restructure Navigation to add Services dropdown menu",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Add About Us tab next to Home",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Implement hover dropdown for services menu",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test desktop and mobile navigation",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
