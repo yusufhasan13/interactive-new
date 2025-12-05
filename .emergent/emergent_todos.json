@@ -1,18 +1,10 @@
 [
   {
-    "content": "Install emergentintegrations library to backend",
-    "status": "completed"
-  },
-  {
-    "content": "Create backend /api/ai/test endpoint with Gemini integration",
-    "status": "completed"
-  },
-  {
     "content": "Restart backend and test AI endpoint with curl",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Add error handling and retry logic for AI service",
-    "status": "pending"
+    "status": "completed"
   }
 ]
