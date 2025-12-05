@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isServicesOpen, setIsServicesOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -15,17 +16,26 @@ export default function Navigation() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navLinks = [
+  const mainNavLinks = [
     { name: 'Home', path: '/' },
+    { name: 'About Us', path: '/about' },
+  ];
+
+  const serviceLinks = [
     { name: 'Indoor LED', path: '/indoor-led' },
     { name: 'Outdoor LED', path: '/outdoor-led' },
     { name: 'Interactive', path: '/interactive' },
     { name: 'VR', path: '/vr' },
     { name: 'Advanced Hardware', path: '/advanced-hardware' },
     { name: 'Wayfinding', path: '/wayfinding' },
+  ];
+
+  const otherNavLinks = [
     { name: 'Portfolio', path: '/portfolio' },
     { name: 'Contact', path: '/contact' },
   ];
+
+  const isServiceActive = serviceLinks.some(link => location.pathname === link.path);
 
   return (
     <nav
