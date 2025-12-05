@@ -249,7 +249,7 @@ export default function AboutPage() {
               <p className="text-gray-800 leading-relaxed text-lg mb-6 text-center max-w-3xl mx-auto">
                 We believe that physical spaces—retail stores, corporate headquarters, airports, and public plazas—must work harder to earn the attention of the public. They must compete with the infinite entertainment available in our pockets. To win this battle for attention, <strong className="text-black">physical spaces must become "phygital."</strong>
               </p>
-              <p className="text-center text-xl font-bold text-black">
+              <p className="text-center text-xl font-bold text-black" style={{ textShadow: '0 0 20px rgba(30, 58, 138, 0.4), 0 0 40px rgba(30, 58, 138, 0.2)' }}>
                 By combining LED, Gamification, and AI, we turn cold architecture into warm, responsive digital skin.
               </p>
             </div>
