@@ -11,7 +11,7 @@ export default function IndoorLEDPage() {
   const [zoomLevel, setZoomLevel] = useState(1);
 
   const specifications = [
-    { feature: 'Pixel Pitch', spec: 'P1.5 / P1.667 / P1.875 / P2.5', impact: 'Crystal-clear text and 4K video support' },
+    { feature: 'Pixel Pitch', spec: 'P0.4 / P0.6 / P0.7 / P0.9 / P1.2 / P1.667 / P1.875 / P2.5', impact: 'Crystal-clear text and 4K video support' },
     { feature: 'Cabinet Size', spec: '480mm x 480mm', impact: 'Modular sizing for any wall dimension' },
     { feature: 'Refresh Rate', spec: '3840Hz+', impact: 'Flicker-free performance for cameras/broadcast' },
     { feature: 'Maintenance', spec: 'Front-Access Magnetic Modules', impact: 'Rapid servicing without dismantling' },
@@ -53,8 +53,8 @@ export default function IndoorLEDPage() {
         >
           <div className="relative group">
             <img
-              src="https://images.unsplash.com/photo-1544509099-047faa4b96ea?auto=format&q=95"
-              alt="Zero-Bezel HD LED Display with Vibrant Colors"
+              src="https://customer-assets.emergentagent.com/job_leddesigns/artifacts/gb3lcj0a_IMG_2945.jpg"
+              alt="MIM Indoor LED Display - Zero-Bezel Immersion"
               className="w-full h-[500px] object-cover"
               style={{ transform: `scale(${zoomLevel})`, transition: 'transform 0.3s ease-out' }}
             />
