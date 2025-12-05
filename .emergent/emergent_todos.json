@@ -1,14 +1,14 @@
 [
   {
     "content": "Update Indoor LED page CTA text",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Replace HomePage LED screen image with new image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test both changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
