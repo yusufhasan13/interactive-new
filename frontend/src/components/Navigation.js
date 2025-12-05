@@ -51,21 +51,27 @@ export default function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-1">
-            {navLinks.map((link) => {
+          <div className="hidden lg:flex items-center space-x-2">
+            {navLinks.map((link, index) => {
               const isActive = location.pathname === link.path;
               return (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
+                  className={`relative px-5 py-2.5 rounded-2xl text-sm font-semibold transition-all duration-500 ease-out ${
                     isActive
-                      ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-b-2 border-[#1e3a8a]'
-                      : 'text-gray-800 hover:text-black hover:bg-gray-50'
-                  }`}
+                      ? 'text-white bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] shadow-lg shadow-blue-500/30 border border-blue-400/20 animate-float'
+                      : 'text-gray-800 bg-white/80 hover:text-black hover:bg-gradient-to-br hover:from-white hover:to-blue-50 hover:shadow-lg hover:shadow-blue-200/50 hover:-translate-y-1 border border-gray-200/50 hover:border-blue-300/50'
+                  } backdrop-blur-sm`}
+                  style={{
+                    animationDelay: `${index * 0.1}s`
+                  }}
                   data-testid={`main-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
-                  {link.name}
+                  <span className="relative z-10">{link.name}</span>
+                  {isActive && (
+                    <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-transparent rounded-2xl blur-sm"></div>
+                  )}
                 </Link>
               );
             })}
