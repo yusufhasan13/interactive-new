@@ -1,14 +1,22 @@
 [
   {
-    "content": "Update Navigation to remove continuous floating animation",
-    "status": "completed"
+    "content": "View HomePage.js to locate ISO and USGBC badges",
+    "status": "in_progress"
   },
   {
-    "content": "Apply floating animation only on hover",
-    "status": "completed"
+    "content": "Remove ISO and USGBC badges from hero section",
+    "status": "pending"
   },
   {
-    "content": "Test and verify hover-only animation",
-    "status": "completed"
+    "content": "Increase country flags and box size by 40%",
+    "status": "pending"
+  },
+  {
+    "content": "Reposition country box below buttons",
+    "status": "pending"
+  },
+  {
+    "content": "Test and verify HomePage changes",
+    "status": "pending"
   }
 ]
