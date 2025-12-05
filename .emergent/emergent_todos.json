@@ -1,14 +1,14 @@
 [
   {
     "content": "Update all service pages with dark text colors",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Update portfolio, contact, and about pages with dark text",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Verify all text is visible with dark colors",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
