@@ -101,8 +101,8 @@ export default function AdvancedHardwarePage() {
                 data-testid={`hardware-card-${item.title.toLowerCase().replace(/[\\s&()]/g, '-')}`}
               >
                 {/* Glassmorphism Background */}
-                <div className="absolute inset-0 bg-white/40 backdrop-blur-md" />
-                <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent" />
+                <div className="absolute inset-0 bg-white/40 backdrop-blur-md pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none" />
                 
                 <CardHeader className="relative z-10">
                   <div
@@ -121,7 +121,7 @@ export default function AdvancedHardwarePage() {
                 </CardHeader>
                 
                 {/* Border Glow Effect */}
-                <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500" />
+                <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500 pointer-events-none" />
               </Card>
             </motion.div>
           ))}
@@ -151,8 +151,8 @@ export default function AdvancedHardwarePage() {
                 data-testid={`service-card-${item.title.toLowerCase().replace(/[\\s&]/g, '-')}`}
               >
                 {/* Glassmorphism Background */}
-                <div className="absolute inset-0 bg-white/40 backdrop-blur-md" />
-                <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent" />
+                <div className="absolute inset-0 bg-white/40 backdrop-blur-md pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none" />
                 
                 <CardHeader className="relative z-10">
                   <div
@@ -171,7 +171,7 @@ export default function AdvancedHardwarePage() {
                 </CardHeader>
                 
                 {/* Border Glow Effect */}
-                <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500" />
+                <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500 pointer-events-none" />
               </Card>
             </motion.div>
           ))}
