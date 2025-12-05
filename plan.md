@@ -588,7 +588,7 @@
 - **LED Screen Features**: Tech specs badge, pulsing indicator, hover effects, ambient glow, responsive sizing
 
 ### 🌐 Live Preview:
-- **URL**: https://media-fabtech.preview.emergentagent.com
+- **URL**: https://leddesigns.preview.emergentagent.com
 - **Status**: ✅ Live and fully functional
 - **Performance**: Fast load times, smooth animations, optimized bundle
 - **Browser Compatibility**: Chrome, Safari, Firefox, Edge
