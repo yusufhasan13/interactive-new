@@ -60,9 +60,9 @@ export default function VRPage() {
             />
             <div className="absolute inset-0 flex items-center justify-center bg-black/30">
               <div className="text-center glass-panel p-6 rounded-xl">
-                <Eye className="w-12 h-12 text-[#1e3a8a] mx-auto mb-4" />
-                <p className="text-black font-semibold">360° VR Experience</p>
-                <p className="text-sm text-gray-900 mt-2">Interactive demo available on request</p>
+                <Eye className="w-12 h-12 text-white mx-auto mb-4" />
+                <p className="text-white font-bold text-xl tracking-wide drop-shadow-lg">360° VR Experience</p>
+                <p className="text-sm text-white/90 mt-2 drop-shadow-md">Interactive demo available on request</p>
               </div>
             </div>
           </div>
