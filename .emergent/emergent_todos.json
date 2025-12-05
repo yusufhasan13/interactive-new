@@ -1,26 +1,26 @@
 [
   {
     "content": "Update CSS design system to use dark/black text colors",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Change colors to dark blue and dark red",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Create comprehensive Footer component with contact form",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Add product list and page index to footer",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Update all pages with dark text",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and take screenshots",
-    "status": "pending"
+    "status": "completed"
   }
 ]
