@@ -1,18 +1,14 @@
 [
   {
-    "content": "Create custom animated globe component with Three.js",
-    "status": "completed"
+    "content": "Update all service pages with dark text colors",
+    "status": "in_progress"
   },
   {
-    "content": "Add globe to landing page right side",
-    "status": "completed"
+    "content": "Update portfolio, contact, and about pages with dark text",
+    "status": "pending"
   },
   {
-    "content": "Style with dark blue globe and light blue connection lines",
-    "status": "completed"
-  },
-  {
-    "content": "Test and verify globe animation",
-    "status": "completed"
+    "content": "Verify all text is visible with dark colors",
+    "status": "pending"
   }
 ]
