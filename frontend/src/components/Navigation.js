@@ -170,7 +170,8 @@ export default function Navigation() {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="lg:hidden py-4 space-y-2 bg-white/95 backdrop-blur-xl rounded-b-2xl shadow-2xl border border-gray-100">
-            {navLinks.map((link) => {
+            {/* Home */}
+            {mainNavLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
                 <Link
@@ -182,7 +183,66 @@ export default function Navigation() {
                       ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-l-4 border-[#1e3a8a]'
                       : 'text-gray-800 hover:text-black hover:bg-gray-50'
                   }`}
-                  data-testid={`mobile-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
+                  data-testid={`mobile-nav-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                >
+                  {link.name}
+                </Link>
+              );
+            })}
+
+            {/* Services with nested items */}
+            <div>
+              <button
+                onClick={() => setIsServicesOpen(!isServicesOpen)}
+                className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${
+                  isServiceActive
+                    ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-l-4 border-[#1e3a8a]'
+                    : 'text-gray-800 hover:text-black hover:bg-gray-50'
+                }`}
+                data-testid="mobile-nav-services-toggle"
+              >
+                <span>Services</span>
+                <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isServicesOpen ? 'rotate-180' : ''}`} />
+              </button>
+              
+              {isServicesOpen && (
+                <div className="ml-4 mt-2 space-y-1">
+                  {serviceLinks.map((link) => {
+                    const isActive = location.pathname === link.path;
+                    return (
+                      <Link
+                        key={link.path}
+                        to={link.path}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className={`block px-4 py-2 rounded-lg text-sm transition-all duration-300 ${
+                          isActive
+                            ? 'text-[#1e3a8a] bg-blue-50 font-semibold'
+                            : 'text-gray-700 hover:text-black hover:bg-gray-50'
+                        }`}
+                        data-testid={`mobile-services-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
+                      >
+                        {link.name}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            {/* Portfolio, Contact */}
+            {otherNavLinks.map((link) => {
+              const isActive = location.pathname === link.path;
+              return (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${
+                    isActive
+                      ? 'text-black bg-gradient-to-r from-blue-50 to-blue-100 shadow-md border-l-4 border-[#1e3a8a]'
+                      : 'text-gray-800 hover:text-black hover:bg-gray-50'
+                  }`}
+                  data-testid={`mobile-nav-link-${link.name.toLowerCase().replace(/\s/g, '-')}`}
                 >
                   {link.name}
                 </Link>
