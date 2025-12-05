@@ -21,6 +21,7 @@ export default function Navigation() {
     { name: 'Outdoor LED', path: '/outdoor-led' },
     { name: 'Interactive', path: '/interactive' },
     { name: 'VR', path: '/vr' },
+    { name: 'Advanced Hardware', path: '/advanced-hardware' },
     { name: 'Wayfinding', path: '/wayfinding' },
     { name: 'Portfolio', path: '/portfolio' },
     { name: 'Contact', path: '/contact' },
