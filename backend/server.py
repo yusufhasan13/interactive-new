@@ -67,6 +67,65 @@ async def get_status_checks():
     
     return status_checks
 
+
+# AI Models
+class AITestRequest(BaseModel):
+    prompt: str
+    temperature: Optional[float] = 0.7
+    max_tokens: Optional[int] = 500
+
+class AITestResponse(BaseModel):
+    prompt: str
+    response: str
+    model: str
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    error: Optional[str] = None
+
+
+@api_router.post("/ai/test", response_model=AITestResponse)
+async def test_ai_endpoint(request: AITestRequest):
+    """
+    Test endpoint for Gemini 2.5 Flash via Emergent LLM key
+    """
+    try:
+        # Get API key from environment
+        api_key = os.environ.get('EMERGENT_LLM_KEY')
+        if not api_key:
+            raise HTTPException(status_code=500, detail="EMERGENT_LLM_KEY not configured")
+        
+        # Create unique session ID for each request
+        session_id = str(uuid.uuid4())
+        
+        # Initialize LlmChat with Gemini 2.5 Flash
+        chat = LlmChat(
+            api_key=api_key,
+            session_id=session_id,
+            system_message="You are a helpful AI assistant for My Inbox Media, an elite architectural technology firm."
+        ).with_model("gemini", "gemini-2.5-flash-preview-04-17")
+        
+        # Create user message
+        user_message = UserMessage(text=request.prompt)
+        
+        # Send message and get response
+        response_text = await chat.send_message(user_message)
+        
+        return AITestResponse(
+            prompt=request.prompt,
+            response=response_text,
+            model="gemini-2.5-flash-preview-04-17",
+            timestamp=datetime.now(timezone.utc)
+        )
+        
+    except Exception as e:
+        logger.error(f"AI endpoint error: {str(e)}")
+        return AITestResponse(
+            prompt=request.prompt,
+            response="",
+            model="gemini-2.5-flash-preview-04-17",
+            timestamp=datetime.now(timezone.utc),
+            error=str(e)
+        )
+
 # Include the router in the main app
 app.include_router(api_router)
 
