@@ -1,14 +1,14 @@
 [
   {
-    "content": "Update Indoor LED page CTA text",
-    "status": "completed"
+    "content": "Investigate HomePage service card click issue",
+    "status": "in_progress"
   },
   {
-    "content": "Replace HomePage LED screen image with new image",
-    "status": "completed"
+    "content": "Fix service card navigation",
+    "status": "pending"
   },
   {
-    "content": "Test both changes",
-    "status": "completed"
+    "content": "Test card clicks on desktop and mobile",
+    "status": "pending"
   }
 ]
