@@ -1,14 +1,14 @@
 [
   {
-    "content": "Update all service pages with dark text colors",
-    "status": "completed"
+    "content": "Create proper HomePage with white background and LED screen",
+    "status": "in_progress"
   },
   {
-    "content": "Update portfolio, contact, and about pages with dark text",
-    "status": "completed"
+    "content": "Add updated brand message 'Where Vision Meets Technology'",
+    "status": "pending"
   },
   {
-    "content": "Verify all text is visible with dark colors",
-    "status": "completed"
+    "content": "Test and verify final layout",
+    "status": "pending"
   }
 ]
