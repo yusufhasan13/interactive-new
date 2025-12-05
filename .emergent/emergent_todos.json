@@ -1,18 +1,14 @@
 [
   {
-    "content": "View IndoorLEDPage.js to locate pixel pitch and image",
-    "status": "completed"
+    "content": "Update Indoor LED page CTA text",
+    "status": "in_progress"
   },
   {
-    "content": "Update pixel pitch specifications",
-    "status": "completed"
+    "content": "Replace HomePage LED screen image with new image",
+    "status": "pending"
   },
   {
-    "content": "Replace image with new LED display image",
-    "status": "completed"
-  },
-  {
-    "content": "Test zoom functionality with new image",
-    "status": "completed"
+    "content": "Test both changes",
+    "status": "pending"
   }
 ]
