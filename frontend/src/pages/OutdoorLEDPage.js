@@ -46,8 +46,8 @@ export default function OutdoorLEDPage() {
           className="glass-panel rounded-2xl overflow-hidden">
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1762417419967-d5ccd2ebe463?auto=format&q=85"
-              alt="Outdoor LED Display"
+              src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&q=85"
+              alt="Building with Front-Facing Outdoor LED Display"
               className="w-full h-[500px] object-cover"
               style={{
                 filter: `brightness(${weather.sun}%) ${weather.rain ? 'blur(1px)' : ''} ${weather.sandstorm ? 'sepia(30%)' : ''}`,
