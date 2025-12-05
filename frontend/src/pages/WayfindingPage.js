@@ -58,8 +58,8 @@ export default function WayfindingPage() {
           className="glass-panel rounded-2xl overflow-hidden"
         >
           <img
-            src="https://images.pexels.com/photos/7317346/pexels-photo-7317346.jpeg?auto=compress&cs=tinysrgb&w=1200"
-            alt="Wayfinding Signage"
+            src="https://customer-assets.emergentagent.com/job_leddesigns/artifacts/ok1j9jxu_IMG_2941.jpg"
+            alt="MIM LED Signage - Discover, Define, Design, Deliver"
             className="w-full h-[500px] object-cover"
           />
         </motion.div>
