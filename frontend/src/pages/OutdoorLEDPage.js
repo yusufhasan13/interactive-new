@@ -30,10 +30,10 @@ export default function OutdoorLEDPage() {
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(255,107,0,0.15)] mb-6">
             <Building2 className="w-10 h-10 text-[#FF6B00]" />
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
             Built for the <span className="text-[#FF6B00]">Desert Sun</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             Outdoor signage in the GCC faces the world's harshest testing ground. MIM Outdoor Solutions combine IP65-rated durability with high-brightness diodes.
           </p>
         </motion.div>
@@ -58,11 +58,11 @@ export default function OutdoorLEDPage() {
               <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMiIgeTI9IjIwIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjAuNSIgb3BhY2l0eT0iMC4zIi8+PC9zdmc+')] opacity-70" />
             )}
             <div className="absolute top-4 right-4 glass-panel p-4 rounded-xl space-y-4">
-              <h4 className="font-semibold text-white mb-3" data-testid="weather-simulator-title">Weather Simulator</h4>
+              <h4 className="font-semibold text-black mb-3" data-testid="weather-simulator-title">Weather Simulator</h4>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <Wind className="w-4 h-4 text-[#FF6B00]" />
-                  <span className="text-sm text-white">Sandstorm</span>
+                  <span className="text-sm text-black">Sandstorm</span>
                 </div>
                 <Switch
                   checked={weather.sandstorm}
@@ -72,8 +72,8 @@ export default function OutdoorLEDPage() {
               </div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <CloudRain className="w-4 h-4 text-[#00F0FF]" />
-                  <span className="text-sm text-white">Rain</span>
+                  <CloudRain className="w-4 h-4 text-[#1e3a8a]" />
+                  <span className="text-sm text-black">Rain</span>
                 </div>
                 <Switch
                   checked={weather.rain}
@@ -84,7 +84,7 @@ export default function OutdoorLEDPage() {
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <Sun className="w-4 h-4 text-[#FFB020]" />
-                  <span className="text-sm text-white">Sun Intensity</span>
+                  <span className="text-sm text-black">Sun Intensity</span>
                 </div>
                 <Slider
                   value={[weather.sun]}
@@ -95,7 +95,7 @@ export default function OutdoorLEDPage() {
                   className="w-full"
                   data-testid="weather-simulator-slider-sun"
                 />
-                <p className="text-xs text-[#E0E0E0]">{weather.sun}% brightness</p>
+                <p className="text-xs text-gray-900">{weather.sun}% brightness</p>
               </div>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function OutdoorLEDPage() {
 
       {/* Features */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-8 text-center">
           Built to Last
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -119,8 +119,8 @@ export default function OutdoorLEDPage() {
               <div className="w-12 h-12 rounded-full bg-[rgba(255,107,0,0.15)] flex items-center justify-center mx-auto mb-4">
                 <Check className="w-6 h-6 text-[#FF6B00]" />
               </div>
-              <h3 className="text-lg font-display font-semibold text-white mb-2">{feature.title}</h3>
-              <p className="text-sm text-[#E0E0E0]">{feature.description}</p>
+              <h3 className="text-lg font-display font-semibold text-black mb-2">{feature.title}</h3>
+              <p className="text-sm text-gray-900">{feature.description}</p>
             </motion.div>
           ))}
         </div>
@@ -133,10 +133,10 @@ export default function OutdoorLEDPage() {
             <Badge className="bg-[rgba(255,107,0,0.15)] text-[#FF6B00] border-[#FF6B00] w-fit mb-4">
               The MIM Advantage
             </Badge>
-            <CardTitle className="text-2xl md:text-3xl font-display text-white mb-4">
+            <CardTitle className="text-2xl md:text-3xl font-display text-black mb-4">
               Structure & Screen
             </CardTitle>
-            <CardDescription className="text-[#E0E0E0] text-base">
+            <CardDescription className="text-gray-900 text-base">
               Unlike pure screen suppliers, we fabricate the steel skeleton that holds the screen. From massive highway pylons to building facade cladding, our Sharjah plant engineers the complete asset, ensuring wind-load stability and seamless architectural integration.
             </CardDescription>
           </CardHeader>
@@ -146,14 +146,14 @@ export default function OutdoorLEDPage() {
       {/* CTA */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-panel rounded-2xl p-8 md:p-12 text-center">
-          <h2 className="text-2xl md:text-3xl font-display font-bold text-white mb-4">
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-black mb-4">
             Need a Solution that Withstands the Elements?
           </h2>
-          <p className="text-[#E0E0E0] mb-6">Let's discuss your outdoor LED requirements.</p>
+          <p className="text-gray-900 mb-6">Let's discuss your outdoor LED requirements.</p>
           <Link to="/contact">
             <Button
               size="lg"
-              className="bg-[#FF6B00] hover:bg-[#E55F00] text-white font-semibold"
+              className="bg-[#FF6B00] hover:bg-[#E55F00] text-black font-semibold"
               data-testid="outdoor-led-cta-button">
               Request a Quote
             </Button>

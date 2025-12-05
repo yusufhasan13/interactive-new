@@ -59,10 +59,10 @@ export default function PortfolioPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-            A Legacy of <span className="text-[#00F0FF]">Landmarks</span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
+            A Legacy of <span className="text-[#1e3a8a]">Landmarks</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             From the intimate luxury of a Rado boutique to the massive scale of the Dubai Camel Racing Club, our work defines the visual landscape of the region.
           </p>
         </motion.div>
@@ -91,22 +91,22 @@ export default function PortfolioPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div className="absolute bottom-4 left-4 right-4">
-                      <ExternalLink className="w-5 h-5 text-white mb-2" />
-                      <p className="text-xs text-[#E0E0E0]">View Details</p>
+                      <ExternalLink className="w-5 h-5 text-black mb-2" />
+                      <p className="text-xs text-gray-900">View Details</p>
                     </div>
                   </div>
                 </div>
                 <div className="p-4">
                   <div className="flex items-center justify-between mb-2">
-                    <h3 className="text-lg font-display font-semibold text-white">{project.title}</h3>
+                    <h3 className="text-lg font-display font-semibold text-black">{project.title}</h3>
                   </div>
-                  <p className="text-sm text-[#00F0FF] mb-2">{project.client}</p>
-                  <p className="text-sm text-[#E0E0E0] mb-3">{project.description}</p>
+                  <p className="text-sm text-[#1e3a8a] mb-2">{project.client}</p>
+                  <p className="text-sm text-gray-900 mb-3">{project.description}</p>
                   <div className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
                       <Badge
                         key={tag}
-                        className="bg-[rgba(0,240,255,0.1)] text-[#00F0FF] border-[#00F0FF] text-xs"
+                        className="bg-[rgba(0,240,255,0.1)] text-[#1e3a8a] border-[#00F0FF] text-xs"
                       >
                         {tag}
                       </Badge>

@@ -38,10 +38,10 @@ export default function AboutPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-            About <span className="text-[#00F0FF]">My Inbox Media</span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
+            About <span className="text-[#1e3a8a]">My Inbox Media</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             The Middle East's premier architectural technology firm, bridging heavy steel fabrication with next-generation LED and AI experiences.
           </p>
         </motion.div>
@@ -64,10 +64,10 @@ export default function AboutPage() {
       {/* Story */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <div className="glass-panel rounded-2xl p-8 md:p-12">
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-6 text-center">
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-6 text-center">
             Our Story
           </h2>
-          <div className="space-y-4 text-[#E0E0E0] max-w-3xl mx-auto">
+          <div className="space-y-4 text-gray-900 max-w-3xl mx-auto">
             <p>
               My Inbox Media is not merely a vendor; we are an integrated architectural technology firm. Headquartered in Dubai/Sharjah, we operate a sprawling network across India, Canada, USA, KSA, Egypt, Australia, and Qatar.
             </p>
@@ -83,7 +83,7 @@ export default function AboutPage() {
 
       {/* Values */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-8 text-center">
           Our Values
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -97,11 +97,11 @@ export default function AboutPage() {
             >
               <Card className="glass-panel border-[var(--glass-border)] h-full glass-hover">
                 <CardHeader>
-                  <div className="w-14 h-14 rounded-xl bg-[rgba(0,240,255,0.15)] flex items-center justify-center mb-4 text-[#00F0FF]">
+                  <div className="w-14 h-14 rounded-xl bg-[rgba(0,240,255,0.15)] flex items-center justify-center mb-4 text-[#1e3a8a]">
                     {value.icon}
                   </div>
-                  <CardTitle className="text-white font-display text-xl">{value.title}</CardTitle>
-                  <CardDescription className="text-[#E0E0E0]">{value.description}</CardDescription>
+                  <CardTitle className="text-black font-display text-xl">{value.title}</CardTitle>
+                  <CardDescription className="text-gray-900">{value.description}</CardDescription>
                 </CardHeader>
               </Card>
             </motion.div>
@@ -113,19 +113,19 @@ export default function AboutPage() {
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-panel rounded-2xl p-8 md:p-12 text-center">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[rgba(0,240,255,0.15)] mb-4">
-            <Globe className="w-8 h-8 text-[#00F0FF]" />
+            <Globe className="w-8 h-8 text-[#1e3a8a]" />
           </div>
-          <h2 className="text-2xl md:text-3xl font-display font-bold text-white mb-4">
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-black mb-4">
             Global Footprint
           </h2>
-          <p className="text-[#E0E0E0] mb-6 max-w-2xl mx-auto">
+          <p className="text-gray-900 mb-6 max-w-2xl mx-auto">
             With operations spanning eight countries, we deliver architectural technology solutions at scale.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {['UAE', 'India', 'Canada', 'USA', 'KSA', 'Egypt', 'Australia', 'Qatar'].map((country) => (
               <Badge
                 key={country}
-                className="bg-[rgba(0,240,255,0.15)] text-[#00F0FF] border-[#00F0FF] px-4 py-2"
+                className="bg-[rgba(0,240,255,0.15)] text-[#1e3a8a] border-[#00F0FF] px-4 py-2"
               >
                 {country}
               </Badge>

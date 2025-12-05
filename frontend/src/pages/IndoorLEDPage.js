@@ -34,12 +34,12 @@ export default function IndoorLEDPage() {
           className="text-center mb-12"
         >
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,240,255,0.15)] mb-6">
-            <Cpu className="w-10 h-10 text-[#00F0FF]" />
+            <Cpu className="w-10 h-10 text-[#1e3a8a]" />
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-            Zero-Bezel <span className="text-[#00F0FF]">Immersion</span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
+            Zero-Bezel <span className="text-[#1e3a8a]">Immersion</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             In the boardroom or the luxury boutique, clarity is non-negotiable. Our indoor visual surfaces dissolve the line between physical walls and digital canvas.
           </p>
         </motion.div>
@@ -72,8 +72,8 @@ export default function IndoorLEDPage() {
                 </PopoverTrigger>
                 <PopoverContent className="glass-panel border-[var(--glass-border)] w-64">
                   <div className="space-y-4">
-                    <h4 className="font-semibold text-white">Magnification Control</h4>
-                    <p className="text-sm text-[#E0E0E0]">Zoom: {zoomLevel.toFixed(1)}x</p>
+                    <h4 className="font-semibold text-black">Magnification Control</h4>
+                    <p className="text-sm text-gray-900">Zoom: {zoomLevel.toFixed(1)}x</p>
                     <input
                       type="range"
                       min="1"
@@ -83,7 +83,7 @@ export default function IndoorLEDPage() {
                       onChange={(e) => setZoomLevel(parseFloat(e.target.value))}
                       className="w-full"
                     />
-                    <p className="text-xs text-[#E0E0E0]">
+                    <p className="text-xs text-gray-900">
                       At P1.5 pitch, individual pixels are visible at this zoom level, showcasing the retina-grade fidelity.
                     </p>
                   </div>
@@ -96,7 +96,7 @@ export default function IndoorLEDPage() {
 
       {/* Specifications */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-8 text-center">
           Technical Specifications
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -111,12 +111,12 @@ export default function IndoorLEDPage() {
               <Card className="glass-panel border-[var(--glass-border)] h-full">
                 <CardHeader>
                   <div className="flex items-start justify-between mb-2">
-                    <CardTitle className="text-white text-lg">{spec.feature}</CardTitle>
-                    <Badge className="bg-[rgba(0,240,255,0.15)] text-[#00F0FF] border-[#00F0FF]">
+                    <CardTitle className="text-black text-lg">{spec.feature}</CardTitle>
+                    <Badge className="bg-[rgba(0,240,255,0.15)] text-[#1e3a8a] border-[#00F0FF]">
                       {spec.spec}
                     </Badge>
                   </div>
-                  <CardDescription className="text-[#E0E0E0]">{spec.impact}</CardDescription>
+                  <CardDescription className="text-gray-900">{spec.impact}</CardDescription>
                 </CardHeader>
               </Card>
             </motion.div>
@@ -126,7 +126,7 @@ export default function IndoorLEDPage() {
 
       {/* Applications */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-8 text-center">
           Applications
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -140,10 +140,10 @@ export default function IndoorLEDPage() {
               className="glass-panel rounded-2xl p-6 glass-hover"
             >
               <div className="flex items-center mb-3">
-                <Check className="w-5 h-5 text-[#00F0FF] mr-2" />
-                <h3 className="text-xl font-display font-semibold text-white">{app.title}</h3>
+                <Check className="w-5 h-5 text-[#1e3a8a] mr-2" />
+                <h3 className="text-xl font-display font-semibold text-black">{app.title}</h3>
               </div>
-              <p className="text-[#E0E0E0]">{app.description}</p>
+              <p className="text-gray-900">{app.description}</p>
             </motion.div>
           ))}
         </div>
@@ -152,10 +152,10 @@ export default function IndoorLEDPage() {
       {/* CTA */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-panel rounded-2xl p-8 md:p-12 text-center">
-          <h2 className="text-2xl md:text-3xl font-display font-bold text-white mb-4">
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-black mb-4">
             Ready to Experience Retina-Grade Clarity?
           </h2>
-          <p className="text-[#E0E0E0] mb-6">Book a demo to see our P1.5 displays in action.</p>
+          <p className="text-gray-900 mb-6">Book a demo to see our P1.5 displays in action.</p>
           <Link to="/contact">
             <Button
               size="lg"

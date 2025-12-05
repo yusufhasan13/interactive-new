@@ -67,10 +67,10 @@ export default function ContactPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-            Let's Build <span className="text-[#00F0FF]">Something Remarkable</span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
+            Let's Build <span className="text-[#1e3a8a]">Something Remarkable</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             From concept to commissioning, we're here to help. Get in touch with our team today.
           </p>
         </motion.div>
@@ -95,8 +95,8 @@ export default function ContactPage() {
                   >
                     {info.icon}
                   </div>
-                  <CardTitle className="text-white font-display text-lg">{info.title}</CardTitle>
-                  <CardDescription className="text-[#E0E0E0]">{info.details}</CardDescription>
+                  <CardTitle className="text-black font-display text-lg">{info.title}</CardTitle>
+                  <CardDescription className="text-gray-900">{info.details}</CardDescription>
                 </CardHeader>
               </Card>
             </motion.div>
@@ -112,8 +112,8 @@ export default function ContactPage() {
         >
           <Card className="glass-panel border-[var(--glass-border)]">
             <CardHeader>
-              <CardTitle className="text-2xl font-display text-white">Send Us a Message</CardTitle>
-              <CardDescription className="text-[#E0E0E0]">
+              <CardTitle className="text-2xl font-display text-black">Send Us a Message</CardTitle>
+              <CardDescription className="text-gray-900">
                 Fill out the form below and we'll get back to you within 24 hours.
               </CardDescription>
             </CardHeader>
@@ -121,46 +121,46 @@ export default function ContactPage() {
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-sm font-medium text-white">Name *</label>
+                    <label className="text-sm font-medium text-black">Name *</label>
                     <Input
                       type="text"
                       placeholder="Your name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-white placeholder:text-[#E0E0E0]"
+                      className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-black placeholder:text-gray-900"
                       data-testid="contact-form-name-input"
                     />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-sm font-medium text-white">Email *</label>
+                    <label className="text-sm font-medium text-black">Email *</label>
                     <Input
                       type="email"
                       placeholder="your@email.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-white placeholder:text-[#E0E0E0]"
+                      className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-black placeholder:text-gray-900"
                       data-testid="contact-form-email-input"
                     />
                   </div>
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-medium text-white">Country</label>
+                  <label className="text-sm font-medium text-black">Country</label>
                   <Input
                     type="text"
                     placeholder="Your country"
                     value={formData.country}
                     onChange={(e) => setFormData({ ...formData, country: e.target.value })}
-                    className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-white placeholder:text-[#E0E0E0]"
+                    className="bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-black placeholder:text-gray-900"
                     data-testid="contact-form-country-input"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-medium text-white">Message *</label>
+                  <label className="text-sm font-medium text-black">Message *</label>
                   <Textarea
                     placeholder="Tell us about your project..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="min-h-[150px] bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-white placeholder:text-[#E0E0E0]"
+                    className="min-h-[150px] bg-[rgba(255,255,255,0.05)] border-[var(--glass-border)] text-black placeholder:text-gray-900"
                     data-testid="contact-form-message-input"
                   />
                 </div>

@@ -35,12 +35,12 @@ export default function VRPage() {
           className="text-center mb-12"
         >
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,240,255,0.15)] mb-6">
-            <Eye className="w-10 h-10 text-[#00F0FF]" />
+            <Eye className="w-10 h-10 text-[#1e3a8a]" />
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-            Step Inside the <span className="text-[#00F0FF]">Pixel</span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
+            Step Inside the <span className="text-[#1e3a8a]">Pixel</span>
           </h1>
-          <p className="text-lg md:text-xl text-[#E0E0E0] max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             Virtual Reality is the ultimate empathy engine. MIM's VR division creates immersive walkthroughs for real estate developers and tourism boards, allowing clients to "visit" the future before a single brick is laid.
           </p>
         </motion.div>
@@ -60,9 +60,9 @@ export default function VRPage() {
             />
             <div className="absolute inset-0 flex items-center justify-center bg-black/30">
               <div className="text-center glass-panel p-6 rounded-xl">
-                <Eye className="w-12 h-12 text-[#00F0FF] mx-auto mb-4" />
-                <p className="text-white font-semibold">360° VR Experience</p>
-                <p className="text-sm text-[#E0E0E0] mt-2">Interactive demo available on request</p>
+                <Eye className="w-12 h-12 text-[#1e3a8a] mx-auto mb-4" />
+                <p className="text-black font-semibold">360° VR Experience</p>
+                <p className="text-sm text-gray-900 mt-2">Interactive demo available on request</p>
               </div>
             </div>
           </div>
@@ -71,7 +71,7 @@ export default function VRPage() {
 
       {/* Capabilities */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-8 text-center">
           VR Capabilities
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -85,11 +85,11 @@ export default function VRPage() {
             >
               <Card className="glass-panel border-[var(--glass-border)] h-full glass-hover">
                 <CardHeader>
-                  <div className="w-12 h-12 rounded-lg bg-[rgba(0,240,255,0.15)] flex items-center justify-center mb-4 text-[#00F0FF]">
+                  <div className="w-12 h-12 rounded-lg bg-[rgba(0,240,255,0.15)] flex items-center justify-center mb-4 text-[#1e3a8a]">
                     {cap.icon}
                   </div>
-                  <CardTitle className="text-white font-display text-xl">{cap.title}</CardTitle>
-                  <CardDescription className="text-[#E0E0E0]">{cap.description}</CardDescription>
+                  <CardTitle className="text-black font-display text-xl">{cap.title}</CardTitle>
+                  <CardDescription className="text-gray-900">{cap.description}</CardDescription>
                 </CardHeader>
               </Card>
             </motion.div>
@@ -100,10 +100,10 @@ export default function VRPage() {
       {/* CTA */}
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-panel rounded-2xl p-8 md:p-12 text-center">
-          <h2 className="text-2xl md:text-3xl font-display font-bold text-white mb-4">
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-black mb-4">
             Explore the Possibilities of VR
           </h2>
-          <p className="text-[#E0E0E0] mb-6">Let's create an immersive experience for your project.</p>
+          <p className="text-gray-900 mb-6">Let's create an immersive experience for your project.</p>
           <Link to="/contact">
             <Button
               size="lg"
