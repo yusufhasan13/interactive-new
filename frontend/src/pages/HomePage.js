@@ -179,8 +179,8 @@ export default function HomePage() {
               <div className="relative w-full h-full rounded-3xl overflow-hidden border-8 border-slate-900 shadow-2xl shadow-blue-900/20 bg-black group transform hover:rotate-1 transition-transform duration-700">
                 {/* Main Screen Image */}
                 <img 
-                  src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop" 
-                  alt="High Resolution LED Screen Content" 
+                  src="https://customer-assets.emergentagent.com/job_leddesigns/artifacts/davez100_IMG_2944.jpg" 
+                  alt="MIM LED Display Showroom - High Resolution Screens" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
                 />
                 
