@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Cpu, Building2, Sparkles, Eye, Factory, Signpost, ShieldCheck, Leaf, Globe } from 'lucide-react';
+import { Cpu, Building2, Sparkles, Eye, Layers, Signpost, ShieldCheck, Leaf, Globe } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
@@ -13,48 +13,54 @@ export default function HomePage() {
       title: 'Indoor LED',
       description: 'Zero-bezel immersion with P1.5-P2.5 pixel pitch',
       path: '/indoor-led',
-      color: '#1e3a8a',
-      variant: 'blue',
+      bgColor: 'from-blue-500/20 to-cyan-500/20',
+      iconBg: 'bg-gradient-to-br from-blue-500 to-cyan-500',
+      iconColor: 'text-white',
     },
     {
       icon: <Building2 className="w-8 h-8" />,
       title: 'Outdoor LED',
       description: 'Built for desert sun, IP65-rated durability',
       path: '/outdoor-led',
-      color: '#991b1b',
-      variant: 'red',
+      bgColor: 'from-red-500/20 to-orange-500/20',
+      iconBg: 'bg-gradient-to-br from-red-500 to-orange-500',
+      iconColor: 'text-white',
     },
     {
       icon: <Sparkles className="w-8 h-8" />,
       title: 'Interactive AI',
       description: 'Generative AI experiences that engage',
       path: '/interactive',
-      color: '#1e3a8a',
-      variant: 'blue',
+      bgColor: 'from-purple-500/20 to-pink-500/20',
+      iconBg: 'bg-gradient-to-br from-purple-500 to-pink-500',
+      iconColor: 'text-white',
     },
     {
       icon: <Eye className="w-8 h-8" />,
       title: 'VR & Immersive',
       description: 'Step inside the pixel with VR environments',
       path: '/vr',
-      color: '#991b1b',
-      variant: 'red',
+      bgColor: 'from-indigo-500/20 to-purple-500/20',
+      iconBg: 'bg-gradient-to-br from-indigo-500 to-purple-500',
+      iconColor: 'text-white',
     },
     {
-      icon: <Factory className="w-8 h-8" />,
-      title: 'Fabrication',
-      description: 'ISO-certified manufacturing in Sharjah',
-      path: '/fabrication',
-      color: '#1e3a8a',
-      variant: 'blue',
+      icon: <Layers className="w-8 h-8" />,
+      title: 'Advanced Hardware',
+      description: 'Transparent LED (Glass/Mesh) | Flexible & Curved LED | COB (Chip-on-Board) Technology',
+      path: '/advanced-hardware',
+      bgColor: 'from-emerald-500/20 to-teal-500/20',
+      iconBg: 'bg-gradient-to-br from-emerald-500 to-teal-500',
+      iconColor: 'text-white',
     },
     {
       icon: <Signpost className="w-8 h-8" />,
       title: 'Wayfinding',
       description: 'Strategic navigation for built environments',
       path: '/wayfinding',
-      color: '#991b1b',
-      variant: 'red',
+      bgColor: 'from-amber-500/20 to-yellow-500/20',
+      iconBg: 'bg-gradient-to-br from-amber-500 to-yellow-500',
+      iconColor: 'text-white',
     },
   ];
 
@@ -261,24 +267,27 @@ export default function HomePage() {
             >
               <Link to={service.path}>
                 <Card
-                  className={`card-${service.variant} border-0 h-full group cursor-pointer hover:shadow-2xl transition-all duration-400 bg-white`}
-                  data-testid={`service-card-${service.title.toLowerCase().replace(' ', '-')}`}
+                  className={`relative border-0 h-full group cursor-pointer hover:shadow-2xl transition-all duration-500 overflow-hidden bg-gradient-to-br ${service.bgColor} backdrop-blur-xl hover:-translate-y-2 hover:scale-105`}
+                  data-testid={`service-card-${service.title.toLowerCase().replace(/[\s&]/g, '-')}`}
                 >
-                  <CardHeader>
+                  {/* Glassmorphism Background */}
+                  <div className="absolute inset-0 bg-white/40 backdrop-blur-md" />
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent" />
+                  
+                  <CardHeader className="relative z-10">
                     <div
-                      className="w-20 h-20 rounded-2xl flex items-center justify-center mb-4 transition-all duration-300 group-hover:scale-110"
-                      style={{ 
-                        background: service.variant === 'blue' 
-                          ? 'linear-gradient(135deg, #dbeafe, #bfdbfe)' 
-                          : 'linear-gradient(135deg, #fee2e2, #fecaca)',
-                        color: service.color 
-                      }}
+                      className={`w-20 h-20 rounded-2xl flex items-center justify-center mb-4 transition-all duration-500 group-hover:scale-110 group-hover:rotate-6 ${service.iconBg} shadow-lg`}
                     >
-                      {service.icon}
+                      <div className={service.iconColor}>
+                        {service.icon}
+                      </div>
                     </div>
-                    <CardTitle className="text-black font-display text-xl mb-2">{service.title}</CardTitle>
-                    <CardDescription className="text-gray-900">{service.description}</CardDescription>
+                    <CardTitle className="text-black font-display text-xl mb-3 group-hover:text-[#1e3a8a] transition-colors">{service.title}</CardTitle>
+                    <CardDescription className="text-gray-800 font-medium leading-relaxed">{service.description}</CardDescription>
                   </CardHeader>
+                  
+                  {/* Border Glow Effect */}
+                  <div className="absolute inset-0 border-2 border-white/30 rounded-xl group-hover:border-white/50 transition-all duration-500" />
                 </Card>
               </Link>
             </motion.div>
