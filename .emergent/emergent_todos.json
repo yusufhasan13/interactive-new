@@ -1,18 +1,18 @@
 [
   {
-    "content": "Restructure Navigation to add Services dropdown menu",
-    "status": "completed"
+    "content": "Update Outdoor LED weather simulator text to white and bold",
+    "status": "in_progress"
   },
   {
-    "content": "Add About Us tab next to Home",
-    "status": "completed"
+    "content": "Change Services to Products in navigation",
+    "status": "pending"
   },
   {
-    "content": "Implement hover dropdown for services menu",
-    "status": "completed"
+    "content": "Fix dropdown closing when hovering over dropdown items",
+    "status": "pending"
   },
   {
-    "content": "Test desktop and mobile navigation",
-    "status": "completed"
+    "content": "Test all changes",
+    "status": "pending"
   }
 ]
