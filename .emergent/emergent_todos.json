@@ -1,18 +1,18 @@
 [
   {
     "content": "Update Outdoor LED weather simulator text to white and bold",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Change Services to Products in navigation",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Fix dropdown closing when hovering over dropdown items",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test all changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
