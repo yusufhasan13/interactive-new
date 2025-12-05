@@ -17,7 +17,7 @@ export default function AboutPage() {
       icon: <Zap className="w-7 h-7" />,
       title: 'The Pulse',
       subtitle: 'Gamification DNA',
-      description: 'Drawing from My Inbox Media's deep expertise, we embed gamification mechanics into physical environments. Turning passive viewers into active players through interaction.',
+      description: 'Drawing from My Inbox Media\'s deep expertise, we embed gamification mechanics into physical environments. Turning passive viewers into active players through interaction.',
       bgColor: 'from-purple-500/20 to-pink-500/20',
       iconBg: 'bg-gradient-to-br from-purple-500 to-pink-500',
     },
