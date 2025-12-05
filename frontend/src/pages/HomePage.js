@@ -141,19 +141,19 @@ export default function HomePage() {
               style={{ borderRadius: '9999px' }}
             >
               <Globe className="w-5 h-5 text-[#2563eb]" />
-              <span className="text-sm font-semibold text-gray-700">16 Years of Global Excellence</span>
+              <span className="text-sm font-semibold text-black">16 Years of Global Excellence</span>
             </motion.div>
 
             <h1
-              className="text-4xl sm:text-5xl lg:text-7xl font-display font-bold text-gray-900 mb-6 tracking-tight"
+              className="text-4xl sm:text-5xl lg:text-7xl font-display font-bold text-black mb-6 tracking-tight"
               data-testid="hero-title"
             >
               Constructing the Future.
               <br />
               <span className="gradient-text">Illuminating the Now.</span>
             </h1>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8 leading-relaxed">
-              <strong className="text-gray-900">MiM Global Trading</strong>, a subsidiary of My Inbox Media, 
+            <p className="text-lg sm:text-xl text-gray-800 max-w-3xl mx-auto mb-8 leading-relaxed">
+              <strong className="text-black">MiM Global Trading</strong>, a subsidiary of My Inbox Media, 
               is the Middle East's only ISO-certified partner bridging heavy steel fabrication with 
               next-generation LED and AI experiences. Operating across 8 countries for 16 years.
             </p>
@@ -163,7 +163,7 @@ export default function HomePage() {
               <Link to="/contact">
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-[#2563eb] to-[#3b82f6] hover:from-[#1d4ed8] hover:to-[#2563eb] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-blue"
+                  className="bg-gradient-to-r from-[#1e3a8a] to-[#1e40af] hover:from-[#1e3a8a] hover:to-[#2563eb] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-blue"
                   data-testid="hero-primary-cta-button"
                 >
                   Book a Demo
@@ -172,7 +172,7 @@ export default function HomePage() {
               <Link to="/portfolio">
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-[#dc2626] to-[#ef4444] hover:from-[#b91c1c] hover:to-[#dc2626] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-red"
+                  className="bg-gradient-to-r from-[#991b1b] to-[#b91c1c] hover:from-[#991b1b] hover:to-[#dc2626] hover:shadow-2xl text-white font-semibold shadow-xl transition-all duration-300 hover:scale-105 glow-red"
                   data-testid="hero-secondary-cta-button"
                 >
                   View Portfolio
@@ -182,11 +182,11 @@ export default function HomePage() {
 
             {/* Badges */}
             <div className="flex flex-wrap gap-3 justify-center items-center mb-8">
-              <Badge className="bg-blue-50 text-[#2563eb] border-2 border-[#2563eb] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
+              <Badge className="bg-blue-50 text-[#1e3a8a] border-2 border-[#1e3a8a] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
                 <ShieldCheck className="w-4 h-4 mr-2" />
                 ISO 9001:2015 Certified
               </Badge>
-              <Badge className="bg-red-50 text-[#dc2626] border-2 border-[#dc2626] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
+              <Badge className="bg-red-50 text-[#991b1b] border-2 border-[#991b1b] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
                 <Leaf className="w-4 h-4 mr-2" />
                 USGBC Member
               </Badge>
@@ -211,7 +211,7 @@ export default function HomePage() {
                     <span className="text-2xl transform group-hover:scale-125 transition-transform duration-300">
                       {country.flag}
                     </span>
-                    <span className="text-xs text-gray-600 font-medium">{country.name}</span>
+                    <span className="text-xs text-black font-medium">{country.name}</span>
                   </motion.div>
                 ))}
               </div>
@@ -231,24 +231,24 @@ export default function HomePage() {
         >
           <div className="outline-box float-delay-1 hover:shadow-2xl transition-all duration-400">
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center mb-4">
-              <ShieldCheck className="w-8 h-8 text-[#2563eb]" />
+              <ShieldCheck className="w-8 h-8 text-[#1e3a8a]" />
             </div>
-            <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Precision Engineering</h3>
-            <p className="text-gray-600 leading-relaxed">ISO 9001:2015 certified fabrication with quality assurance at every step.</p>
+            <h3 className="text-xl font-display font-bold text-black mb-3">Precision Engineering</h3>
+            <p className="text-gray-900 leading-relaxed">ISO 9001:2015 certified fabrication with quality assurance at every step.</p>
           </div>
           <div className="outline-box float-delay-2 hover:shadow-2xl transition-all duration-400">
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-100 to-red-200 flex items-center justify-center mb-4">
-              <Sparkles className="w-8 h-8 text-[#dc2626]" />
+              <Sparkles className="w-8 h-8 text-[#991b1b]" />
             </div>
-            <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Immersive Tech</h3>
-            <p className="text-gray-600 leading-relaxed">Micro-LEDs, VR environments, and Generative AI experiences.</p>
+            <h3 className="text-xl font-display font-bold text-black mb-3">Immersive Tech</h3>
+            <p className="text-gray-900 leading-relaxed">Micro-LEDs, VR environments, and Generative AI experiences.</p>
           </div>
           <div className="outline-box float-delay-3 hover:shadow-2xl transition-all duration-400">
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-100 to-red-100 flex items-center justify-center mb-4">
-              <Leaf className="w-8 h-8 text-[#2563eb]" />
+              <Leaf className="w-8 h-8 text-[#1e3a8a]" />
             </div>
-            <h3 className="text-xl font-display font-bold text-gray-900 mb-3">Green Commitment</h3>
-            <p className="text-gray-600 leading-relaxed">US Green Building Council Member with eco-friendly solutions.</p>
+            <h3 className="text-xl font-display font-bold text-black mb-3">Green Commitment</h3>
+            <p className="text-gray-900 leading-relaxed">US Green Building Council Member with eco-friendly solutions.</p>
           </div>
         </motion.div>
       </section>
@@ -262,10 +262,10 @@ export default function HomePage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-3xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl md:text-5xl font-display font-bold text-black mb-4">
             Comprehensive Solutions
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-900 max-w-2xl mx-auto"
             From concept to commissioning, we deliver architectural technology at scale.
           </p>
         </motion.div>
@@ -296,8 +296,8 @@ export default function HomePage() {
                     >
                       {service.icon}
                     </div>
-                    <CardTitle className="text-gray-900 font-display text-xl mb-2">{service.title}</CardTitle>
-                    <CardDescription className="text-gray-600">{service.description}</CardDescription>
+                    <CardTitle className="text-black font-display text-xl mb-2">{service.title}</CardTitle>
+                    <CardDescription className="text-gray-900">{service.description}</CardDescription>
                   </CardHeader>
                 </Card>
               </Link>
@@ -315,7 +315,7 @@ export default function HomePage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-black mb-4">
               Trusted by Leading Brands
             </h2>
           </motion.div>
@@ -330,7 +330,7 @@ export default function HomePage() {
                 className={`outline-box float-delay-${index + 1} hover:shadow-xl transition-all duration-300 cursor-pointer`}
                 data-testid={`client-${client.toLowerCase().replace(' ', '-')}`}
               >
-                <span className="text-gray-700 font-semibold">{client}</span>
+                <span className="text-black font-semibold">{client}</span>
               </motion.div>
             ))}
           </div>
