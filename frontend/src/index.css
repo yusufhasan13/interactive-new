@@ -110,6 +110,10 @@
     }
   }
   
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
   /* Staggered float animations */
   .float-delay-1 { animation-delay: 0.5s; }
   .float-delay-2 { animation-delay: 1s; }
