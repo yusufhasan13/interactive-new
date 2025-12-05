@@ -1,18 +1,18 @@
 [
   {
     "content": "View WayfindingPage.js to locate current image",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Replace old image with new LED signage image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Update alt text for the new image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify Wayfinding page changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
