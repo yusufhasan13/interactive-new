@@ -1,14 +1,14 @@
 [
   {
     "content": "Update Navigation to remove continuous floating animation",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Apply floating animation only on hover",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify hover-only animation",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
