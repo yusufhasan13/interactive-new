@@ -1,18 +1,18 @@
 [
   {
-    "content": "Remove Fabrication page route from App.js",
-    "status": "completed"
+    "content": "View Navigation component to understand current button design",
+    "status": "in_progress"
   },
   {
-    "content": "Remove Fabrication link from Navigation component",
-    "status": "completed"
+    "content": "Apply floating animation effect to navigation buttons",
+    "status": "pending"
   },
   {
-    "content": "Remove Fabrication link from Footer component",
-    "status": "completed"
+    "content": "Add crisp styling with enhanced shadows and borders",
+    "status": "pending"
   },
   {
-    "content": "Test and verify all changes",
-    "status": "completed"
+    "content": "Test and verify navigation button animations",
+    "status": "pending"
   }
 ]
