@@ -265,7 +265,7 @@ export default function HomePage() {
           <h2 className="text-3xl md:text-5xl font-display font-bold text-black mb-4">
             Comprehensive Solutions
           </h2>
-          <p className="text-lg text-gray-900 max-w-2xl mx-auto"
+          <p className="text-lg text-gray-900 max-w-2xl mx-auto">
             From concept to commissioning, we deliver architectural technology at scale.
           </p>
         </motion.div>
