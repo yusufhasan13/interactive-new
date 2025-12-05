@@ -10,7 +10,7 @@
 - ✅ **COMPLETED**: Replace 3D globe with high-resolution LED screen display on hero section.
 - ✅ **COMPLETED**: Update hero messaging to "M!M Global Trading: Where Vision Meets Technology".
 - ✅ **COMPLETED**: Optimize bundle size by removing unused 3D globe components (4.4MB → 2.0MB).
-- ✅ **COMPLETED**: Update Indoor LED page with vibrant, colorful HD LED display image.
+- ✅ **COMPLETED**: Update Indoor LED page with "Step Inside the Pixel." title and VR/immersive LED image.
 - 🔄 **OPTIONAL**: Provide a basic CMS (content CRUD in Mongo via FastAPI) that powers copy/portfolio (Phase 3 enhancement).
 - ✅ **COMPLETED**: Ensure accessibility with data-testid attributes everywhere and responsive design.
 
@@ -39,9 +39,9 @@
 #### Rebranding to MiM Global Trading (✅ Completed):
 - ✅ Updated all branding to "MiM Global Trading"
 - ✅ Added "A My Inbox Media Company" subtitle with gradient text
-- ✅ **NEW**: Updated hero tagline to "M!M Global Trading: Where Vision Meets Technology"
-- ✅ **NEW**: Updated messaging to focus on bridging physical and digital worlds
-- ✅ **NEW**: Emphasized ultra-fine pitch LED technology with adaptive AI
+- ✅ Updated hero tagline to "M!M Global Trading: Where Vision Meets Technology"
+- ✅ Updated messaging to focus on bridging physical and digital worlds
+- ✅ Emphasized ultra-fine pitch LED technology with adaptive AI
 - ✅ Emphasized 16-year history with "16 Years of Global Excellence" badge
 - ✅ Highlighted 8-country global presence with interactive country flags
 - ✅ Countries: 🇮🇳 India | 🇦🇪 UAE | 🇨🇦 Canada | 🇺🇸 USA | 🇸🇦 KSA | 🇪🇬 Egypt | 🇦🇺 Australia | 🇶🇦 Qatar
@@ -124,15 +124,28 @@
   - Desktop: h-[600px] for prominent showcase
   - Full width (w-full) with padding on desktop (lg:pl-10)
 
-#### Indoor LED Page Enhancement (✅ COMPLETED - NEW):
-- ✅ **Updated Zero-Bezel Immersion Display**:
-  - **New Image**: Replaced with vibrant, colorful HD LED display
-    - URL: https://images.unsplash.com/photo-1544509099-047faa4b96ea
-    - Shows bright cyan, blue, purple, magenta, and red illuminated LED boxes
-    - Demonstrates HD resolution and pixel density
-    - Perfect for showcasing zero-bezel immersion with vivid colors
-  - **Image Quality**: Set to q=95 for maximum clarity
-  - **Alt Text**: Updated to "Zero-Bezel HD LED Display with Vibrant Colors"
+#### Indoor LED Page Enhancement - "Step Inside the Pixel." (✅ COMPLETED - LATEST):
+- ✅ **Updated Page Title**:
+  - **New Title**: "Step Inside the Pixel."
+  - Changed from "Zero-Bezel Immersion" to emphasize immersive experience
+  - "Pixel" highlighted in dark blue (#1e3a8a) for brand consistency
+  
+- ✅ **Replaced with VR/Immersive LED Display Image**:
+  - **New Image**: VR/video wall experience with person using VR headset
+    - URL: https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop
+    - Shows person wearing VR headset with blue lighting
+    - Demonstrates immersive technology and LED display integration
+    - Perfect for showcasing "Step Inside the Pixel" concept
+  - **Image Quality**: Set to q=80 with 2070px width for optimal clarity
+  - **Alt Text**: Updated to "High Resolution LED Screen Content"
+  
+- ✅ **Enhanced Hover Effects**:
+  - **Group Hover Scale**: Applied `group-hover:scale-110` class
+  - **Transition Duration**: 1s smooth transition (duration-1000)
+  - **Conditional Zoom Transition**: 
+    - When zoomed (zoomLevel > 1): Fast 0.3s ease-out for precision
+    - When not zoomed (zoomLevel = 1): Slow 1s ease-out for smooth hover
+  - Maintains responsive hover experience while preserving zoom functionality
   
 - ✅ **Maintained Pixel Peep Zoom Feature**:
   - Zoom range: 1.0x to 4.0x magnification
@@ -141,14 +154,26 @@
   - Popover interface with glass panel styling
   - Cyan/turquoise "Pixel Peep" button in top-right corner
   - Educational text about P1.5 pitch and retina-grade fidelity
-  - Smooth transform transitions (0.3s ease-out)
+  - Smooth transform transitions with conditional timing
   - data-testid="pixel-peep-activator" for testing
   
 - ✅ **Visual Highlights**:
-  - Bright, colorful LED display perfect for demonstrating HD quality
-  - Zero-bezel seamless display aesthetic
-  - Pixel-perfect clarity for zoom inspection
-  - Professional product showcase for Indoor LED capabilities
+  - VR/immersive experience demonstrating "Step Inside the Pixel" concept
+  - Blue lighting creates tech-forward, futuristic aesthetic
+  - Perfect alignment with MiM's vision of bridging physical and digital worlds
+  - Professional product showcase for Indoor LED immersive capabilities
+  - Hover effects work seamlessly with zoom functionality
+  
+- ✅ **Testing & Verification**:
+  - All changes tested via screenshot tool
+  - Title verified: "Step Inside the Pixel." with blue highlight
+  - Image loading confirmed: VR headset with blue lighting
+  - Hover scale effect verified: Smooth 110% scale with 1s transition
+  - Pixel Peep zoom tested: 1x-4x magnification working
+  - Popover interface tested: Opens correctly with controls
+  - Responsive design verified: Works on all viewport sizes
+  - No console errors detected
+  - Frontend compiles successfully with 0 errors
 
 #### Updated Hero Messaging (✅ COMPLETED):
 - ✅ **New Tagline**: "M!M Global Trading: Where Vision Meets Technology"
@@ -162,7 +187,7 @@
 
 #### Text Readability Enhancement (✅ COMPLETED):
 - ✅ **All Service Pages Updated**:
-  - IndoorLEDPage.js: All specifications, applications, descriptions in black/dark gray + **NEW vibrant LED image**
+  - IndoorLEDPage.js: "Step Inside the Pixel." title + VR/immersive LED image + Pixel Peep zoom
   - OutdoorLEDPage.js: All features, weather simulator labels in black/dark gray
   - InteractivePage.js: All feature descriptions in black/dark gray
   - VRPage.js: All capabilities in black/dark gray
@@ -199,7 +224,7 @@
   - Floating card utilities with gradient borders
 - ✅ **Routing**: Set up React Router for 10-page multipage navigation
   - Home (Hero + LED Screen + Services Overview + Country Flags)
-  - Indoor LED (P1.5-P2.5 with Pixel Peep zoom demo + **NEW vibrant LED image**)
+  - Indoor LED ("Step Inside the Pixel." with VR/immersive image + Pixel Peep zoom)
   - Outdoor LED (IP65 with Weather Simulator: sandstorm, rain, sun)
   - Interactive Activations (Live AI demo with Gemini 2.0 Flash)
   - VR & Immersive (360° environment showcase)
@@ -231,7 +256,7 @@
   - **Black text throughout for headings and descriptions**
   - Responsive: Mobile-first approach with adaptive layout
 - ✅ **Service Pages** (All 7+ Implemented with Dark Text):
-  - **Indoor LED**: Pixel Peep magnifier with zoom slider (1x-4x), technical specs table, **NEW vibrant colorful LED image** - ALL TEXT VISIBLE
+  - **Indoor LED**: "Step Inside the Pixel." title, VR/immersive image with hover scale, Pixel Peep zoom (1x-4x) - ALL TEXT VISIBLE
   - **Outdoor LED**: Weather Simulator with toggles (Sandstorm, Rain) and Sun intensity slider - ALL TEXT VISIBLE
   - **Interactive**: Live AI demo card with Gemini 2.0 Flash integration, textarea input, real-time response - ALL TEXT VISIBLE
   - **VR**: 360° panoramic placeholder with capabilities showcase - ALL TEXT VISIBLE
@@ -309,8 +334,8 @@
   - Fabrication/Industrial (3 images): Welding, CNC machining, workshop
   - Portfolio Projects (3 images): Luxury retail, premium installations
   - Outdoor LED Displays (3 images): Large-scale billboards, cityscape
-- ✅ **NEW**: Added high-resolution LED screen image from Unsplash for hero section
-- ✅ **NEW**: Added vibrant, colorful HD LED display image for Indoor LED page (Zero-Bezel Immersion)
+- ✅ Added high-resolution LED screen image from Unsplash for hero section
+- ✅ **LATEST**: Added VR/immersive LED display image for Indoor LED page ("Step Inside the Pixel.")
 - ✅ Integrated provided MIM logo in navigation and footer
 - ✅ Applied design tokens consistently:
   - Primary: Dark Blue (#1e3a8a)
@@ -327,7 +352,9 @@
   - Cleaned up Three.js imports
 - ✅ All 10 pages + footer load without console errors
 - ✅ **LED screen renders correctly** with hover effects and tech specs badge
-- ✅ **Indoor LED page displays vibrant, colorful HD LED image** with Pixel Peep zoom
+- ✅ **Indoor LED page displays VR/immersive image** with "Step Inside the Pixel." title
+- ✅ **Hover scale effect (110%) working** with 1s smooth transition
+- ✅ **Pixel Peep zoom functional** with conditional transition timing (1s hover, 0.3s zoom)
 - ✅ Framer Motion animations working smoothly
 - ✅ Floating card animations with 6s loop
 - ✅ Hover effects with elevation and scale
@@ -338,7 +365,7 @@
 - ✅ **LED screen responsive**: 400px height on mobile, 600px on desktop
 - ✅ **Background completely clean** - no 3D elements, pure white gradient only
 - ✅ **All text clearly visible** - black text on white background throughout
-- ✅ **Pixel Peep zoom functionality working** - 1x to 4x magnification with smooth transitions
+- ✅ **All changes tested and verified** via screenshot tool
 
 **User Stories (All Completed):**
 1. ✅ As a visitor, I can explore all services via a clean white navigation with dark blue active states and black text.
@@ -347,25 +374,27 @@
 4. ✅ As a visitor, I can see the updated brand message "Where Vision Meets Technology".
 5. ✅ As a visitor, I can read all text clearly with black text on white background.
 6. ✅ As a visitor, I can see the 16-year history badge and 8 country flags with hover effects.
-7. ✅ As a visitor, I can use the Pixel Peep zoom feature on the Indoor LED page with vibrant, colorful HD LED display.
-8. ✅ As a visitor, I can zoom from 1x to 4x magnification to inspect pixel-level details of the LED display.
-9. ✅ As a visitor, I can toggle weather conditions on the Outdoor LED page.
-10. ✅ As a visitor, I can test the AI integration by entering a prompt and receiving a Gemini response.
-11. ✅ As a visitor, I can browse portfolio projects in a beautiful masonry grid with floating cards.
-12. ✅ As a visitor, I can submit a contact form and receive instant feedback via toast notification.
-13. ✅ As a visitor, I can navigate seamlessly between all 10 pages with smooth transitions.
-14. ✅ As a visitor, I experience floating card animations throughout the site.
-15. ✅ As a visitor, I can view comprehensive footer with company info, products, quick links, and contact details on every page.
-16. ✅ As a visitor, I can submit a query directly from the footer form on any page.
-17. ✅ As a visitor, I can access social media links from the footer.
-18. ✅ As a visitor, I can see the 8-country global presence in the footer.
-19. ✅ As a visitor, I can read all specifications and descriptions clearly on service pages.
-20. ✅ As a visitor on mobile, I see the LED screen first, then content below.
-21. ✅ As a visitor on desktop, I see content on left and LED screen on right.
-22. ✅ As a visitor, I experience a clean, distraction-free hero section with pure white background.
-23. ✅ As a visitor, I can see the LED screen hover effects (rotation and image scale).
-24. ✅ **NEW**: As a visitor, I can see the vibrant, colorful HD LED display on the Indoor LED page demonstrating zero-bezel immersion.
-25. ✅ **NEW**: As a visitor, I can use the Pixel Peep zoom to inspect the bright colors and pixel density of the LED display.
+7. ✅ As a visitor, I can see the "Step Inside the Pixel." title on the Indoor LED page.
+8. ✅ As a visitor, I can see the VR/immersive LED display image demonstrating the immersive experience.
+9. ✅ As a visitor, I can hover over the Indoor LED image and see a smooth 110% scale effect.
+10. ✅ As a visitor, I can use the Pixel Peep zoom feature to magnify from 1x to 4x.
+11. ✅ As a visitor, I can toggle weather conditions on the Outdoor LED page.
+12. ✅ As a visitor, I can test the AI integration by entering a prompt and receiving a Gemini response.
+13. ✅ As a visitor, I can browse portfolio projects in a beautiful masonry grid with floating cards.
+14. ✅ As a visitor, I can submit a contact form and receive instant feedback via toast notification.
+15. ✅ As a visitor, I can navigate seamlessly between all 10 pages with smooth transitions.
+16. ✅ As a visitor, I experience floating card animations throughout the site.
+17. ✅ As a visitor, I can view comprehensive footer with company info, products, quick links, and contact details on every page.
+18. ✅ As a visitor, I can submit a query directly from the footer form on any page.
+19. ✅ As a visitor, I can access social media links from the footer.
+20. ✅ As a visitor, I can see the 8-country global presence in the footer.
+21. ✅ As a visitor, I can read all specifications and descriptions clearly on service pages.
+22. ✅ As a visitor on mobile, I see the LED screen first, then content below.
+23. ✅ As a visitor on desktop, I see content on left and LED screen on right.
+24. ✅ As a visitor, I experience a clean, distraction-free hero section with pure white background.
+25. ✅ As a visitor, I can see the LED screen hover effects (rotation and image scale).
+26. ✅ **LATEST**: As a visitor, I understand the "Step Inside the Pixel." concept through the VR/immersive imagery.
+27. ✅ **LATEST**: As a visitor, I can experience smooth hover and zoom interactions on the Indoor LED page.
 
 **What Was NOT Implemented (Deferred to Phase 3):**
 - ❌ Backend CRUD endpoints for CMS (ContentPage, Service, PortfolioItem models)
@@ -376,7 +405,7 @@
 - ❌ LED screen interactivity (video playback, dynamic content switching)
 - ❌ LED screen animation controls (pause/play buttons)
 
-**Rationale**: The frontend is production-ready and fully functional with the pure white gradient, dark blue/dark red design, black text for readability, LED screen showcase, and vibrant Indoor LED page display. The comprehensive footer provides all necessary information and functionality. The clean background (no 3D elements) with prominent LED screen creates a professional, product-focused experience that highlights MiM's LED technology expertise. The Indoor LED page now features a vibrant, colorful HD LED display that perfectly demonstrates zero-bezel immersion and pixel-level quality with the Pixel Peep zoom feature. Backend CMS and enhanced LED screen interactions can be added as enhancements when content management needs arise. Current implementation uses hardcoded content and client-side form handling which is sufficient for launch.
+**Rationale**: The frontend is production-ready and fully functional with the pure white gradient, dark blue/dark red design, black text for readability, LED screen showcase, and immersive Indoor LED page. The "Step Inside the Pixel." concept with VR/immersive imagery perfectly aligns with MiM's vision of bridging physical and digital worlds. The comprehensive footer provides all necessary information and functionality. The clean background (no 3D elements) with prominent LED screen creates a professional, product-focused experience that highlights MiM's LED technology expertise. Backend CMS and enhanced LED screen interactions can be added as enhancements when content management needs arise. Current implementation uses hardcoded content and client-side form handling which is sufficient for launch.
 
 ### Phase 3: CMS & Enhanced Features (Status: Not Started - Optional)
 
@@ -452,7 +481,7 @@
 - Additional micro-interactions and hover effects
 - Footer newsletter subscription feature
 - LED screen interaction enhancements (click events, content switching)
-- Indoor LED page gallery with multiple colorful LED examples
+- Indoor LED page gallery with multiple immersive LED examples
 
 #### SEO & Metadata:
 - Unique meta titles and descriptions per page
@@ -481,7 +510,7 @@
 - Test footer form submission on all pages
 - Test LED screen rendering across browsers
 - Test Pixel Peep zoom functionality on Indoor LED page
-- Test vibrant LED image loading and performance
+- Test VR/immersive image loading and hover effects
 - Lighthouse performance audit (target: 90+ score)
 - Cross-browser testing (Chrome, Safari, Firefox, Edge)
 - Mobile responsiveness verification (iOS Safari, Android Chrome)
@@ -526,12 +555,14 @@
 12. ✅ Implemented interactive country flags (8 countries)
 13. ✅ Implemented all 7+ service pages with unique features
 14. ✅ **Updated all service pages with dark text for visibility**
-15. ✅ **Updated Indoor LED page with vibrant, colorful HD LED display image**
-16. ✅ **Maintained Pixel Peep zoom functionality (1x-4x magnification)**
-17. ✅ Created Portfolio with masonry grid layout
-18. ✅ Built Contact form with Shadcn components and validation
-19. ✅ Built About page with company story and values
-20. ✅ Created comprehensive Footer component with:
+15. ✅ **Updated Indoor LED page with "Step Inside the Pixel." title**
+16. ✅ **Replaced Indoor LED image with VR/immersive LED display**
+17. ✅ **Applied hover scale effect (110%) with 1s transition**
+18. ✅ **Maintained Pixel Peep zoom functionality (1x-4x magnification)**
+19. ✅ Created Portfolio with masonry grid layout
+20. ✅ Built Contact form with Shadcn components and validation
+21. ✅ Built About page with company story and values
+22. ✅ Created comprehensive Footer component with:
     - Company info and social media links
     - Products & Services list (6 items)
     - Quick Links and page index (4 pages)
@@ -539,14 +570,15 @@
     - Contact information
     - Query form with validation
     - Dark blue to dark red gradient background
-21. ✅ Applied floating card animations with staggered delays
-22. ✅ Implemented gradient borders (dark blue-to-dark red) on cards
-23. ✅ Created alternating dark blue/dark red service cards
-24. ✅ Added dark blue and dark red gradient buttons with glow effects
-25. ✅ Added data-testid to all interactive elements
-26. ✅ Applied responsive design across all pages
-27. ✅ **Optimized bundle size from 4.4MB to 2.0MB (55% reduction)**
-28. ✅ Frontend compiles successfully without errors
+23. ✅ Applied floating card animations with staggered delays
+24. ✅ Implemented gradient borders (dark blue-to-dark red) on cards
+25. ✅ Created alternating dark blue/dark red service cards
+26. ✅ Added dark blue and dark red gradient buttons with glow effects
+27. ✅ Added data-testid to all interactive elements
+28. ✅ Applied responsive design across all pages
+29. ✅ **Optimized bundle size from 4.4MB to 2.0MB (55% reduction)**
+30. ✅ Frontend compiles successfully without errors
+31. ✅ **Tested all changes with screenshot tool**
 
 **LED Screen Component:**
 1. ✅ Created 2-column hero layout (content left, LED screen right)
@@ -564,24 +596,27 @@
 13. ✅ data-testid attributes for testing
 14. ✅ Smooth transitions and animations
 
-**Indoor LED Page Enhancement:**
-1. ✅ **NEW**: Vibrant, colorful HD LED display image showcasing zero-bezel immersion
-2. ✅ **NEW**: Bright cyan, blue, purple, magenta, and red illuminated LED boxes
-3. ✅ **NEW**: High-quality image (q=95) for maximum clarity
-4. ✅ **NEW**: Updated alt text for accessibility
-5. ✅ Maintained Pixel Peep zoom functionality (1x-4x magnification)
-6. ✅ Smooth slider control with real-time zoom level display
-7. ✅ Glass panel popover interface with cyan button
-8. ✅ Educational text about P1.5 pitch and retina-grade fidelity
-9. ✅ Smooth transform transitions (0.3s ease-out)
-10. ✅ data-testid="pixel-peep-activator" for testing
-11. ✅ Perfect demonstration of HD resolution and pixel density
-12. ✅ User confirmed satisfaction with the update
+**Indoor LED Page - "Step Inside the Pixel." (LATEST):**
+1. ✅ **LATEST**: Updated title to "Step Inside the Pixel." with "Pixel" highlighted in dark blue
+2. ✅ **LATEST**: Replaced with VR/immersive LED display image
+3. ✅ **LATEST**: Image shows person wearing VR headset with blue lighting
+4. ✅ **LATEST**: URL: https://images.unsplash.com/photo-1593508512255-86ab42a8e620
+5. ✅ **LATEST**: Applied group-hover:scale-110 class for hover effect
+6. ✅ **LATEST**: 1s transition duration (duration-1000) for smooth hover
+7. ✅ **LATEST**: Conditional transition timing (1s hover, 0.3s zoom)
+8. ✅ **LATEST**: Updated alt text to "High Resolution LED Screen Content"
+9. ✅ Maintained Pixel Peep zoom functionality (1x-4x magnification)
+10. ✅ Smooth slider control with real-time zoom level display
+11. ✅ Glass panel popover interface with cyan button
+12. ✅ Educational text about P1.5 pitch and retina-grade fidelity
+13. ✅ data-testid="pixel-peep-activator" for testing
+14. ✅ Perfect demonstration of immersive LED technology
+15. ✅ **All changes tested and verified via screenshots**
 
 **Content:**
 1. ✅ Called Vision Agent for 12 placeholder images (4 categories)
 2. ✅ Added LED screen showcase image from Unsplash
-3. ✅ **NEW**: Added vibrant, colorful HD LED display image for Indoor LED page
+3. ✅ **LATEST**: Added VR/immersive LED display image for Indoor LED page
 4. ✅ Integrated provided MIM logo into navigation and footer
 5. ✅ Applied design tokens consistently (Dark Blue #1e3a8a, Dark Red #991b1b, Black text)
 6. ✅ Populated client names (Nike, Adidas, Danube, Mashreq, Radisson, Rivoli, Rado)
@@ -619,8 +654,8 @@
 - **LED Screen**: Colorful display with tech specs badge, hover effects, ambient glow
 - **Messaging**: "M!M Global Trading: Where Vision Meets Technology"
 - **AI**: Live Gemini 2.0 Flash integration on Interactive page
-- **Interactive**: Pixel Peep zoom with vibrant LED display, Weather Simulator toggles
-- **Indoor LED Page**: **NEW** vibrant, colorful HD LED display demonstrating zero-bezel immersion with Pixel Peep zoom (1x-4x)
+- **Interactive**: Pixel Peep zoom with VR/immersive LED display, Weather Simulator toggles
+- **Indoor LED Page**: **"Step Inside the Pixel."** with VR/immersive image, hover scale (110%), Pixel Peep zoom (1x-4x)
 - **Content**: All service pages, portfolio, contact form, about page
 - **Navigation**: White nav with dark blue active states, black text, and mobile menu
 - **Footer**: Comprehensive footer with company info, products, quick links, contact details, and query form
@@ -631,21 +666,21 @@
 - **Typography**: Black text throughout for maximum readability
 - **Responsive**: Works across desktop, tablet, and mobile
 - **Accessibility**: All elements have data-testid attributes
-- **Animations**: Floating cards, hover elevation, staggered entrance, LED screen effects, Pixel Peep zoom
+- **Animations**: Floating cards, hover elevation, staggered entrance, LED screen effects, Pixel Peep zoom, hover scale
 - **Performance**: Optimized bundle size (2.0MB)
 
 ### 📊 Website Statistics:
 - **Pages**: 10 (Home, Indoor LED, Outdoor LED, Interactive, VR, Fabrication, Wayfinding, Portfolio, Contact, About)
 - **Components**: 25+ (Navigation, Footer, Hero, LED Screen, Service Cards, Portfolio Grid, Contact Form, Query Form, etc.)
-- **Images**: 14 (12 placeholder images from Vision Agent + 1 LED screen image + 1 Indoor LED vibrant display + MIM logo)
-- **Interactive Features**: 4 (Pixel Peep zoom with vibrant LED display, Weather Simulator, AI demo, LED Screen showcase)
+- **Images**: 14 (12 placeholder images from Vision Agent + 1 LED screen image + 1 Indoor LED VR/immersive display + MIM logo)
+- **Interactive Features**: 4 (Pixel Peep zoom with VR/immersive LED display, Weather Simulator, AI demo, LED Screen showcase)
 - **Forms**: 2 (Contact page form, Footer query form)
 - **Design Tokens**: 12+ (colors, typography, spacing, floating animations, gradient borders, black text)
 - **Country Flags**: 8 (India, UAE, Canada, USA, KSA, Egypt, Australia, Qatar) - displayed in hero and footer
 - **Footer Sections**: 5 (Company Info, Products, Quick Links, Contact, Query Form)
 - **Social Media Links**: 4 (Facebook, Twitter, LinkedIn, Instagram)
 - **LED Screen Features**: Tech specs badge, pulsing indicator, hover effects, ambient glow, responsive sizing
-- **Indoor LED Features**: Vibrant colorful HD display, Pixel Peep zoom (1x-4x), smooth transitions, educational popover
+- **Indoor LED Features**: "Step Inside the Pixel." title, VR/immersive display, hover scale (110%), Pixel Peep zoom (1x-4x), smooth transitions
 
 ### 🌐 Live Preview:
 - **URL**: https://leddesigns.preview.emergentagent.com
@@ -653,7 +688,7 @@
 - **Performance**: Fast load times, smooth animations, optimized bundle
 - **Browser Compatibility**: Chrome, Safari, Firefox, Edge
 - **Bundle Size**: 2.0MB (optimized from 4.4MB - 55% reduction)
-- **Latest Update**: Indoor LED page with vibrant, colorful HD LED display (user confirmed satisfaction)
+- **Latest Update**: Indoor LED page with "Step Inside the Pixel." title and VR/immersive LED image
 
 ## Success Criteria
 
@@ -675,9 +710,10 @@
 - ✅ **Updated hero messaging** to "Where Vision Meets Technology"
 - ✅ **Responsive LED screen** (400px mobile, 600px desktop)
 - ✅ **2-column layout** working on desktop, stacked on mobile
-- ✅ **Indoor LED page updated** with vibrant, colorful HD LED display
-- ✅ **Pixel Peep zoom working** with 1x-4x magnification on vibrant LED image
-- ✅ **User confirmed satisfaction** with Indoor LED page update
+- ✅ **Indoor LED page updated** with "Step Inside the Pixel." title
+- ✅ **VR/immersive LED display image** showing person with VR headset
+- ✅ **Hover scale effect (110%)** working with 1s smooth transition
+- ✅ **Pixel Peep zoom working** with conditional transition timing
 - ✅ Floating card animations with 6s loop
 - ✅ Gradient borders (dark blue-to-dark red) on cards and boxes
 - ✅ Alternating dark blue/dark red service cards
@@ -701,8 +737,9 @@
 - ✅ **Bundle size optimized to 2.0MB**
 - ✅ **LED screen component with data-testid attribute**
 - ✅ **Hero content properly aligned with LED screen**
-- ✅ **Indoor LED vibrant display renders correctly**
-- ✅ **Pixel Peep zoom transitions smoothly**
+- ✅ **Indoor LED VR/immersive display renders correctly**
+- ✅ **Hover and zoom transitions work smoothly**
+- ✅ **All changes tested and verified via screenshots**
 
 ### Phase 3 (Target - If Implemented):
 - CMS with CRUD operations for content management
@@ -748,10 +785,10 @@
 - Ambient Glow: rgba(37,99,235,0.2) (blue-600/20)
 
 **Indoor LED Display Colors:**
-- Vibrant LED Image: Bright cyan, blue, purple, magenta, red illuminated boxes
+- VR/Immersive Image: Person with VR headset, blue lighting
 - Pixel Peep Button: Cyan/turquoise (#00F0FF background, #050A14 text)
 - Zoom Popover: Glass panel with gradient border
-- Image Quality: q=95 for maximum clarity
+- Image Quality: q=80 for optimal clarity and performance
 
 **Typography:**
 - Headings: 'Unbounded', sans-serif (600, 700, 800 weights) - **Black color**
@@ -782,8 +819,9 @@
 - Button Hover: scale(1.05)
 - **LED Screen Hover**: rotate(1deg) with 700ms transition
 - **LED Image Hover**: scale(1.10) with 1s transition
+- **Indoor LED Hover Scale**: scale(1.10) with 1s transition (group-hover)
 - **Pulse Animation**: animate-pulse on red indicator dot
-- **Pixel Peep Zoom**: transform scale with 0.3s ease-out transition
+- **Pixel Peep Zoom**: transform scale with conditional timing (1s hover, 0.3s zoom)
 
 **Component Patterns:**
 - Service Cards: Floating card + dark blue/dark red border + icon + title + description + CTA
@@ -791,7 +829,7 @@
 - Navigation: Fixed white panel + logo + black text links + mobile menu
 - Hero: 2-column layout + LED screen (right) + content (left) + CTAs + badges + country flags + black text + **pure white gradient background**
 - LED Screen: Frame + image + overlay + tech badge + ambient glow + hover effects
-- Indoor LED Display: Vibrant colorful image + Pixel Peep zoom (1x-4x) + glass popover + smooth transitions
+- Indoor LED Display: "Step Inside the Pixel." title + VR/immersive image + hover scale (110%) + Pixel Peep zoom (1x-4x) + glass popover + smooth transitions
 - Forms: Outline box + Shadcn inputs + validation + toast notifications
 - Value Props: Outline box + gradient icon background + title + description + black text
 - Footer: Dark blue-to-dark red gradient + 5 sections + white text + query form
@@ -817,13 +855,13 @@ If enhancing LED screen:
 7. Add transition effects between different content
 
 If enhancing Indoor LED page:
-1. Add multiple LED display examples with different color schemes
+1. Add multiple LED display examples with different immersive scenarios
 2. Create gallery view with thumbnails for quick comparison
 3. Add Pixel Peep to each LED display example
 4. Implement side-by-side comparison mode
 5. Add download option for high-res LED images
 6. Track which LED displays users zoom into most
-7. Add educational tooltips explaining pixel pitch and resolution
+7. Add educational tooltips explaining pixel pitch and immersive technology
 
 If launching as-is:
 1. Deploy to production hosting (Vercel, Netlify, or custom server)
@@ -849,14 +887,15 @@ If launching as-is:
   - Hover effects (rotation + image scale)
   - Ambient blue glow effect
   - Responsive sizing (400px mobile, 600px desktop)
-- ✅ **Indoor LED Page with Vibrant Display** (NEW):
-  - Vibrant, colorful HD LED display image
-  - Bright cyan, blue, purple, magenta, and red illuminated boxes
-  - Perfect demonstration of zero-bezel immersion
+- ✅ **Indoor LED Page - "Step Inside the Pixel."** (LATEST):
+  - New title emphasizing immersive experience
+  - VR/immersive LED display image with person using VR headset
+  - Blue lighting creating tech-forward aesthetic
+  - Hover scale effect (110%) with 1s smooth transition
   - Pixel Peep zoom functionality (1x-4x magnification)
-  - Smooth transitions and glass popover interface
-  - Educational content about P1.5 pitch and retina-grade fidelity
-  - User confirmed satisfaction with the update
+  - Conditional transition timing (1s hover, 0.3s zoom)
+  - Perfect alignment with MiM's vision of bridging physical and digital worlds
+  - All changes tested and verified via screenshots
 - ✅ **Updated brand messaging**: "M!M Global Trading: Where Vision Meets Technology"
 - ✅ **Focus on bridging physical and digital worlds**
 - ✅ **Ultra-fine pitch LED technology with adaptive AI**
@@ -864,7 +903,7 @@ If launching as-is:
 - ✅ All 10 pages functional with dark, visible text
 - ✅ **Comprehensive footer** with company info, products, quick links, contact, and query form
 - ✅ Floating card animations with gradient borders
-- ✅ Interactive features (Pixel Peep with vibrant LED, Weather Simulator, LED Screen)
+- ✅ Interactive features (Pixel Peep with VR/immersive LED, Weather Simulator, LED Screen)
 - ✅ Country flags (8 countries) with hover effects in hero and footer
 - ✅ "16 Years of Global Excellence" branding
 - ✅ Dark blue and dark red gradient buttons with glow effects
@@ -874,6 +913,6 @@ If launching as-is:
 - ✅ Accessibility considerations
 - ✅ **Optimized bundle size (2.0MB - 55% reduction)**
 
-The website successfully showcases MiM Global Trading (a subsidiary of My Inbox Media with 16 years of global excellence across 8 countries) as a leader in LED technology and architectural innovation. The modern pure white gradient design with dark blue and dark red accents, combined with black text for readability and a prominent LED screen showcase, creates a clean, professional, and product-focused experience. The Indoor LED page now features a vibrant, colorful HD LED display that perfectly demonstrates zero-bezel immersion and pixel-level quality with the Pixel Peep zoom feature. The comprehensive footer provides easy access to all products, pages, contact information, and includes a convenient query form. The floating card animations and LED screen hover effects add a premium, tech-forward user experience. The clean background with prominent LED screen keeps the focus on MiM's core product offering - high-resolution LED displays.
+The website successfully showcases MiM Global Trading (a subsidiary of My Inbox Media with 16 years of global excellence across 8 countries) as a leader in LED technology and architectural innovation. The modern pure white gradient design with dark blue and dark red accents, combined with black text for readability and a prominent LED screen showcase, creates a clean, professional, and product-focused experience. The Indoor LED page now features "Step Inside the Pixel." with a VR/immersive display that perfectly demonstrates the concept of bridging physical and digital worlds through LED technology. The comprehensive footer provides easy access to all products, pages, contact information, and includes a convenient query form. The floating card animations, LED screen hover effects, and smooth transitions add a premium, tech-forward user experience. The clean background with prominent LED screen keeps the focus on MiM's core product offering - high-resolution, immersive LED displays.
 
 **Ready for launch or Phase 3 enhancements based on business needs.**

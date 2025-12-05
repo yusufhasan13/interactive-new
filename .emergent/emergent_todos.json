@@ -1,18 +1,14 @@
 [
   {
-    "content": "Update Indoor LED page title to 'Step Inside the Pixel.'",
-    "status": "completed"
+    "content": "Revert Indoor LED page image to previous colorful LED boxes",
+    "status": "in_progress"
   },
   {
-    "content": "Replace Indoor LED image with new video wall image",
-    "status": "completed"
+    "content": "Update VR page with VR headset image and 'Step Inside the Pixel.' concept",
+    "status": "pending"
   },
   {
-    "content": "Apply hover scale effect to new LED image",
-    "status": "completed"
-  },
-  {
-    "content": "Test and verify Indoor LED page changes",
-    "status": "completed"
+    "content": "Test both pages to verify changes",
+    "status": "pending"
   }
 ]
