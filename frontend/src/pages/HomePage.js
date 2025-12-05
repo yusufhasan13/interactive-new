@@ -101,30 +101,11 @@ export default function HomePage() {
       {/* Hero Section */}
       <section
         className="relative min-h-[90vh] flex items-center justify-center overflow-hidden"
+        style={{
+          background: 'linear-gradient(135deg, #ffffff 0%, #f8fafc 50%, #ffffff 100%)',
+        }}
         data-testid="hero-section"
       >
-        {/* 3D Background */}
-        <div className="absolute inset-0 opacity-20">
-          <div className="grid grid-cols-2 h-full">
-            <Canvas camera={{ position: [0, 0, 5], fov: 50 }} data-testid="r3f-left">
-              <Suspense fallback={null}>
-                <ambientLight intensity={0.8} />
-                <pointLight position={[10, 10, 10]} intensity={1.5} />
-                <WirePylon />
-                <OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={1} />
-              </Suspense>
-            </Canvas>
-            <Canvas camera={{ position: [0, 0, 5], fov: 50 }} data-testid="r3f-right">
-              <Suspense fallback={null}>
-                <ambientLight intensity={0.8} />
-                <pointLight position={[10, 10, 10]} intensity={2.5} />
-                <EmissivePylon />
-                <OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={-1} />
-              </Suspense>
-            </Canvas>
-          </div>
-        </div>
-
         {/* Hero Content */}
         <div className="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
