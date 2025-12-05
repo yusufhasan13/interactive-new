@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Call Integration Playbook Agent for Gemini 2.5 Flash integration via Emergent LLM key",
+    "status": "pending"
+  },
+  {
+    "content": "Retrieve EMERGENT_LLM_KEY via emergent_integrations_manager tool",
+    "status": "pending"
+  },
+  {
+    "content": "Install required Python SDK for Gemini integration (if needed per playbook)",
+    "status": "pending"
+  },
+  {
+    "content": "Create backend /api/ai/test endpoint with Gemini integration",
+    "status": "pending"
+  },
+  {
+    "content": "Test AI endpoint with curl and verify response",
+    "status": "pending"
+  },
+  {
+    "content": "Add error handling and retry logic for AI service",
+    "status": "pending"
+  }
+]
