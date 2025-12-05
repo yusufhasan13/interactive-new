@@ -1,14 +1,18 @@
 [
   {
-    "content": "Test frontend compilation with esbuild",
+    "content": "Transform website to white gradient with blue/red color scheme",
     "status": "completed"
   },
   {
-    "content": "Create backend models and CRUD endpoints (optional - can be added later)",
-    "status": "pending"
+    "content": "Update all cards and boxes with blue/red outline borders",
+    "status": "completed"
   },
   {
-    "content": "Basic functionality verification complete",
+    "content": "Apply gradient borders to floating cards",
+    "status": "completed"
+  },
+  {
+    "content": "Update buttons and badges with blue/red colors",
     "status": "completed"
   }
 ]
