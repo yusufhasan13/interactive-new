@@ -1,14 +1,14 @@
 [
   {
     "content": "Revert Indoor LED page image to previous colorful LED boxes",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Update VR page with VR headset image and 'Step Inside the Pixel.' concept",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test both pages to verify changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
