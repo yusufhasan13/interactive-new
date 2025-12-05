@@ -38,7 +38,7 @@ export default function HomePage() {
       title: 'Indoor LED',
       description: 'Zero-bezel immersion with P1.5-P2.5 pixel pitch',
       path: '/indoor-led',
-      color: '#2563eb',
+      color: '#1e3a8a',
       variant: 'blue',
     },
     {
@@ -46,7 +46,7 @@ export default function HomePage() {
       title: 'Outdoor LED',
       description: 'Built for desert sun, IP65-rated durability',
       path: '/outdoor-led',
-      color: '#dc2626',
+      color: '#991b1b',
       variant: 'red',
     },
     {
@@ -54,7 +54,7 @@ export default function HomePage() {
       title: 'Interactive AI',
       description: 'Generative AI experiences that engage',
       path: '/interactive',
-      color: '#2563eb',
+      color: '#1e3a8a',
       variant: 'blue',
     },
     {
@@ -62,7 +62,7 @@ export default function HomePage() {
       title: 'VR & Immersive',
       description: 'Step inside the pixel with VR environments',
       path: '/vr',
-      color: '#dc2626',
+      color: '#991b1b',
       variant: 'red',
     },
     {
@@ -70,7 +70,7 @@ export default function HomePage() {
       title: 'Fabrication',
       description: 'ISO-certified manufacturing in Sharjah',
       path: '/fabrication',
-      color: '#2563eb',
+      color: '#1e3a8a',
       variant: 'blue',
     },
     {
@@ -78,7 +78,7 @@ export default function HomePage() {
       title: 'Wayfinding',
       description: 'Strategic navigation for built environments',
       path: '/wayfinding',
-      color: '#dc2626',
+      color: '#991b1b',
       variant: 'red',
     },
   ];
