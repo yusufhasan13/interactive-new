@@ -96,12 +96,12 @@ async def test_ai_endpoint(request: AITestRequest):
         # Create unique session ID for each request
         session_id = str(uuid.uuid4())
         
-        # Initialize LlmChat with Gemini 2.5 Flash
+        # Initialize LlmChat with Gemini 2.0 Flash (latest available)
         chat = LlmChat(
             api_key=api_key,
             session_id=session_id,
             system_message="You are a helpful AI assistant for My Inbox Media, an elite architectural technology firm."
-        ).with_model("gemini", "gemini-2.5-flash-preview-04-17")
+        ).with_model("gemini", "gemini-2.0-flash")
         
         # Create user message
         user_message = UserMessage(text=request.prompt)
