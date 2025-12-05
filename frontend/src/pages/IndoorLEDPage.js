@@ -53,8 +53,8 @@ export default function IndoorLEDPage() {
         >
           <div className="relative group">
             <img
-              src="https://images.unsplash.com/photo-1676914333302-53615f404416?auto=format&q=85"
-              alt="Indoor LED Display"
+              src="https://images.unsplash.com/photo-1544509099-047faa4b96ea?auto=format&q=95"
+              alt="Zero-Bezel HD LED Display with Vibrant Colors"
               className="w-full h-[500px] object-cover"
               style={{ transform: `scale(${zoomLevel})`, transition: 'transform 0.3s ease-out' }}
             />
