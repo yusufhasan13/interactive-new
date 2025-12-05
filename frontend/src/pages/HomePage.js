@@ -120,7 +120,7 @@ export default function HomePage() {
                 </p>
 
                 {/* CTAs */}
-                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-12">
+                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-8">
                   <Link to="/contact">
                     <Button
                       size="lg"
@@ -141,38 +141,26 @@ export default function HomePage() {
                   </Link>
                 </div>
 
-                {/* Badges */}
-                <div className="flex flex-wrap gap-3 justify-center lg:justify-start items-center mb-8">
-                  <Badge className="bg-blue-50 text-[#1e3a8a] border-2 border-[#1e3a8a] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
-                    <ShieldCheck className="w-4 h-4 mr-2" />
-                    ISO 9001:2015 Certified
-                  </Badge>
-                  <Badge className="bg-red-50 text-[#991b1b] border-2 border-[#991b1b] px-4 py-2 shadow-md hover:shadow-xl transition-all duration-300">
-                    <Leaf className="w-4 h-4 mr-2" />
-                    USGBC Member
-                  </Badge>
-                </div>
-
-                {/* Country Flags */}
+                {/* Country Flags - 40% Larger */}
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  className="outline-box max-w-fit mx-auto lg:mx-0"
+                  className="outline-box max-w-fit mx-auto lg:mx-0 p-6"
                 >
-                  <div className="flex flex-wrap gap-4 justify-center items-center">
+                  <div className="flex flex-wrap gap-6 justify-center items-center">
                     {countries.map((country, index) => (
                       <motion.div
                         key={country.name}
                         initial={{ opacity: 0, scale: 0 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.3, delay: 0.5 + index * 0.1 }}
-                        className="flex flex-col items-center gap-1 group cursor-pointer"
+                        className="flex flex-col items-center gap-1.5 group cursor-pointer"
                       >
-                        <span className="text-2xl transform group-hover:scale-125 transition-transform duration-300">
+                        <span className="text-4xl transform group-hover:scale-125 transition-transform duration-300">
                           {country.flag}
                         </span>
-                        <span className="text-xs text-black font-medium">{country.name}</span>
+                        <span className="text-base text-black font-semibold">{country.name}</span>
                       </motion.div>
                     ))}
                   </div>
