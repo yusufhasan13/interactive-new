@@ -201,10 +201,10 @@ export default function HomePage() {
                   </motion.div>
                 ))}
               </div>
-            </motion.div>
-          </motion.div>
+              </motion.div>
+            </div>
 
-          {/* High Res LED Screen Display - Right Side */}
+            {/* High Res LED Screen Display - Right Side */}
           <div className="order-1 lg:order-2 relative h-[400px] lg:h-[600px] w-full flex items-center justify-center lg:pl-10">
             <div className="relative w-full h-full rounded-3xl overflow-hidden border-8 border-slate-900 shadow-2xl shadow-blue-900/20 bg-black group transform hover:rotate-1 transition-transform duration-700">
               {/* Main Screen Image */}
