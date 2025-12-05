@@ -100,19 +100,17 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section
-        className="relative min-h-[90vh] flex items-center justify-center overflow-hidden"
+        className="relative min-h-[90vh] flex items-center overflow-hidden"
         style={{
           background: 'linear-gradient(135deg, #ffffff 0%, #f8fafc 50%, #ffffff 100%)',
         }}
         data-testid="hero-section"
       >
-        {/* Animated Globe on the right */}
-        <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] hidden lg:block opacity-80">
-          <AnimatedGlobe />
-        </div>
-
-        {/* Hero Content */}
-        <div className="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left lg:max-w-[800px] lg:ml-8">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            {/* Hero Content - Left Side */}
+            <div className="order-2 lg:order-1 text-center lg:text-left">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
