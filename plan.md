@@ -1,9 +1,10 @@
-# My Inbox Media (MIM) Website — Development Plan
+# MiM Global Trading Website — Development Plan
 
 ## Objectives
-- ✅ **COMPLETED**: Ship a premium, multipage website that proves MIM's "Concept to Commissioning" differentiation with Glassmorphism, full 3D WebGL, and Gemini AI integration.
-- ✅ **COMPLETED**: Implement all 10 pages with consistent design tokens (void blue → charcoal, accents: digital cyan, fabrication orange, eco green) and typography (Unbounded + Inter).
+- ✅ **COMPLETED**: Ship a premium, multipage website showcasing MiM Global Trading (subsidiary of My Inbox Media) with modern white gradient design, blue/red color scheme, and floating card animations.
+- ✅ **COMPLETED**: Implement all 10 pages with consistent design tokens (blue #2563eb, red #dc2626) and typography (Unbounded + Inter).
 - ✅ **COMPLETED**: Core AI POC (Gemini 2.0 Flash via Emergent LLM key) successfully integrated and tested.
+- ✅ **COMPLETED**: Transform design to white gradient background with blue and red outline boxes/cards.
 - 🔄 **OPTIONAL**: Provide a basic CMS (content CRUD in Mongo via FastAPI) that powers copy/portfolio (Phase 3 enhancement).
 - ✅ **COMPLETED**: Ensure accessibility with data-testid attributes everywhere and responsive design.
 
@@ -29,15 +30,51 @@
 
 **Major Achievements:**
 
+#### Rebranding to MiM Global Trading (✅ Completed):
+- ✅ Updated all branding to "MiM Global Trading"
+- ✅ Added "A My Inbox Media Company" subtitle with gradient text
+- ✅ Emphasized 16-year history with "16 Years of Global Excellence" badge
+- ✅ Highlighted 8-country global presence with interactive country flags
+- ✅ Countries: 🇮🇳 India | 🇦🇪 UAE | 🇨🇦 Canada | 🇺🇸 USA | 🇸🇦 KSA | 🇪🇬 Egypt | 🇦🇺 Australia | 🇶🇦 Qatar
+
+#### Design Transformation to White Gradient with Blue/Red (✅ Completed):
+- ✅ **Background**: Transformed from dark glassmorphism to white gradient
+  - Linear gradient: #eff6ff (light blue) → #dbeafe (blue) → #fef2f2 (light red)
+  - Fixed attachment for consistent appearance
+- ✅ **Color Scheme**: Complete blue and red rebrand
+  - Primary Blue: #2563eb (buttons, borders, icons)
+  - Secondary Red: #dc2626 (buttons, borders, icons)
+  - Light Blue: #3b82f6 (hover states)
+  - Light Red: #ef4444 (hover states)
+- ✅ **Gradient Elements**:
+  - Text gradient: Blue to red on "Illuminating the Now"
+  - Button gradients: Blue gradient for "Book a Demo", Red gradient for "View Portfolio"
+  - Scrollbar gradient: Blue to red
+  - Outline boxes: Blue-to-red gradient borders
+- ✅ **Card System**:
+  - Floating cards with white backgrounds (95% opacity)
+  - Gradient borders (blue-to-red) using CSS background-clip technique
+  - Alternating blue/red borders on service cards
+  - Enhanced shadows on hover with blue/red glows
+- ✅ **Animations**:
+  - Floating animation: 6-second loop with 8px vertical movement
+  - Staggered delays: 0.5s intervals for wave effect
+  - Hover elevation: 12px lift + scale(1.02)
+  - Border color transitions on hover
+  - Flag scale-up: 125% on hover
+  - Button scale: 105% on hover
+
 #### Frontend Foundation (✅ All Completed):
 - ✅ **Dependencies**: Installed three, @react-three/fiber, @react-three/drei, framer-motion via yarn
 - ✅ **Design System**: 
-  - Applied complete glassmorphism design tokens from design_guidelines.md to index.css
+  - Applied complete white gradient design tokens to index.css
   - Injected Google Fonts (Unbounded for headings, Inter for body) in index.html
-  - Set default dark mode with custom CSS variables
-  - Custom scrollbar, selection colors, and glass utilities
+  - Set light mode as default with white gradient background
+  - Custom scrollbar with blue-to-red gradient
+  - Selection color with blue tint
+  - Floating card utilities with gradient borders
 - ✅ **Routing**: Set up React Router for 10-page multipage navigation
-  - Home (Hero + Services Overview + 3D Pylons)
+  - Home (Hero + Services Overview + 3D Pylons + Country Flags)
   - Indoor LED (P1.5-P2.5 with Pixel Peep zoom demo)
   - Outdoor LED (IP65 with Weather Simulator: sandstorm, rain, sun)
   - Interactive Activations (Live AI demo with Gemini 2.0 Flash)
@@ -48,18 +85,22 @@
   - Contact (Form with validation + Sonner toast)
   - About (Company story + values)
 - ✅ **Navigation**: 
-  - Premium glass navigation menu with backdrop blur
+  - White/transparent navbar with backdrop blur
+  - Smooth scroll-triggered background appearance
   - MIM logo (from provided asset) integrated at left
-  - Active states with cyan highlight and border
-  - Mobile-responsive with hamburger menu
+  - Active states with blue gradient background and border
+  - Mobile-responsive with hamburger menu and shadow effects
   - All links with data-testid attributes
 - ✅ **Hero Section**:
-  - Split-screen 3D interactive with rotating pylons (wireframe left, emissive right)
+  - Split-screen 3D interactive with rotating pylons (blue wireframe left, red emissive right)
   - Three.js/React Three Fiber implementation with auto-rotate
-  - Primary CTA: "Book a Demo" (digital cyan)
-  - Secondary CTA: "View Portfolio" (fabrication orange)
-  - Global location ticker (8 countries)
-  - ISO 9001:2015 and USGBC certification badges
+  - "16 Years of Global Excellence" badge with outline box
+  - Interactive country flags with hover animations
+  - Blue gradient CTA: "Book a Demo" with glow effect
+  - Red gradient CTA: "View Portfolio" with glow effect
+  - Blue badge: ISO 9001:2015 Certified
+  - Red badge: USGBC Member
+  - Gradient text: "Illuminating the Now" (blue to red)
 - ✅ **Service Pages** (All 7+ Implemented):
   - **Indoor LED**: Pixel Peep magnifier with zoom slider (1x-4x), technical specs table
   - **Outdoor LED**: Weather Simulator with toggles (Sandstorm, Rain) and Sun intensity slider
@@ -67,11 +108,16 @@
   - **VR**: 360° panoramic placeholder with capabilities showcase
   - **Fabrication**: Industrial welding imagery, ISO certifications display, USGBC sustainability section
   - **Wayfinding**: Product suite (Pylons, Kiosks, Directional Systems, ATM Surrounds)
-  - All pages with unique features, CTAs, and glass card layouts
+  - All pages with unique features, CTAs, and floating card layouts
+- ✅ **Service Cards**:
+  - Alternating blue and red borders (blue: Indoor LED, Interactive AI, Fabrication; red: Outdoor LED, VR, Wayfinding)
+  - Blue/red gradient icon backgrounds
+  - Hover effects with enhanced shadows and glow
+  - Floating animation with staggered delays
 - ✅ **Portfolio**:
   - Masonry grid layout with CSS columns
   - 6 featured projects (Danube, Louis Vuitton, Mashreq Bank, Nike, Radisson, Outdoor Network)
-  - Glass cards with hover effects (image scale, overlay reveal)
+  - Floating cards with hover effects (image scale, overlay reveal)
   - Tags with badges (Indoor LED, Outdoor LED, Interactive, etc.)
   - Placeholder images via Vision Agent
 - ✅ **Contact Form**:
@@ -81,10 +127,10 @@
   - Sonner toast on successful submission
   - All inputs with data-testid attributes
 - ✅ **About Page**:
-  - Company story section with glass panel
+  - Company story section with outline box
   - 4 core values (Precision Engineering, Innovation First, Client Partnership, Sustainability)
   - Global footprint with 8 country badges
-  - MIM facility imagery
+  - MiM Global Trading facility imagery
 
 #### Visual Content (✅ Completed):
 - ✅ Called Vision Agent for 12 placeholder images across 4 categories:
@@ -94,28 +140,33 @@
   - Outdoor LED Displays (3 images): Large-scale billboards, cityscape
 - ✅ Integrated provided MIM logo in navigation
 - ✅ Applied design tokens consistently:
-  - Primary interactive: Digital Cyan (#00F0FF)
-  - Secondary/Structural: Fabrication Orange (#FF6B00)
-  - Success/Sustainability: Eco Green (#00FF94)
+  - Primary: Blue (#2563eb)
+  - Secondary: Red (#dc2626)
+  - Gradient borders: Blue to red
+  - Icon backgrounds: Blue and red alternating
 
 #### Technical Implementation (✅ Completed):
 - ✅ Frontend compiles successfully with esbuild (no errors)
 - ✅ All 10 pages load without console errors
-- ✅ 3D scenes render correctly using Three.js
+- ✅ 3D scenes render correctly using Three.js (blue wireframe, red emissive)
 - ✅ Framer Motion animations working smoothly
+- ✅ Floating card animations with 6s loop
+- ✅ Hover effects with elevation and scale
 - ✅ Responsive design tested across viewport sizes
 - ✅ All interactive elements have data-testid attributes
-- ✅ Glassmorphism aesthetic applied throughout
+- ✅ White gradient aesthetic applied throughout
 
 **User Stories (All Completed):**
-1. ✅ As a visitor, I can explore all services via a clear glass navigation with active states.
-2. ✅ As a visitor, I can interact with 3D rotating pylons on the hero to experience "structure vs surface."
-3. ✅ As a visitor, I can use the Pixel Peep zoom feature on the Indoor LED page to inspect fine pitch.
-4. ✅ As a visitor, I can toggle weather conditions (sandstorm, rain, sun) on the Outdoor LED page.
-5. ✅ As a visitor, I can test the AI integration by entering a prompt and receiving a Gemini response.
-6. ✅ As a visitor, I can browse portfolio projects in a beautiful masonry grid layout.
-7. ✅ As a visitor, I can submit a contact form and receive instant feedback via toast notification.
-8. ✅ As a visitor, I can navigate seamlessly between all 10 pages with smooth transitions.
+1. ✅ As a visitor, I can explore all services via a clean white navigation with blue active states.
+2. ✅ As a visitor, I can interact with 3D rotating pylons (blue/red) on the hero.
+3. ✅ As a visitor, I can see the 16-year history badge and 8 country flags with hover effects.
+4. ✅ As a visitor, I can use the Pixel Peep zoom feature on the Indoor LED page.
+5. ✅ As a visitor, I can toggle weather conditions on the Outdoor LED page.
+6. ✅ As a visitor, I can test the AI integration by entering a prompt and receiving a Gemini response.
+7. ✅ As a visitor, I can browse portfolio projects in a beautiful masonry grid with floating cards.
+8. ✅ As a visitor, I can submit a contact form and receive instant feedback via toast notification.
+9. ✅ As a visitor, I can navigate seamlessly between all 10 pages with smooth transitions.
+10. ✅ As a visitor, I experience floating card animations throughout the site.
 
 **What Was NOT Implemented (Deferred to Phase 3):**
 - ❌ Backend CRUD endpoints for CMS (ContentPage, Service, PortfolioItem models)
@@ -123,7 +174,7 @@
 - ❌ Database-driven content management
 - ❌ Contact form backend submission to MongoDB
 
-**Rationale**: The frontend is production-ready and fully functional. Backend CMS can be added as an enhancement when content management needs arise. Current implementation uses hardcoded content which is sufficient for launch.
+**Rationale**: The frontend is production-ready and fully functional with the new white gradient and blue/red design. Backend CMS can be added as an enhancement when content management needs arise. Current implementation uses hardcoded content which is sufficient for launch.
 
 ### Phase 3: CMS & Enhanced Features (Status: Not Started - Optional)
 
@@ -154,7 +205,7 @@
 - Secure password hashing with bcrypt
 
 #### Enhanced Interactive Features:
-- **Draggable Hero Handle**: Physics-based slider between wireframe/emissive pylons
+- **Draggable Hero Handle**: Physics-based slider between blue/red pylons
 - **Enhanced 3D**: Bloom and post-processing effects with @react-three/postprocessing
 - **Advanced Weather Simulator**: Particle systems for sand/rain, lens flare for sun
 - **AI Gallery**: Save and display past "Whisper Your Mind" sessions
@@ -180,7 +231,7 @@
 #### Brand Polish:
 - Enhanced client showcase with animated logo carousel
 - 3D etched crystal effect for ISO certification badges
-- Light mode variant with adjusted glassmorphism (light backgrounds)
+- Dark mode variant (toggle between white and dark glassmorphism)
 - Additional micro-interactions and hover effects
 
 #### SEO & Metadata:
@@ -218,7 +269,7 @@
 2. As a searcher, I can discover service pages with rich snippets in Google search results.
 3. As a stakeholder, I can share portfolio projects on social media with proper preview cards.
 4. As a developer, I can monitor site performance and errors via analytics dashboard.
-5. As a visitor, I can switch to light mode while maintaining legibility and glassmorphism aesthetic.
+5. As a visitor, I can switch to dark mode while maintaining legibility and design aesthetic.
 
 ## Implementation Summary
 
@@ -232,24 +283,31 @@
 
 **Frontend:**
 1. ✅ Installed dependencies (three, @react-three/fiber, @react-three/drei, framer-motion)
-2. ✅ Updated index.css with glassmorphism design tokens
+2. ✅ Updated index.css with white gradient and blue/red design tokens
 3. ✅ Added Google Fonts (Unbounded, Inter) to index.html
 4. ✅ Set up React Router with 10 page routes
-5. ✅ Created glass navigation component with MIM logo
-6. ✅ Built Hero with 3D split-screen rotating pylons
-7. ✅ Implemented all 7+ service pages with unique features
-8. ✅ Created Portfolio with masonry grid layout
-9. ✅ Built Contact form with Shadcn components and validation
-10. ✅ Built About page with company story and values
-11. ✅ Added data-testid to all interactive elements
-12. ✅ Applied responsive design across all pages
-13. ✅ Frontend compiles successfully without errors
+5. ✅ Created white navigation component with MIM logo
+6. ✅ Built Hero with 3D split-screen rotating pylons (blue/red)
+7. ✅ Added "16 Years of Global Excellence" badge
+8. ✅ Implemented interactive country flags (8 countries)
+9. ✅ Implemented all 7+ service pages with unique features
+10. ✅ Created Portfolio with masonry grid layout
+11. ✅ Built Contact form with Shadcn components and validation
+12. ✅ Built About page with company story and values
+13. ✅ Applied floating card animations with staggered delays
+14. ✅ Implemented gradient borders (blue-to-red) on cards
+15. ✅ Created alternating blue/red service cards
+16. ✅ Added blue and red gradient buttons with glow effects
+17. ✅ Added data-testid to all interactive elements
+18. ✅ Applied responsive design across all pages
+19. ✅ Frontend compiles successfully without errors
 
 **Content:**
 1. ✅ Called Vision Agent for 12 placeholder images (4 categories)
 2. ✅ Integrated provided MIM logo into navigation
-3. ✅ Applied design tokens consistently (Digital Cyan, Fabrication Orange, Eco Green)
+3. ✅ Applied design tokens consistently (Blue #2563eb, Red #dc2626)
 4. ✅ Populated client names (Nike, Adidas, Danube, Mashreq, Radisson, Rivoli, Rado)
+5. ✅ Added country flags (India, UAE, Canada, USA, KSA, Egypt, Australia, Qatar)
 
 ### 🔄 Optional (Phase 3):
 - Backend CRUD endpoints for CMS
@@ -269,23 +327,29 @@
 
 ### ✅ Production-Ready Features:
 - **Frontend**: Fully functional 10-page multipage website
-- **Design**: Premium glassmorphism UI with dark mode
-- **3D**: Three.js rotating pylons on hero section
+- **Design**: Premium white gradient with blue/red color scheme
+- **Branding**: MiM Global Trading (subsidiary of My Inbox Media)
+- **3D**: Three.js rotating pylons (blue wireframe, red emissive)
 - **AI**: Live Gemini 2.0 Flash integration on Interactive page
 - **Interactive**: Pixel Peep zoom, Weather Simulator toggles
 - **Content**: All service pages, portfolio, contact form, about page
-- **Navigation**: Glass nav with active states and mobile menu
+- **Navigation**: White nav with blue active states and mobile menu
+- **Cards**: Floating animations with gradient borders
+- **Buttons**: Blue and red gradients with glow effects
+- **Badges**: Blue (ISO) and Red (USGBC) with borders
+- **Country Flags**: 8 countries with hover animations
 - **Responsive**: Works across desktop, tablet, and mobile
 - **Accessibility**: All elements have data-testid attributes
-- **Animations**: Framer Motion transitions and hover effects
+- **Animations**: Floating cards, hover elevation, staggered entrance
 
 ### 📊 Website Statistics:
 - **Pages**: 10 (Home, Indoor LED, Outdoor LED, Interactive, VR, Fabrication, Wayfinding, Portfolio, Contact, About)
 - **Components**: 20+ (Navigation, Hero, Service Cards, Portfolio Grid, Contact Form, etc.)
 - **Images**: 12 placeholder images from Vision Agent
-- **3D Scenes**: 2 (Hero wireframe pylon, Hero emissive pylon)
+- **3D Scenes**: 2 (Hero blue wireframe pylon, Hero red emissive pylon)
 - **Interactive Features**: 3 (Pixel Peep zoom, Weather Simulator, AI demo)
-- **Design Tokens**: 10+ (colors, typography, spacing, glassmorphism)
+- **Design Tokens**: 10+ (colors, typography, spacing, floating animations, gradient borders)
+- **Country Flags**: 8 (India, UAE, Canada, USA, KSA, Egypt, Australia, Qatar)
 
 ### 🌐 Live Preview:
 - **URL**: https://media-fabtech.preview.emergentagent.com
@@ -302,10 +366,18 @@
 
 ### Phase 2 (✅ ACHIEVED):
 - ✅ Multipage site loads with 3D hero, all 10 pages, portfolio grid, contact form
+- ✅ White gradient background (blue to red tints) applied
+- ✅ Blue and red color scheme throughout
+- ✅ Floating card animations with 6s loop
+- ✅ Gradient borders (blue-to-red) on cards and boxes
+- ✅ Alternating blue/red service cards
+- ✅ Blue and red gradient buttons with glow effects
+- ✅ Country flags with hover animations
+- ✅ "16 Years of Global Excellence" badge
+- ✅ MiM Global Trading branding applied
 - ✅ All interactive elements have data-testid attributes
 - ✅ No console errors on page load
-- ✅ Design tokens applied consistently (digital cyan, fabrication orange, eco green)
-- ✅ Glassmorphism aesthetic throughout
+- ✅ Design tokens applied consistently
 - ✅ Frontend compiles successfully
 - ✅ Responsive design across devices
 - ✅ AI integration working on Interactive page
@@ -329,15 +401,17 @@
 ## Design Token Reference (Quick Access)
 
 **Colors:**
-- Background: #050A14 (void blue) → #121212 (charcoal) gradient
-- Digital Cyan: #00F0FF (primary interactive, tech elements, nav active state)
-- Fabrication Orange: #FF6B00 (structural CTAs, construction elements)
-- Eco Green: #00FF94 (sustainability badges, success states)
-- Text Primary: #FFFFFF (white)
-- Text Secondary: #E0E0E0 (light grey)
-- Glass Surface: rgba(255,255,255,0.05)
-- Glass Border: rgba(255,255,255,0.15)
-- Glass Blur: 25px
+- Background: White gradient (#eff6ff → #dbeafe → #fef2f2)
+- Primary Blue: #2563eb (buttons, borders, icons)
+- Secondary Red: #dc2626 (buttons, borders, icons)
+- Light Blue: #3b82f6 (hover states)
+- Light Red: #ef4444 (hover states)
+- Text Primary: #111827 (dark grey)
+- Text Secondary: #6b7280 (medium grey)
+- Card Background: rgba(255,255,255,0.95)
+- Gradient Border: Blue (#2563eb) to Red (#dc2626)
+- Shadow Base: 0 20px 60px rgba(0,0,0,0.08)
+- Shadow Hover: 0 30px 80px rgba(0,0,0,0.15)
 
 **Typography:**
 - Headings: 'Unbounded', sans-serif (600, 700, 800 weights)
@@ -349,17 +423,29 @@
 
 **Key Classes:**
 - Container: `max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8`
-- Glass Panel: `bg-[var(--glass-bg)] border border-[var(--glass-border)] backdrop-blur-[var(--glass-blur)]`
-- Glass Hover: `hover:bg-white/8 hover:shadow-[0_12px_40px_rgba(0,0,0,0.45)] transition-colors duration-200`
+- Floating Card: `floating-card` (white bg, gradient border, floating animation)
+- Outline Box: `outline-box` (white bg, blue-to-red gradient border)
+- Card Blue: `card-blue` (blue border, blue glow on hover)
+- Card Red: `card-red` (red border, red glow on hover)
+- Gradient Text: `gradient-text` (blue to red gradient)
 - Font Display: `font-display` (Unbounded)
 - Responsive Grid: `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6`
 
+**Animations:**
+- Float: 6s ease-in-out infinite loop, 8px vertical movement
+- Float Delays: .float-delay-1 through .float-delay-6 (0.5s intervals)
+- Hover Transform: translateY(-12px) scale(1.02)
+- Hover Shadow: Enhanced with blue/red glow
+- Flag Hover: scale(1.25)
+- Button Hover: scale(1.05)
+
 **Component Patterns:**
-- Service Cards: Glass panel + icon + title + description + CTA
-- Portfolio Items: Masonry grid + glass card + image + hover overlay + tags
-- Navigation: Fixed glass panel + logo + links + mobile menu
-- Hero: Full-screen + 3D background + centered content + CTAs + badges
-- Forms: Glass panel + Shadcn inputs + validation + toast notifications
+- Service Cards: Floating card + blue/red border + icon + title + description + CTA
+- Portfolio Items: Masonry grid + floating card + image + hover overlay + tags
+- Navigation: Fixed white panel + logo + links + mobile menu
+- Hero: Full-screen + 3D background + centered content + CTAs + badges + country flags
+- Forms: Outline box + Shadcn inputs + validation + toast notifications
+- Value Props: Outline box + gradient icon background + title + description
 
 ## Next Steps (Optional)
 
@@ -381,16 +467,20 @@ If launching as-is:
 
 ## Conclusion
 
-**Phase 1 & 2 are COMPLETE**. The My Inbox Media website is production-ready with:
-- ✅ Premium glassmorphism design
-- ✅ 3D WebGL experiences
+**Phase 1 & 2 are COMPLETE**. The MiM Global Trading website is production-ready with:
+- ✅ Premium white gradient design with blue/red color scheme
+- ✅ 3D WebGL experiences (blue wireframe, red emissive pylons)
 - ✅ Live AI integration (Gemini 2.0 Flash)
 - ✅ All 10 pages functional
+- ✅ Floating card animations with gradient borders
 - ✅ Interactive features (Pixel Peep, Weather Simulator)
+- ✅ Country flags (8 countries) with hover effects
+- ✅ "16 Years of Global Excellence" branding
+- ✅ Blue and red gradient buttons with glow effects
 - ✅ Responsive design
 - ✅ Beautiful animations
 - ✅ Accessibility considerations
 
-The website successfully demonstrates MIM's "Concept to Commissioning" differentiation with a perfect blend of architectural technology, LED innovation, and AI-powered experiences. The glassmorphism aesthetic creates a premium, futuristic feel that aligns perfectly with MIM's brand positioning as the Middle East's premier architectural technology firm.
+The website successfully showcases MiM Global Trading (a subsidiary of My Inbox Media with 16 years of global excellence across 8 countries) as the Middle East's premier architectural technology firm. The modern white gradient design with blue and red accents creates a clean, professional feel while the floating card animations add a premium, engaging user experience.
 
 **Ready for launch or Phase 3 enhancements based on business needs.**
