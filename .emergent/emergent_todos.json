@@ -1,18 +1,14 @@
 [
   {
-    "content": "Call Vision Agent for placeholder images",
+    "content": "Build complete multipage website with bulk_file_writer (index.css, index.html, router, all pages, components)",
     "status": "completed"
   },
   {
-    "content": "Build complete multipage website with bulk_file_writer (index.css, index.html, router, all pages, components)",
+    "content": "Test frontend compilation with esbuild",
     "status": "in_progress"
   },
   {
     "content": "Create backend models and CRUD endpoints",
-    "status": "pending"
-  },
-  {
-    "content": "Test frontend compilation",
     "status": "pending"
   },
   {
