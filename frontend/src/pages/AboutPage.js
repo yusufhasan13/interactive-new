@@ -9,7 +9,7 @@ export default function AboutPage() {
       icon: <Layers className="w-7 h-7" />,
       title: 'The Canvas',
       subtitle: 'Ultra-Fine Pitch LED Technology',
-      description: 'State-of-the-art MicroLED and Chip-on-Board (COB) technologies delivering infinite blacks and hyper-vibrant colors. Our displays don't sit on the wall; they are the wall.',
+      description: 'State-of-the-art MicroLED and Chip-on-Board (COB) technologies delivering infinite blacks and hyper-vibrant colors. Our displays don\'t sit on the wall; they are the wall.',
       bgColor: 'from-blue-500/20 to-cyan-500/20',
       iconBg: 'bg-gradient-to-br from-blue-500 to-cyan-500',
     },
