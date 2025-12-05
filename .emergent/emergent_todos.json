@@ -1,18 +1,18 @@
 [
   {
-    "content": "View Navigation component to understand current button design",
-    "status": "completed"
+    "content": "View WayfindingPage.js to locate current image",
+    "status": "in_progress"
   },
   {
-    "content": "Apply floating animation effect to navigation buttons",
-    "status": "completed"
+    "content": "Replace old image with new LED signage image",
+    "status": "pending"
   },
   {
-    "content": "Add crisp styling with enhanced shadows and borders",
-    "status": "completed"
+    "content": "Update alt text for the new image",
+    "status": "pending"
   },
   {
-    "content": "Test and verify navigation button animations",
-    "status": "completed"
+    "content": "Test and verify Wayfinding page changes",
+    "status": "pending"
   }
 ]
