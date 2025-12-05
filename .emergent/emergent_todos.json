@@ -1,7 +1,7 @@
 [
   {
     "content": "Install frontend dependencies: three, @react-three/fiber, @react-three/drei, framer-motion, @studio-freight/lenis",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Apply design tokens to index.css with glassmorphism variables",
@@ -21,7 +21,7 @@
   },
   {
     "content": "Call Vision Agent for placeholder images",
-    "status": "pending"
+    "status": "in_progress"
   },
   {
     "content": "Build Hero section with 3D split-screen pylon",
