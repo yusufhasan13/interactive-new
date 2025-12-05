@@ -12,7 +12,7 @@ import { Badge } from '../components/ui/badge';
 function WirePylon() {
   return (
     <Cylinder args={[0.6, 0.9, 3.2, 14, 1, true]} position={[0, 0, 0]}>
-      <meshBasicMaterial color="#2563eb" wireframe transparent opacity={0.7} />
+      <meshBasicMaterial color="#1e3a8a" wireframe transparent opacity={0.7} />
     </Cylinder>
   );
 }
@@ -22,7 +22,7 @@ function EmissivePylon() {
     <Cylinder args={[0.7, 1, 3.2, 64]} position={[0, 0, 0]}>
       <meshStandardMaterial
         color="#ffffff"
-        emissive="#dc2626"
+        emissive="#991b1b"
         emissiveIntensity={1.2}
         metalness={0.9}
         roughness={0.1}
