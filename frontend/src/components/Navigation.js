@@ -29,8 +29,10 @@ export default function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-200 ${
-        isScrolled ? 'glass-panel' : 'bg-transparent'
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+        isScrolled
+          ? 'bg-white/90 backdrop-blur-xl shadow-lg border-b border-gray-200'
+          : 'bg-transparent'
       }`}
       data-testid="main-navigation"
     >
@@ -40,12 +42,12 @@ export default function Navigation() {
           <Link to="/" className="flex items-center space-x-3 group" data-testid="nav-logo-link">
             <img
               src="https://customer-assets.emergentagent.com/job_media-fabtech/artifacts/mj6wlzhd_PHOTO-2025-11-24-16-49-11.jpg"
-              alt="My Inbox Media"
-              className="h-12 w-auto transition-transform duration-200 group-hover:scale-105"
+              alt="MiM Global Trading"
+              className="h-12 w-auto transition-transform duration-300 group-hover:scale-110"
             />
             <div className="hidden md:block">
-              <div className="text-lg font-display font-bold text-white">My Inbox Media</div>
-              <div className="text-xs text-[#00F0FF]">Architectural Technology</div>
+              <div className="text-lg font-display font-bold text-gray-900">MiM Global Trading</div>
+              <div className="text-xs gradient-text font-semibold">A My Inbox Media Company</div>
             </div>
           </Link>
 
@@ -57,10 +59,10 @@ export default function Navigation() {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
+                  className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
                     isActive
-                      ? 'text-white bg-[rgba(0,240,255,0.15)] border-b-2 border-[#00F0FF]'
-                      : 'text-[#E0E0E0] hover:text-white hover:bg-white/5'
+                      ? 'text-gray-900 bg-gradient-to-r from-cyan-50 to-blue-50 shadow-md border-b-2 border-[#00F0FF]'
+                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
                   }`}
                   data-testid={`main-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
@@ -73,20 +75,20 @@ export default function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg glass-panel glass-hover"
+            className="lg:hidden p-2 rounded-xl bg-white shadow-md hover:shadow-lg transition-all duration-300"
             data-testid="mobile-menu-toggle"
           >
             {isMobileMenuOpen ? (
-              <X className="w-6 h-6 text-white" />
+              <X className="w-6 h-6 text-gray-900" />
             ) : (
-              <Menu className="w-6 h-6 text-white" />
+              <Menu className="w-6 h-6 text-gray-900" />
             )}
           </button>
         </div>
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden py-4 space-y-2 glass-panel rounded-b-2xl">
+          <div className="lg:hidden py-4 space-y-2 bg-white/95 backdrop-blur-xl rounded-b-2xl shadow-2xl border border-gray-100">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
@@ -94,10 +96,10 @@ export default function Navigation() {
                   key={link.path}
                   to={link.path}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`block px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 ${
+                  className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${
                     isActive
-                      ? 'text-white bg-[rgba(0,240,255,0.15)] border-l-4 border-[#00F0FF]'
-                      : 'text-[#E0E0E0] hover:text-white hover:bg-white/5'
+                      ? 'text-gray-900 bg-gradient-to-r from-cyan-50 to-blue-50 shadow-md border-l-4 border-[#00F0FF]'
+                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
                   }`}
                   data-testid={`mobile-nav-link-${link.name.toLowerCase().replace(' ', '-')}`}
                 >
