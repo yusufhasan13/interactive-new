@@ -34,7 +34,7 @@ export default function VRPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,240,255,0.15)] mb-6">
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-blue-100 mb-6">
             <Eye className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
@@ -85,7 +85,7 @@ export default function VRPage() {
             >
               <Card className="glass-panel border-[var(--glass-border)] h-full glass-hover">
                 <CardHeader>
-                  <div className="w-12 h-12 rounded-lg bg-[rgba(0,240,255,0.15)] flex items-center justify-center mb-4 text-[#1e3a8a]">
+                  <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4 text-[#1e3a8a]">
                     {cap.icon}
                   </div>
                   <CardTitle className="text-black font-display text-xl">{cap.title}</CardTitle>

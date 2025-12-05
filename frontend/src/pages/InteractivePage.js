@@ -70,11 +70,11 @@ export default function InteractivePage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,255,148,0.15)] mb-6">
-            <Sparkles className="w-10 h-10 text-[#00FF94]" />
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-green-100 mb-6">
+            <Sparkles className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
-            From Viewers to <span className="text-[#00FF94]">Dreamers</span>
+            From Viewers to <span className="text-[#1e3a8a]">Dreamers</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             We move beyond static display into the realm of "Phygital" engagement. Using cutting-edge AI and kinetic sensors, we turn passive spaces into reactive environments.
@@ -129,7 +129,7 @@ export default function InteractivePage() {
                   className="glass-panel p-6 rounded-xl mt-6"
                   data-testid="ai-response-display"
                 >
-                  <h4 className="text-sm font-semibold text-[#00FF94] mb-2">AI Response:</h4>
+                  <h4 className="text-sm font-semibold text-[#1e3a8a] mb-2">AI Response:</h4>
                   <p className="text-gray-900 whitespace-pre-wrap">{response}</p>
                 </motion.div>
               )}
@@ -153,7 +153,7 @@ export default function InteractivePage() {
               transition={{ delay: index * 0.1 }}
               className="glass-panel rounded-2xl p-6 glass-hover"
             >
-              <div className="w-12 h-12 rounded-lg bg-[rgba(0,255,148,0.15)] flex items-center justify-center mb-4 text-[#00FF94]">
+              <div className="w-12 h-12 rounded-lg bg-green-100 flex items-center justify-center mb-4 text-[#1e3a8a]">
                 {feature.icon}
               </div>
               <h3 className="text-xl font-display font-semibold text-black mb-2">{feature.title}</h3>

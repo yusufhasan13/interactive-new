@@ -39,11 +39,11 @@ export default function WayfindingPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,255,148,0.15)] mb-6">
-            <Signpost className="w-10 h-10 text-[#00FF94]" />
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-green-100 mb-6">
+            <Signpost className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
-            Navigating the <span className="text-[#00FF94]">Built Environment</span>
+            Navigating the <span className="text-[#1e3a8a]">Built Environment</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             Signage is the silent language of architecture. MIM's "Discover-Define-Design-Deliver" methodology ensures that every totem, pylon, and directional sign is not just an object, but a strategic node in the user journey.
@@ -81,7 +81,7 @@ export default function WayfindingPage() {
             >
               <Card className="glass-panel border-[var(--glass-border)] h-full glass-hover">
                 <CardHeader className="text-center">
-                  <div className="w-14 h-14 rounded-xl bg-[rgba(0,255,148,0.15)] flex items-center justify-center mx-auto mb-4 text-[#00FF94]">
+                  <div className="w-14 h-14 rounded-xl bg-green-100 flex items-center justify-center mx-auto mb-4 text-[#1e3a8a]">
                     {product.icon}
                   </div>
                   <CardTitle className="text-black font-display text-lg">{product.title}</CardTitle>

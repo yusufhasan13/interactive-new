@@ -33,7 +33,7 @@ export default function IndoorLEDPage() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(0,240,255,0.15)] mb-6">
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-blue-100 mb-6">
             <Cpu className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
@@ -112,7 +112,7 @@ export default function IndoorLEDPage() {
                 <CardHeader>
                   <div className="flex items-start justify-between mb-2">
                     <CardTitle className="text-black text-lg">{spec.feature}</CardTitle>
-                    <Badge className="bg-[rgba(0,240,255,0.15)] text-[#1e3a8a] border-[#00F0FF]">
+                    <Badge className="bg-blue-100 text-[#1e3a8a] border-[#00F0FF]">
                       {spec.spec}
                     </Badge>
                   </div>

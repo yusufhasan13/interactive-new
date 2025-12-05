@@ -27,11 +27,11 @@ export default function OutdoorLEDPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="text-center mb-12">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-[rgba(255,107,0,0.15)] mb-6">
-            <Building2 className="w-10 h-10 text-[#FF6B00]" />
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-orange-100 mb-6">
+            <Building2 className="w-10 h-10 text-[#991b1b]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
-            Built for the <span className="text-[#FF6B00]">Desert Sun</span>
+            Built for the <span className="text-[#991b1b]">Desert Sun</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             Outdoor signage in the GCC faces the world's harshest testing ground. MIM Outdoor Solutions combine IP65-rated durability with high-brightness diodes.
@@ -61,7 +61,7 @@ export default function OutdoorLEDPage() {
               <h4 className="font-semibold text-black mb-3" data-testid="weather-simulator-title">Weather Simulator</h4>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <Wind className="w-4 h-4 text-[#FF6B00]" />
+                  <Wind className="w-4 h-4 text-[#991b1b]" />
                   <span className="text-sm text-black">Sandstorm</span>
                 </div>
                 <Switch
@@ -116,8 +116,8 @@ export default function OutdoorLEDPage() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
               className="glass-panel rounded-2xl p-6 text-center glass-hover">
-              <div className="w-12 h-12 rounded-full bg-[rgba(255,107,0,0.15)] flex items-center justify-center mx-auto mb-4">
-                <Check className="w-6 h-6 text-[#FF6B00]" />
+              <div className="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mx-auto mb-4">
+                <Check className="w-6 h-6 text-[#991b1b]" />
               </div>
               <h3 className="text-lg font-display font-semibold text-black mb-2">{feature.title}</h3>
               <p className="text-sm text-gray-900">{feature.description}</p>
@@ -130,7 +130,7 @@ export default function OutdoorLEDPage() {
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <Card className="glass-panel border-[var(--glass-border)]">
           <CardHeader>
-            <Badge className="bg-[rgba(255,107,0,0.15)] text-[#FF6B00] border-[#FF6B00] w-fit mb-4">
+            <Badge className="bg-orange-100 text-[#991b1b] border-[#FF6B00] w-fit mb-4">
               The MIM Advantage
             </Badge>
             <CardTitle className="text-2xl md:text-3xl font-display text-black mb-4">
