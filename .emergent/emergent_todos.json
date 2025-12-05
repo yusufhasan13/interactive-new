@@ -1,18 +1,18 @@
 [
   {
     "content": "Update Indoor LED page title to 'Step Inside the Pixel.'",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Replace Indoor LED image with new video wall image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Apply hover scale effect to new LED image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test and verify Indoor LED page changes",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
