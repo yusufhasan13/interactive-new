@@ -17,7 +17,7 @@ import './App.css';
 export default function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-[linear-gradient(160deg,#050A14_0%,#0A1220_45%,#121212_100%)]">
+      <div className="min-h-screen">
         <Navigation />
         <Toaster richColors position="top-right" />
         <Routes>
