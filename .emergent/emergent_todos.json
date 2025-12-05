@@ -1,15 +1,15 @@
 [
   {
     "content": "Call Integration Playbook Agent for Gemini 2.5 Flash integration via Emergent LLM key",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Retrieve EMERGENT_LLM_KEY via emergent_integrations_manager tool",
-    "status": "pending"
+    "status": "completed"
   },
   {
-    "content": "Install required Python SDK for Gemini integration (if needed per playbook)",
-    "status": "pending"
+    "content": "Install emergentintegrations library to backend",
+    "status": "in_progress"
   },
   {
     "content": "Create backend /api/ai/test endpoint with Gemini integration",
