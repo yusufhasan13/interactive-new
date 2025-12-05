@@ -1,18 +1,18 @@
 [
   {
     "content": "View IndoorLEDPage.js to locate pixel pitch and image",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Update pixel pitch specifications",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Replace image with new LED display image",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test zoom functionality with new image",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
