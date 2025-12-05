@@ -9,6 +9,7 @@ import OutdoorLEDPage from './pages/OutdoorLEDPage';
 import InteractivePage from './pages/InteractivePage';
 import VRPage from './pages/VRPage';
 
+import AdvancedHardwarePage from './pages/AdvancedHardwarePage';
 import WayfindingPage from './pages/WayfindingPage';
 import PortfolioPage from './pages/PortfolioPage';
 import ContactPage from './pages/ContactPage';
@@ -27,7 +28,7 @@ export default function App() {
           <Route path="/outdoor-led" element={<OutdoorLEDPage />} />
           <Route path="/interactive" element={<InteractivePage />} />
           <Route path="/vr" element={<VRPage />} />
-
+          <Route path="/advanced-hardware" element={<AdvancedHardwarePage />} />
           <Route path="/wayfinding" element={<WayfindingPage />} />
           <Route path="/portfolio" element={<PortfolioPage />} />
           <Route path="/contact" element={<ContactPage />} />
