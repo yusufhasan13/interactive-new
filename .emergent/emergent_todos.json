@@ -1,14 +1,14 @@
 [
   {
     "content": "Investigate HomePage service card click issue",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Fix service card navigation",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Test card clicks on desktop and mobile",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
