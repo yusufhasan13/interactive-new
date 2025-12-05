@@ -233,7 +233,7 @@ export default function HomePage() {
             <div className="absolute -inset-4 bg-blue-600/20 blur-3xl -z-10 rounded-full opacity-70" />
           </div>
 
-        </div>
+          </div>
         </div>
       </section>
 
