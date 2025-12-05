@@ -155,7 +155,7 @@ export default function IndoorLEDPage() {
           <h2 className="text-2xl md:text-3xl font-display font-bold text-black mb-4">
             Ready to Experience Retina-Grade Clarity?
           </h2>
-          <p className="text-gray-900 mb-6">Book a demo to see our P1.5 displays in action.</p>
+          <p className="text-gray-900 mb-6">Book a demo to see our Indoor displays in action.</p>
           <Link to="/contact">
             <Button
               size="lg"
