@@ -37,7 +37,7 @@ export default function IndoorLEDPage() {
             <Cpu className="w-10 h-10 text-[#1e3a8a]" />
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-black mb-6">
-            Step Inside the <span className="text-[#1e3a8a]">Pixel.</span>
+            Zero-Bezel <span className="text-[#1e3a8a]">Immersion</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-900 max-w-3xl mx-auto">
             In the boardroom or the luxury boutique, clarity is non-negotiable. Our indoor visual surfaces dissolve the line between physical walls and digital canvas.
@@ -53,10 +53,10 @@ export default function IndoorLEDPage() {
         >
           <div className="relative group">
             <img
-              src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop"
-              alt="High Resolution LED Screen Content"
-              className="w-full h-[500px] object-cover group-hover:scale-110 transition-transform duration-1000"
-              style={{ transform: `scale(${zoomLevel})`, transition: zoomLevel > 1 ? 'transform 0.3s ease-out' : 'transform 1s ease-out' }}
+              src="https://images.unsplash.com/photo-1544509099-047faa4b96ea?auto=format&q=95"
+              alt="Zero-Bezel HD LED Display with Vibrant Colors"
+              className="w-full h-[500px] object-cover"
+              style={{ transform: `scale(${zoomLevel})`, transition: 'transform 0.3s ease-out' }}
             />
             <div className="absolute top-4 right-4">
               <Popover>
