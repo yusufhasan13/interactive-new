@@ -1,14 +1,18 @@
 [
   {
-    "content": "Create proper HomePage with white background and LED screen",
-    "status": "completed"
+    "content": "Update Indoor LED page title to 'Step Inside the Pixel.'",
+    "status": "in_progress"
   },
   {
-    "content": "Add updated brand message 'Where Vision Meets Technology'",
-    "status": "completed"
+    "content": "Replace Indoor LED image with new video wall image",
+    "status": "pending"
   },
   {
-    "content": "Test and verify final layout",
-    "status": "completed"
+    "content": "Apply hover scale effect to new LED image",
+    "status": "pending"
+  },
+  {
+    "content": "Test and verify Indoor LED page changes",
+    "status": "pending"
   }
 ]
